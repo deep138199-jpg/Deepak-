@@ -1,16 +1,16 @@
 # Instagram Trial Reels
 
 ## hook {lead=0}
-[#hook] रील पोस्ट करने से [#dar] *डर* लगता है? [#use] तो *ट्रायल रील्स* यूज़ करो।
+[#hook] {Reel|रील} {post|पोस्ट} {karne|करने} {se|से} [#dar] *{dar|डर}* {lagta|लगता} {hai?|है?} [#use] {toh|तो} *{Trial|ट्रायल}* *{Reels|रील्स}* {use|यूज़} {karo.|करो।}
 
 ## why
-[#nonf] ट्रायल रील पहले सिर्फ़ *नॉन फ़ॉलोअर्स* को दिखती है। [#foll] आपके फ़ॉलोअर्स को [#nahi] यह *नहीं* दिखती।
+[#nonf] {Trial|ट्रायल} {reel|रील} {pehle|पहले} {sirf|सिर्फ़} *{non-followers|नॉन फ़ॉलोअर्स}* {ko|को} {dikhti|दिखती} {hai.|है।} [#foll] {Aapke|आपके} {followers|फ़ॉलोअर्स} {ko|को} [#nahi] {yeh|यह} *{nahi|नहीं}* {dikhti.|दिखती।}
 
 ## how
-[#share] शेयर करने से पहले, [#toggle] *ट्रायल* का ऑप्शन ऑन करो।
+[#share] {Share|शेयर} {karne|करने} {se|से} {pehle,|पहले,} [#toggle] *{Trial|ट्रायल}* {ka|का} {option|ऑप्शन} {on|ऑन} {karo.|करो।}
 
 ## turn
-[#turn] अब असली फ़ायदा। [#good] रील अच्छी चली, तो [#all] *सबको* शेयर कर दो। [#bad] नहीं चली, तो [#safe] कोई *नुकसान* नहीं।
+[#turn] {Ab|अब} {asli|असली} {fayda.|फ़ायदा।} [#good] {Reel|रील} {achhi|अच्छी} {chali,|चली,} {toh|तो} [#all] *{sabko|सबको}* {share|शेयर} {kar|कर} {do.|दो।} [#bad] {Nahi|नहीं} {chali,|चली,} {toh|तो} [#safe] {koi|कोई} *{nuksaan|नुकसान}* {nahi.|नहीं।}
 
 ## tip {hold=1.2}
-[#test] अपने हुक और आइडिया, [#free] बिना डर के टेस्ट करो। [#follow] और टिप्स के लिए *फ़ॉलो* करो।
+[#test] {Apne|अपने} {hook|हुक} {aur|और} {idea,|आइडिया,} [#free] {bina|बिना} {dar|डर} {ke|के} {test|टेस्ट} {karo.|करो।} [#follow] {Aur|और} {tips|टिप्स} {ke|के} {liye|लिए} *{follow|फ़ॉलो}* {karo.|करो।}
