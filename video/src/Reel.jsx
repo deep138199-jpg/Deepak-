@@ -488,11 +488,11 @@ const TopBar = ({ reel }) => {
     <>
       <div style={{ position: 'absolute', top: 0, left: 0, height: 10, width: `${(t / reel.duration) * 100}%`, background: C.accent }} />
       <div style={{ position: 'absolute', top: 80, left: 60, right: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: C.ink, color: 'white', padding: '14px 26px', borderRadius: 40, fontFamily: F.sans, fontWeight: 800, fontSize: 30, letterSpacing: 2 }}>
-          <div style={{ width: 16, height: 16, borderRadius: 16, background: C.accent }} />
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: BRAND.dark, color: 'white', padding: '6px 24px 6px 8px', borderRadius: 40, fontFamily: F.sans, fontWeight: 800, fontSize: 26, letterSpacing: 1, whiteSpace: 'nowrap' }}>
+          <Img src={staticFile(BRAND.mark)} style={{ width: 56, height: 56, borderRadius: 28 }} />
           {BRAND.name}
         </div>
-        <Mono style={{ color: C.ink }}>// {reel.sections[idx].label}</Mono>
+        <Mono style={{ color: C.ink, fontSize: 26, whiteSpace: 'nowrap' }}>// {reel.sections[idx].label}</Mono>
         <div style={{ display: 'flex', gap: 8 }}>
           {reel.sections.map((_, i) => (
             <div key={i} style={{ height: 16, width: i === idx ? 48 : 16, borderRadius: 16, background: i <= idx ? C.accent : '#D4D4D0' }} />

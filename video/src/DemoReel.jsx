@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   AbsoluteFill,
+  Img,
   Audio,
   staticFile,
   Sequence,
@@ -425,11 +426,11 @@ const TopBar = () => {
     <>
       <div style={{ position: 'absolute', top: 0, left: 0, height: 8, width: `${(t / DURATION_S) * 100}%`, background: C.accent }} />
       <div style={{ position: 'absolute', top: 70, left: 60, right: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: C.ink, color: 'white', padding: '12px 24px', borderRadius: 40, fontFamily: F.sans, fontWeight: 800, fontSize: 28, letterSpacing: 2 }}>
-          <div style={{ width: 14, height: 14, borderRadius: 14, background: C.accent }} />
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: BRAND.dark, color: 'white', padding: '6px 24px 6px 8px', borderRadius: 40, fontFamily: F.sans, fontWeight: 800, fontSize: 26, letterSpacing: 1, whiteSpace: 'nowrap' }}>
+          <Img src={staticFile(BRAND.mark)} style={{ width: 52, height: 52, borderRadius: 26 }} />
           {BRAND.name}
         </div>
-        <Mono style={{ color: C.ink }}>// {cur[2]}</Mono>
+        <Mono style={{ color: C.ink, fontSize: 26, whiteSpace: 'nowrap' }}>// {cur[2]}</Mono>
         <div style={{ display: 'flex', gap: 8 }}>
           {SECTIONS.map((_, i) => (
             <div key={i} style={{ height: 14, width: i === idx ? 44 : 14, borderRadius: 14, background: i <= idx ? C.accent : '#D4D4D0' }} />

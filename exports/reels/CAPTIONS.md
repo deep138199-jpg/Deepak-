@@ -15,9 +15,9 @@ Meta ka AI agent Muse aaj se India me 🇮🇳 Ye sirf baat nahi karta, kaam kar
 ⚠️ OTP aur bank details kabhi share mat karo
 
 Aap Muse se kaunsa kaam pehle karwaoge? Comment me MUSE likho 👇
-Follow @deepaksonitalks for daily tech + social media updates
+Follow @socialpartnerdigital for daily tech + social media updates
 
-#MetaMuse #MetaAI #AIAgent #WhatsApp #TechNews #TechNewsHindi #AIIndia #ArtificialIntelligence #Zomato #Swiggy #DigitalMarketing #SocialPartnerDigital #DeepakSoniTalks
+#MetaMuse #MetaAI #AIAgent #WhatsApp #TechNews #TechNewsHindi #AIIndia #ArtificialIntelligence #Zomato #Swiggy #DigitalMarketing #SocialPartnerDigital
 
 ---
 
@@ -31,9 +31,9 @@ AI se gaane bana ke paisa kama rahe ho? YouTube ne rule badal diya 🎵
 🛡️ Naya tool: AI voice clone detection
 
 Aap AI music banate ho? Comment me MUSIC likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#YouTube #AIMusic #YouTubeMusic #YouTubeUpdate #Monetization #CreatorEconomy #AIgenerated #MusicProducer #YouTubeTips #TechNewsHindi #SocialPartnerDigital #DeepakSoniTalks
+#YouTube #AIMusic #YouTubeMusic #YouTubeUpdate #Monetization #CreatorEconomy #AIgenerated #MusicProducer #YouTubeTips #TechNewsHindi #SocialPartnerDigital
 
 ---
 
@@ -46,9 +46,9 @@ Phone ki storage full? Instagram Edits me ab 10GB FREE cloud ☁️
 ⚠️ iPhone ↔ Android transfer abhi nahi
 
 Aapke phone me kitni storage bachi hai? Comment me CLOUD likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#InstagramEdits #EditsApp #InstagramUpdate #ReelsTips #VideoEditing #ContentCreator #CloudStorage #InstagramTips #CreatorTools #SocialPartnerDigital #DeepakSoniTalks
+#InstagramEdits #EditsApp #InstagramUpdate #ReelsTips #VideoEditing #ContentCreator #CloudStorage #InstagramTips #CreatorTools #SocialPartnerDigital
 
 ---
 
@@ -62,9 +62,9 @@ Story me typo? Ab delete mat karo, EDIT karo ✍️
 👀 Views, likes, replies safe, par "Edited" label lagega
 
 Aapse kitni baar typo hua hai? Comment me EDIT likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#InstagramStories #InstagramUpdate #InstagramTips #NewFeature #SocialMediaTips #InstagramGrowth #ContentCreator #ReelsIndia #SocialPartnerDigital #DeepakSoniTalks
+#InstagramStories #InstagramUpdate #InstagramTips #NewFeature #SocialMediaTips #InstagramGrowth #ContentCreator #ReelsIndia #SocialPartnerDigital
 
 ---
 
@@ -78,9 +78,9 @@ Instagram pe 90 MINUTE ki video? 😳 Test shuru ho gaya hai: naam hai "Features
 🇮🇳 India ki date abhi nahi aayi
 
 Instagram pe lambi video dekhoge? Comment me LONG likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#Instagram #InstagramUpdate #InstagramFeatures #LongFormVideo #YouTubeVsInstagram #CreatorEconomy #Podcast #ContentStrategy #SocialMediaNews #SocialPartnerDigital #DeepakSoniTalks
+#Instagram #InstagramUpdate #InstagramFeatures #LongFormVideo #YouTubeVsInstagram #CreatorEconomy #Podcast #ContentStrategy #SocialMediaNews #SocialPartnerDigital
 
 ---
 
@@ -97,9 +97,9 @@ Follow @deepaksonitalks
 ❌ UPI PIN / OTP kabhi share mat karo
 
 Ghar walon ko forward karo! Aapka bank kaunsa hai? Comment me UPI likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#UPI #UPIAlert #HDFCBank #RBI #DigitalPayments #FraudAlert #CyberSafety #PaytmPhonePeGPay #PersonalFinance #MoneyTips #TechNewsHindi #DeepakSoniTalks
+#UPI #UPIAlert #HDFCBank #RBI #DigitalPayments #FraudAlert #CyberSafety #PaytmPhonePeGPay #PersonalFinance #MoneyTips #TechNewsHindi
 
 ---
 
@@ -113,9 +113,9 @@ Canva × YouTube Shorts partnership! 🎬 Shorts banana ab aur aasaan
 🤖 Bonus: Dream Lab me AI video
 
 Aap Canva use karte ho? Comment me CANVA likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#Canva #YouTubeShorts #CanvaTemplates #ContentCreator #ShortsCreator #VideoEditing #DesignTools #CreatorTools #SocialMediaTips #SocialPartnerDigital #DeepakSoniTalks
+#Canva #YouTubeShorts #CanvaTemplates #ContentCreator #ShortsCreator #VideoEditing #DesignTools #CreatorTools #SocialMediaTips #SocialPartnerDigital
 
 ---
 
@@ -129,9 +129,9 @@ Google Gemini ab aapka Mac chalayega, FREE me! 💻 India bhi list me hai 🇮�
 ⚠️ Password, payment, delete wale kaam khud check karo
 
 Aap Gemini se kya karwaoge? Comment me GEMINI likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#Gemini #GoogleGemini #AI #AIAgent #MacBook #ProductivityHacks #AITools #ArtificialIntelligence #TechNews #TechNewsHindi #DeepakSoniTalks
+#Gemini #GoogleGemini #AI #AIAgent #MacBook #ProductivityHacks #AITools #ArtificialIntelligence #TechNews #TechNewsHindi
 
 ---
 
@@ -145,9 +145,9 @@ Ek long video = kai Shorts! ✂️ YouTube Studio khud banata hai
 🔗 Short pe aapki long video ka link juda rehta hai
 
 Aapki kitni long videos padi hain? Comment me SHORTS likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#YouTubeShorts #YouTubeStudio #YouTubeTips #ContentRepurposing #YouTubeGrowth #SmallYouTuber #CreatorTips #ShortsTips #VideoMarketing #SocialPartnerDigital #DeepakSoniTalks
+#YouTubeShorts #YouTubeStudio #YouTubeTips #ContentRepurposing #YouTubeGrowth #SmallYouTuber #CreatorTips #ShortsTips #VideoMarketing #SocialPartnerDigital
 
 ---
 
@@ -160,6 +160,6 @@ YouTube Recap 2026 me aap kiske TOP FAN nikle? 🏆
 💡 Fans ko badge share karne bolo, story reshare karo, shoutout do
 
 Aap kiske top fan ho? Comment me FAN likho 👇
-Follow @deepaksonitalks
+Follow @socialpartnerdigital
 
-#YouTubeRecap #YouTubeRecap2026 #TopFan #YouTube #YouTuber #CreatorTips #FanEngagement #CommunityBuilding #YouTubeGrowth #SocialPartnerDigital #DeepakSoniTalks
+#YouTubeRecap #YouTubeRecap2026 #TopFan #YouTube #YouTuber #CreatorTips #FanEngagement #CommunityBuilding #YouTubeGrowth #SocialPartnerDigital

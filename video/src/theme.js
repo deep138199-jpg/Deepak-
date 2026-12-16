@@ -20,10 +20,13 @@ if (typeof window !== 'undefined' && 'FontFace' in window) {
     });
 }
 
-// Brand placeholders: swap these once the real brand is decided.
+// Brand: Social Partner Digital (logo in public/brand/).
 export const BRAND = {
-  handle: '@deepaksonitalks',
-  name: 'DEEPAK',
+  handle: '@socialpartnerdigital',
+  name: 'SOCIAL PARTNER',
+  mark: 'brand/mark.png',
+  logo: 'brand/logo.png',
+  dark: '#00010A', // logo background
 };
 
 export const C = {

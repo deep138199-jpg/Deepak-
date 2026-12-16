@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   AbsoluteFill,
+  Img,
   OffthreadVideo,
   interpolate,
   spring,
@@ -8,7 +9,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import { C, F } from './theme';
+import { C, F, BRAND } from './theme';
 import { TAKE2 } from './takes/take2';
 
 // On-camera reel: Deepak's footage + word-by-word captions + motion cards.
@@ -16,8 +17,7 @@ import { TAKE2 } from './takes/take2';
 // cards below them, bottom ~220px left clear for Instagram's UI.
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
-const HANDLE = '@deepaksonitalks';
-const AGENCY = '@socialpartnerdigital';
+const HANDLE = BRAND.handle;
 const CAPTION_TOP = 1245;
 const CARD_TOP = 1430;
 
@@ -323,7 +323,7 @@ const Cta = () => {
           </span>
         </div>
         <div style={{ display: 'flex', gap: 16, marginTop: 22, flexWrap: 'wrap' }}>
-          {[AGENCY, HANDLE].map((h) => (
+          {[HANDLE, 'WhatsApp · Instagram DM'].map((h) => (
             <div
               key={h}
               style={{ fontWeight: 700, fontSize: 34, padding: '10px 22px', borderRadius: 999, border: `2px solid ${C.line}` }}
@@ -354,11 +354,15 @@ const Chrome = ({ end }) => {
           fontWeight: 700,
           fontSize: 30,
           color: '#fff',
-          background: 'rgba(17,17,20,0.45)',
+          background: 'rgba(0,1,10,0.7)',
           borderRadius: 999,
-          padding: '10px 22px',
+          padding: '6px 22px 6px 6px',
+          display: 'flex',
+          alignItems: 'center',
+          gap: 12,
         }}
       >
+        <Img src={staticFile(BRAND.mark)} style={{ width: 52, height: 52, borderRadius: 26 }} />
         {HANDLE}
       </div>
     </>

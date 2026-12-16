@@ -10,7 +10,7 @@ Is folder ki files ek image-to-video AI tool me daalo. Jaise: **Hedra** (lip-syn
 
 **Settings:** 9:16 vertical · 1080×1920 (4K mile to 2160×3840) · 24 fps · voice file ki poori length.
 
-Clip ban jaaye to mujhe bhej do. Main usme captions, floating icons, sound effects, `@deepaksonitalks` branding aur CTA jod ke final reel export kar dunga.
+Clip ban jaaye to mujhe bhej do. Main usme captions, floating icons, sound effects, `@socialpartnerdigital` branding aur logo aur CTA jod ke final reel export kar dunga.
 
 ---
 
