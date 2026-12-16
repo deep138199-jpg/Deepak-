@@ -374,3 +374,372 @@ REELS = [
         ],
     },
 ]
+
+# ═══════════════════════════════════════════════════════════════════
+# Trending batch · 16 Dec 2026 · 5 reels, 60s+ each (see SOURCES.md)
+# ═══════════════════════════════════════════════════════════════════
+REELS += [
+    # 11 ────────────────────────────────────────────────────────────
+    {
+        'id': 'meta-muse-india',
+        'title': 'Meta Muse India me',
+        'sections': [
+            {'label': 'aaj ki khabar', 'graphic': {'kind': 'title', 'kicker': 'AAJ · 16 DEC 2026 · META', 'big': 'Meta *Muse*\nIndia me aa gaya', 'sub': 'Chatbot nahi, AI agent'},
+             'lines': [
+                 ('Meta ka naya AI agent *Muse*,', 'मेटा का नया एआई एजेंट, म्यूज़,'),
+                 ('aaj se *India* me launch ho gaya.', 'आज से इंडिया में लॉन्च हो गया।'),
+                 ('Aur ye normal *chatbot* nahi hai.', 'और ये नॉर्मल चैटबॉट नहीं है।'),
+             ]},
+            {'label': '01 · farak', 'graphic': {'kind': 'compare', 'left': {'label': 'Chatbot', 'value': 'Sirf baat', 'ok': False}, 'right': {'label': 'Muse · agent', 'value': 'Kaam bhi karta', 'ok': True}},
+             'lines': [
+                 ('Muse sirf *jawab* nahi deta.', 'म्यूज़ सिर्फ़ जवाब नहीं देता।'),
+                 ('Chatbot sirf *baat* karta hai,', 'चैटबॉट सिर्फ़ बात करता है,'),
+                 ('Muse aapke liye *kaam* karta hai.', 'म्यूज़ आपके लिए काम करता है।'),
+                 ('Matlab aap bolo, aur wo *karke* dega.', 'मतलब आप बोलो, और वो करके देगा।'),
+             ]},
+            {'label': '02 · kya karega', 'graphic': {'kind': 'checklist', 'title': 'Muse *kya* karega?', 'items': [
+                {'text': 'Online shopping', 'ok': True, 'line': 1},
+                {'text': 'Travel booking', 'ok': True, 'line': 2},
+                {'text': 'Aapki taraf se email', 'ok': True, 'line': 3},
+                {'text': 'Gmail · Calendar · Instagram connect', 'ok': True, 'line': 4},
+            ]},
+             'lines': [
+                 ('To ye kar kya sakta hai?', 'तो ये कर क्या सकता है?'),
+                 ('Online *shopping* kar sakta hai,', 'ऑनलाइन शॉपिंग कर सकता है,'),
+                 ('*travel* book kar sakta hai,', 'ट्रैवल बुक कर सकता है,'),
+                 ('aur aapki taraf se *email* bhej sakta hai.', 'और आपकी तरफ़ से ईमेल भेज सकता है।'),
+                 ('Gmail, Calendar aur *Instagram* bhi jod sakte ho.', 'जीमेल, कैलेंडर और इंस्टाग्राम भी जोड़ सकते हो।'),
+             ]},
+            {'label': '03 · india apps', 'graphic': {'kind': 'tools', 'items': [
+                {'abbr': 'Zo', 'name': 'Zomato', 'what': 'food'},
+                {'abbr': 'Sw', 'name': 'Swiggy', 'what': 'food'},
+                {'abbr': 'Bl', 'name': 'Blinkit', 'what': 'grocery'},
+                {'abbr': 'BB', 'name': 'BigBasket', 'what': 'grocery'},
+                {'abbr': 'Pr', 'name': 'Practo', 'what': 'health'},
+            ]},
+             'lines': [
+                 ('Khana mangwana? *Zomato*,', 'खाना मँगवाना? ज़ोमैटो,'),
+                 ('ya *Swiggy*.', 'या स्विगी।'),
+                 ('Grocery chahiye? *Blinkit*,', 'ग्रोसरी चाहिए? ब्लिंकिट,'),
+                 ('ya *BigBasket*.', 'या बिगबास्केट।'),
+                 ('Health ke liye *Practo* aur cult.fit bhi jude hain.', 'हेल्थ के लिए प्रैक्टो और कल्ट फ़िट भी जुड़े हैं।'),
+             ]},
+            {'label': '04 · kahan', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'ABHI', 'title': 'iPhone app'}, {'top': 'ABHI', 'title': 'WhatsApp'}, {'top': 'JALDI', 'title': 'Android'},
+            ], 'nextLine': 0},
+             'lines': [
+                 ('Abhi ye *iPhone* app pe hai,', 'अभी ये आईफ़ोन ऐप पे है,'),
+                 ('aur *WhatsApp* pe bhi chalta hai.', 'और व्हाट्सऐप पे भी चलता है।'),
+                 ('*Android* jaldi aa raha hai.', 'एंड्रॉइड जल्दी आ रहा है।'),
+                 ('Free plan hai, aur paid plans *bhi*.', 'फ़्री प्लान है, और पेड प्लान्स भी।'),
+                 ('Paid ka price app me *check* karo.', 'पेड का प्राइस ऐप में चेक करो।'),
+             ]},
+            {'label': '05 · twist', 'graphic': {'kind': 'alert', 'app': 'WhatsApp policy', 'title': 'Rival AI agents bahar', 'text': 'Business platform pe dusri companies ke general AI assistants ab allowed nahi.', 'line': 1},
+             'lines': [
+                 ('Par ek *twist* hai.', 'पर एक ट्विस्ट है।'),
+                 ('Kuch din pehle WhatsApp ne *rival* AI agents hata diye.', 'कुछ दिन पहले व्हाट्सऐप ने राइवल एआई एजेंट्स हटा दिए।'),
+                 ('Aur ab wahan Meta ka *Muse* hai.', 'और अब वहाँ मेटा का म्यूज़ है।'),
+                 ('Is pe *competition* ke sawaal uth rahe hain.', 'इस पे कॉम्पिटिशन के सवाल उठ रहे हैं।'),
+             ]},
+            {'label': '06 · privacy', 'graphic': {'kind': 'chat', 'who': 'Privacy tip', 'text': 'WhatsApp pe Muse sirf wahi dekh sakta hai jo aap uske chat me share karo.', 'note': 'OTP · bank details share mat karo'},
+             'lines': [
+                 ('Privacy ka kya?', 'प्राइवेसी का क्या?'),
+                 ('WhatsApp pe Muse sirf wahi dekhta hai,', 'व्हाट्सऐप पे म्यूज़ सिर्फ़ वही देखता है,'),
+                 ('jo aap *uske chat* me share karo.', 'जो आप उसके चैट में शेयर करो।'),
+                 ('Phir bhi *OTP* aur bank details mat do.', 'फिर भी ओ टी पी और बैंक डिटेल्स मत दो।'),
+                 ('Aur zaroorat ho tabhi *connect* karo.', 'और ज़रूरत हो तभी कनेक्ट करो।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'MUSE'},
+             'lines': [
+                 ('Aap Muse *try* karoge?', 'आप म्यूज़ ट्राय करोगे?'),
+                 ('Aur kaunsa kaam *pehle* karwaoge?', 'और कौनसा काम पहले करवाओगे?'),
+                 ('Comment me *MUSE* likho,', 'कमेंट में म्यूज़ लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 12 ────────────────────────────────────────────────────────────
+    {
+        'id': 'yt-ai-music-payout',
+        'title': 'YouTube AI music payout',
+        'sections': [
+            {'label': 'naya rule', 'graphic': {'kind': 'title', 'kicker': '4 DEC 2026 · YOUTUBE', 'big': 'AI gaanon ki\n*kamai* kam', 'sub': 'YouTube Music · Premium'},
+             'lines': [
+                 ('AI se gaane bana ke *paisa* kama rahe ho?', 'एआई से गाने बना के पैसा कमा रहे हो?'),
+                 ('YouTube ne *rule* badal diya.', 'यूट्यूब ने रूल बदल दिया।'),
+                 ('4 December ko *announce* hua.', 'चार दिसंबर को अनाउंस हुआ।'),
+             ]},
+            {'label': '01 · kya badla', 'graphic': {'kind': 'compare', 'left': {'label': 'Premium · Music payout', 'value': 'Ab nahi', 'ok': False}, 'right': {'label': 'Ad revenue', 'value': 'Abhi bhi', 'ok': True}},
+             'lines': [
+                 ('Ads ka paisa *abhi bhi* milega.', 'ऐड्स का पैसा अभी भी मिलेगा।'),
+                 ('Par *Premium* aur Music subscription ka hissa,', 'पर प्रीमियम और म्यूज़िक सब्सक्रिप्शन का हिस्सा,'),
+                 ('poore AI gaanon ko *nahi* milega.', 'पूरे एआई गानों को नहीं मिलेगा।'),
+                 ('Gaana platform pe *rahega*, delete nahi hoga.', 'गाना प्लेटफ़ॉर्म पे रहेगा, डिलीट नहीं होगा।'),
+             ]},
+            {'label': '02 · kis pe', 'graphic': {'kind': 'checklist', 'title': 'Kis gaane pe *lagega*?', 'items': [
+                {'text': 'Poora AI se bana gaana', 'ok': False, 'line': 1},
+                {'text': 'Insaan ki awaaz + AI beat', 'ok': True, 'line': 2},
+            ]},
+             'lines': [
+                 ('Ab dhyan se suno.', 'अब ध्यान से सुनो।'),
+                 ('Rule sirf *fully* AI gaanon pe hai.', 'रूल सिर्फ़ फ़ुली एआई गानों पे है।'),
+                 ('Insaan ki awaaz, AI ka beat? Wo *partially* AI hai.', 'इंसान की आवाज़, एआई का बीट? वो पार्शियली एआई है।'),
+                 ('Wo abhi bhi *eligible* hai.', 'वो अभी भी एलिजिबल है।'),
+             ]},
+            {'label': '03 · kyun', 'graphic': {'kind': 'title', 'kicker': 'KYUN?', 'big': 'Real artists ka\n*hissa*', 'sub': 'AI gaanon ki thok production'},
+             'lines': [
+                 ('YouTube ne aisa *kyun* kiya?', 'यूट्यूब ने ऐसा क्यों किया?'),
+                 ('Log AI se *thok* me gaane bana rahe the.', 'लोग एआई से थोक में गाने बना रहे थे।'),
+                 ('Subscription ka paisa *real* artists tak pahunche,', 'सब्सक्रिप्शन का पैसा रियल आर्टिस्ट्स तक पहुँचे,'),
+                 ('yahi iska *maksad* lagta hai.', 'यही इसका मक़सद लगता है।'),
+             ]},
+            {'label': '04 · voice clone', 'graphic': {'kind': 'alert', 'app': 'Likeness detection', 'title': 'AI voice clone mila', 'text': 'Kisi ne artist ki singing voice copy ki hai.', 'line': 1},
+             'lines': [
+                 ('Saath me ek naya *tool* bhi aaya.', 'साथ में एक नया टूल भी आया।'),
+                 ('Singing voice ka *clone* pakadne wala.', 'सिंगिंग वॉइस का क्लोन पकड़ने वाला।'),
+                 ('Artist ki awaaz *copy* ki, to pakdi jayegi.', 'आर्टिस्ट की आवाज़ कॉपी की, तो पकड़ी जाएगी।'),
+                 ('Iska rollout *shuru* ho chuka hai.', 'इसका रोलआउट शुरू हो चुका है।'),
+                 ('Universal Music ne ise *meaningful* step bataya.', 'यूनिवर्सल म्यूज़िक ने इसे मीनिंगफ़ुल स्टेप बताया।'),
+             ]},
+            {'label': '05 · abhi clear nahi', 'graphic': {'kind': 'chat', 'who': 'Abhi clear nahi', 'text': 'Sab gaanon pe kab tak? Kaun se desh? Purane gaane? YouTube ne abhi nahi bataya.', 'note': 'Official update ka wait karo'},
+             'lines': [
+                 ('Kuch baatein abhi *clear* nahi hain.', 'कुछ बातें अभी क्लियर नहीं हैं।'),
+                 ('Kab tak *sab* gaanon pe lagega,', 'कब तक सब गानों पे लगेगा,'),
+                 ('kaun se *desh*,', 'कौन से देश,'),
+                 ('aur *purane* gaanon ka kya hoga.', 'और पुराने गानों का क्या होगा।'),
+             ]},
+            {'label': '06 · aap kya karo', 'graphic': {'kind': 'checklist', 'title': 'Aap kya *karo*?', 'items': [
+                {'text': 'Apni awaaz ya instrument jodo', 'ok': True, 'line': 1},
+                {'text': 'AI ko tool banao', 'ok': True, 'line': 2},
+                {'text': 'Sirf AI se bulk upload', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('To creators kya karein?', 'तो क्रिएटर्स क्या करें?'),
+                 ('Apni *awaaz* ya instrument jodo.', 'अपनी आवाज़ या इंस्ट्रूमेंट जोड़ो।'),
+                 ('AI ko *tool* banao, poora kaam nahi.', 'एआई को टूल बनाओ, पूरा काम नहीं।'),
+                 ('Sirf AI se *bulk* upload? Ab ghaate ka sauda.', 'सिर्फ़ एआई से बल्क अपलोड? अब घाटे का सौदा।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'MUSIC'},
+             'lines': [
+                 ('Aap AI music banate ho?', 'आप एआई म्यूज़िक बनाते हो?'),
+                 ('Ya sirf *sunte* ho?', 'या सिर्फ़ सुनते हो?'),
+                 ('Comment me *MUSIC* likho,', 'कमेंट में म्यूज़िक लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 13 ────────────────────────────────────────────────────────────
+    {
+        'id': 'ig-edits-cloud',
+        'title': 'Instagram Edits Cloud 10GB',
+        'sections': [
+            {'label': 'storage full?', 'graphic': {'kind': 'title', 'kicker': 'INSTAGRAM EDITS · DEC 2026', 'big': '*10GB* free\ncloud storage', 'sub': 'Edits Cloud'},
+             'lines': [
+                 ('Phone ki *storage* full rehti hai?', 'फ़ोन की स्टोरेज फ़ुल रहती है?'),
+                 ('Instagram ke Edits app me ab *10GB* free cloud.', 'इंस्टाग्राम के एडिट्स ऐप में अब दस जीबी फ़्री क्लाउड।'),
+                 ('Naam hai *Edits Cloud*.', 'नाम है एडिट्स क्लाउड।'),
+             ]},
+            {'label': '01 · problem', 'graphic': {'kind': 'alert', 'app': 'Phone storage', 'title': 'Storage full', 'text': 'Naye video ke liye jagah nahi. Purane projects delete karo?', 'line': 1},
+             'lines': [
+                 ('Pehle problem *samjho*.', 'पहले प्रॉब्लम समझो।'),
+                 ('Reels ke projects *bahut* jagah lete hain.', 'रील्स के प्रोजेक्ट्स बहुत जगह लेते हैं।'),
+                 ('Phone full, to purane projects *delete*.', 'फ़ोन फ़ुल, तो पुराने प्रोजेक्ट्स डिलीट।'),
+                 ('Aur phir wo *edit* wapas nahi milta.', 'और फिर वो एडिट वापस नहीं मिलता।'),
+             ]},
+            {'label': '02 · naya', 'graphic': {'kind': 'number', 'label': 'FREE CLOUD · EDITS APP', 'from': '0 GB', 'to': '10 GB', 'badge': 'FREE', 'switchLine': 1},
+             'lines': [
+                 ('Ab Edits me *cloud* aa gaya hai.', 'अब एडिट्स में क्लाउड आ गया है।'),
+                 ('Har user ko *10GB* free.', 'हर यूज़र को दस जीबी फ़्री।'),
+                 ('iPhone aur *Android* dono pe.', 'आईफ़ोन और एंड्रॉइड दोनों पे।'),
+             ]},
+            {'label': '03 · kaise', 'graphic': {'kind': 'phone', 'title': 'Edits · project', 'rows': ['Duplicate', 'Export', 'Sync to cloud'], 'toggle': 2, 'toggleLine': 1},
+             'lines': [
+                 ('Edits app kholo, apne *project* pe jao.', 'एडिट्स ऐप खोलो, अपने प्रोजेक्ट पे जाओ।'),
+                 ('Project ko *cloud* me sync karo.', 'प्रोजेक्ट को क्लाउड में सिंक करो।'),
+                 ('Kaunsa project jaaye, *aap* chuno.', 'कौनसा प्रोजेक्ट जाए, आप चुनो।'),
+                 ('Sab kuch *automatic* nahi jaata.', 'सब कुछ ऑटोमैटिक नहीं जाता।'),
+                 ('Phone se hatao, cloud me *safe*.', 'फ़ोन से हटाओ, क्लाउड में सेफ़।'),
+             ]},
+            {'label': '04 · plans', 'graphic': {'kind': 'table', 'head': ['', 'Free', 'Edits Plus'], 'rows': [
+                ['Cloud storage', '10 GB', '200 GB'],
+                ['Price / mahina', '$0', '$4.99'],
+                ['AI feature limits', 'Normal', 'Zyada'],
+            ], 'rowLines': [0, 2, 3]},
+             'lines': [
+                 ('Free me *10GB*.', 'फ़्री में दस जीबी।'),
+                 ('Zyada chahiye? *Edits Plus* me 200GB.', 'ज़्यादा चाहिए? एडिट्स प्लस में दो सौ जीबी।'),
+                 ('Price *4.99 dollar* mahina.', 'प्राइस चार पॉइंट नौ नौ डॉलर महीना।'),
+                 ('Saath me AI features ki *limit* bhi zyada.', 'साथ में एआई फ़ीचर्स की लिमिट भी ज़्यादा।'),
+                 ('India ka price app me *check* karo.', 'इंडिया का प्राइस ऐप में चेक करो।'),
+             ]},
+            {'label': '05 · limits', 'graphic': {'kind': 'checklist', 'title': 'Abhi ki *limits*', 'items': [
+                {'text': 'iPhone ↔ Android transfer', 'ok': False, 'line': 1},
+                {'text': 'Desktop version', 'ok': False, 'line': 2},
+                {'text': 'Nahi dikha? App update karo', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('Kuch *limits* bhi hain.', 'कुछ लिमिट्स भी हैं।'),
+                 ('iPhone se Android pe project *nahi* jaata.', 'आईफ़ोन से एंड्रॉइड पे प्रोजेक्ट नहीं जाता।'),
+                 ('*Desktop* version abhi aana baaki hai.', 'डेस्कटॉप वर्ज़न अभी आना बाक़ी है।'),
+                 ('Aur rollout *dheere* dheere ho raha hai.', 'और रोलआउट धीरे धीरे हो रहा है।'),
+             ]},
+            {'label': '06 · workflow', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'STEP 1', 'title': 'Shoot'}, {'top': 'STEP 2', 'title': 'Edits me cut'}, {'top': 'STEP 3', 'title': 'Cloud sync'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Mera *workflow* suno.', 'मेरा वर्कफ़्लो सुनो।'),
+                 ('Shoot karo, Edits me *cut* karo,', 'शूट करो, एडिट्स में कट करो,'),
+                 ('post ke baad project *cloud* me daalo.', 'पोस्ट के बाद प्रोजेक्ट क्लाउड में डालो।'),
+                 ('Phone *khali*, edit safe.', 'फ़ोन ख़ाली, एडिट सेफ़।'),
+                 ('Aur purana edit *kabhi bhi* wapas.', 'और पुराना एडिट कभी भी वापस।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'CLOUD'},
+             'lines': [
+                 ('Aapke phone me kitni *storage* bachi hai?', 'आपके फ़ोन में कितनी स्टोरेज बची है?'),
+                 ('Ya roz kuch *delete* karte ho?', 'या रोज़ कुछ डिलीट करते हो?'),
+                 ('Comment me *CLOUD* likho,', 'कमेंट में क्लाउड लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 14 ────────────────────────────────────────────────────────────
+    {
+        'id': 'ig-story-edit',
+        'title': 'Instagram Story edit',
+        'sections': [
+            {'label': 'typo?', 'graphic': {'kind': 'title', 'kicker': 'INSTAGRAM STORIES', 'big': 'Story me *typo*?\nAb edit karo', 'sub': '15 minute ka window'},
+             'lines': [
+                 ('Story post ki, aur *typo* reh gaya?', 'स्टोरी पोस्ट की, और टाइपो रह गया?'),
+                 ('Ab *delete* karne ki zarurat nahi.', 'अब डिलीट करने की ज़रूरत नहीं।'),
+                 ('Instagram Story ab post ke baad *edit* hoti hai.', 'इंस्टाग्राम स्टोरी अब पोस्ट के बाद एडिट होती है।'),
+                 ('Creators ke liye ye *bahut* kaam ka update hai.', 'क्रिएटर्स के लिए ये बहुत काम का अपडेट है।'),
+             ]},
+            {'label': '01 · window', 'graphic': {'kind': 'number', 'label': 'EDIT WINDOW · post ke baad', 'from': '0 min', 'to': '15 min', 'badge': 'NEW', 'switchLine': 1},
+             'lines': [
+                 ('Pehle koi option *nahi* tha.', 'पहले कोई ऑप्शन नहीं था।'),
+                 ('Ab post ke baad *15 minute* tak edit kar sakte ho.', 'अब पोस्ट के बाद पंद्रह मिनट तक एडिट कर सकते हो।'),
+                 ('15 minute ke baad, *lock*.', 'पंद्रह मिनट के बाद, लॉक।'),
+                 ('Instagram head *Adam Mosseri* ne announce kiya.', 'इंस्टाग्राम हेड एडम मोसेरी ने अनाउंस किया।'),
+             ]},
+            {'label': '02 · kya badlega', 'graphic': {'kind': 'checklist', 'title': 'Kya *edit* hoga?', 'items': [
+                {'text': 'Text', 'ok': True, 'line': 1},
+                {'text': 'Music', 'ok': True, 'line': 2},
+                {'text': 'Stickers · drawings', 'ok': True, 'line': 3},
+                {'text': 'Photo ya video badalna', 'ok': False, 'line': 4},
+            ]},
+             'lines': [
+                 ('Kya kya badal sakte ho?', 'क्या क्या बदल सकते हो?'),
+                 ('Story ka *text*,', 'स्टोरी का टेक्स्ट,'),
+                 ('uska *music*,', 'उसका म्यूज़िक,'),
+                 ('stickers aur *drawings*.', 'स्टिकर्स और ड्रॉइंग्स।'),
+                 ('Par photo ya video *swap* nahi hoga.', 'पर फ़ोटो या वीडियो स्वैप नहीं होगा।'),
+             ]},
+            {'label': '03 · kaise', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'STEP 1', 'title': 'Story kholo'}, {'top': 'STEP 2', 'title': '··· → Edit story'}, {'top': 'STEP 3', 'title': 'Save'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Kaise karna hai?', 'कैसे करना है?'),
+                 ('Apni story kholo, neeche *three dots*.', 'अपनी स्टोरी खोलो, नीचे थ्री डॉट्स।'),
+                 ('*Edit story* pe tap karo.', 'एडिट स्टोरी पे टैप करो।'),
+                 ('Badlav karo, aur *save*.', 'बदलाव करो, और सेव।'),
+                 ('Bas *15 minute* ke andar.', 'बस पंद्रह मिनट के अंदर।'),
+             ]},
+            {'label': '04 · fayda', 'graphic': {'kind': 'compare', 'left': {'label': 'Delete + repost', 'value': 'Views zero', 'ok': False}, 'right': {'label': 'Edit story', 'value': 'Views safe', 'ok': True}},
+             'lines': [
+                 ('Sabse bada *fayda*?', 'सबसे बड़ा फ़ायदा?'),
+                 ('Delete karke repost kiya, to views *zero* se shuru.', 'डिलीट करके रिपोस्ट किया, तो व्यूज़ ज़ीरो से शुरू।'),
+                 ('Edit karo, to views, likes, replies *safe*.', 'एडिट करो, तो व्यूज़, लाइक्स, रिप्लाइज़ सेफ़।'),
+                 ('Isliye ab *delete* mat karo, edit karo.', 'इसलिए अब डिलीट मत करो, एडिट करो।'),
+             ]},
+            {'label': '05 · dhyan do', 'graphic': {'kind': 'alert', 'app': 'Edited label', 'title': 'Edited', 'text': 'Viewers ko dikhega ki story edit hui hai.', 'line': 1},
+             'lines': [
+                 ('Ek baat *dhyan* rakho.', 'एक बात ध्यान रखो।'),
+                 ('Edit ki hui story pe *Edited* label lagega.', 'एडिट की हुई स्टोरी पे एडिटेड लेबल लगेगा।'),
+                 ('Option nahi dikh raha? App *update* karo.', 'ऑप्शन नहीं दिख रहा? ऐप अपडेट करो।'),
+                 ('Rollout *dheere* dheere aa raha hai.', 'रोलआउट धीरे धीरे आ रहा है।'),
+             ]},
+            {'label': '06 · tip', 'graphic': {'kind': 'chat', 'who': 'Pro tip', 'text': 'Post karte hi apni story ek baar khud dekho: spelling, link, sticker.', 'note': '15 min ke andar fix'},
+             'lines': [
+                 ('Meri ek *tip*.', 'मेरी एक टिप।'),
+                 ('Post karte hi ek baar *khud* check karo.', 'पोस्ट करते ही एक बार ख़ुद चेक करो।'),
+                 ('Spelling, link, *sticker*.', 'स्पेलिंग, लिंक, स्टिकर।'),
+                 ('Brand ke liye ye *sabse* zaroori hai.', 'ब्रांड के लिए ये सबसे ज़रूरी है।'),
+                 ('Galti mili? *15 minute* ke andar fix.', 'ग़लती मिली? पंद्रह मिनट के अंदर फ़िक्स।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'EDIT'},
+             'lines': [
+                 ('Ye feature kaisa laga?', 'ये फ़ीचर कैसा लगा?'),
+                 ('Aapse kitni baar *typo* hua hai?', 'आपसे कितनी बार टाइपो हुआ है?'),
+                 ('Comment me *EDIT* likho,', 'कमेंट में एडिट लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 15 ────────────────────────────────────────────────────────────
+    {
+        'id': 'ig-90-min-video',
+        'title': 'Instagram 90 minute videos',
+        'sections': [
+            {'label': '90 minute?', 'graphic': {'kind': 'title', 'kicker': 'INSTAGRAM · TEST', 'big': 'Instagram pe\n*90 minute* video', 'sub': 'Naam: Features'},
+             'lines': [
+                 ('Instagram pe ab *90 minute* ki video?', 'इंस्टाग्राम पे अब नब्बे मिनट की वीडियो?'),
+                 ('Haan, iska test *chal* raha hai.', 'हाँ, इसका टेस्ट चल रहा है।'),
+                 ('Is format ka naam hai *Features*.', 'इस फ़ॉर्मेट का नाम है फ़ीचर्स।'),
+             ]},
+            {'label': '01 · lambi video', 'graphic': {'kind': 'number', 'label': 'VIDEO LENGTH · test', 'from': 'Reel', 'to': '90 min', 'badge': 'HORIZONTAL', 'switchLine': 1},
+             'lines': [
+                 ('Ye *horizontal* video hai, YouTube jaisi.', 'ये हॉरिज़ॉन्टल वीडियो है, यूट्यूब जैसी।'),
+                 ('Ek video *90 minute* tak.', 'एक वीडियो नब्बे मिनट तक।'),
+                 ('Podcast, interview, *poori* film jaisa content.', 'पॉडकास्ट, इंटरव्यू, पूरी फ़िल्म जैसा कंटेंट।'),
+                 ('Final limit abhi *tay* nahi hai.', 'फ़ाइनल लिमिट अभी तय नहीं है।'),
+             ]},
+            {'label': '02 · kahan', 'graphic': {'kind': 'checklist', 'title': 'Test *kahan* chal raha?', 'items': [
+                {'text': 'Brazil', 'ok': True, 'line': 0},
+                {'text': 'US · select creators', 'ok': True, 'line': 1},
+                {'text': 'India · abhi date nahi', 'ok': False, 'line': 2},
+            ]},
+             'lines': [
+                 ('Test pehle *Brazil* me shuru hua,', 'टेस्ट पहले ब्राज़ील में शुरू हुआ,'),
+                 ('phir US ke *kuch* creators ke saath.', 'फिर यूएस के कुछ क्रिएटर्स के साथ।'),
+                 ('India ke liye abhi koi *date* nahi.', 'इंडिया के लिए अभी कोई डेट नहीं।'),
+                 ('US me ise *hazaaron* creators tak le jaane ka plan hai.', 'यूएस में इसे हज़ारों क्रिएटर्स तक ले जाने का प्लान है।'),
+             ]},
+            {'label': '03 · kya naya', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'FEED', 'title': 'Feed + Explore'}, {'top': 'TV', 'title': 'TV pe dekho'}, {'top': '8 REELS', 'title': 'Clips as Reels'},
+            ], 'nextLine': 0},
+             'lines': [
+                 ('Ye videos *feed* aur Explore me dikhengi.', 'ये वीडियोज़ फ़ीड और एक्सप्लोर में दिखेंगी।'),
+                 ('Viewers inhe *TV* pe bhi bhej sakte hain.', 'व्यूअर्स इन्हें टीवी पे भी भेज सकते हैं।'),
+                 ('Aur ek video se *8 reels* tak jod sakte ho.', 'और एक वीडियो से आठ रील्स तक जोड़ सकते हो।'),
+                 ('Iska naam hai *Clips as Reels*.', 'इसका नाम है क्लिप्स ऐज़ रील्स।'),
+             ]},
+            {'label': '04 · paisa', 'graphic': {'kind': 'compare', 'left': {'label': 'Instagram Features', 'value': 'Ad share abhi nahi', 'ok': False}, 'right': {'label': 'YouTube', 'value': '55% ad share', 'ok': True}},
+             'lines': [
+                 ('Ab sabse bada *sawaal*, paisa?', 'अब सबसे बड़ा सवाल, पैसा?'),
+                 ('Instagram abhi *ad revenue* share nahi kar raha.', 'इंस्टाग्राम अभी ऐड रेवेन्यू शेयर नहीं कर रहा।'),
+                 ('YouTube creators ko *55%* deta hai.', 'यूट्यूब क्रिएटर्स को पचपन परसेंट देता है।'),
+                 ('Par Instagram ne aage ke liye *mana* nahi kiya.', 'पर इंस्टाग्राम ने आगे के लिए मना नहीं किया।'),
+             ]},
+            {'label': '05 · kyun', 'graphic': {'kind': 'title', 'kicker': 'KYUN?', 'big': 'Seedhi *YouTube*\nse takkar', 'sub': 'Phone se TV tak'},
+             'lines': [
+                 ('Ye move *kyun*?', 'ये मूव क्यों?'),
+                 ('Instagram chahta hai viewers *YouTube* pe na jaayein.', 'इंस्टाग्राम चाहता है व्यूअर्स यूट्यूब पे न जाएँ।'),
+                 ('Aur ab *TV* pe bhi seedhi takkar hai.', 'और अब टीवी पे भी सीधी टक्कर है।'),
+             ]},
+            {'label': '06 · strategy', 'graphic': {'kind': 'chat', 'who': 'Creator strategy', 'text': 'Long video YouTube pe rakho. Instagram pe uske best clips reels banao.', 'note': 'Videos exclusive nahi · dono jagah daalo'},
+             'lines': [
+                 ('To aap kya karo?', 'तो आप क्या करो?'),
+                 ('Long video ka *main* ghar abhi YouTube hai.', 'लॉन्ग वीडियो का मेन घर अभी यूट्यूब है।'),
+                 ('Instagram pe uske best *clips* daalo.', 'इंस्टाग्राम पे उसके बेस्ट क्लिप्स डालो।'),
+                 ('Videos *exclusive* nahi hain, dono jagah chal sakti hain.', 'वीडियोज़ एक्सक्लूसिव नहीं हैं, दोनों जगह चल सकती हैं।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'LONG'},
+             'lines': [
+                 ('Instagram pe lambi video *dekhoge*?', 'इंस्टाग्राम पे लंबी वीडियो देखोगे?'),
+                 ('Ya YouTube hi *best* hai?', 'या यूट्यूब ही बेस्ट है?'),
+                 ('Comment me *LONG* likho,', 'कमेंट में लॉन्ग लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+]

@@ -1,0 +1,296 @@
+{
+ "id": "ig-90-min-video",
+ "title": "Instagram 90 minute videos",
+ "duration": 64.808,
+ "sections": [
+  {
+   "label": "90 minute?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "INSTAGRAM · TEST",
+    "big": "Instagram pe\n*90 minute* video",
+    "sub": "Naam: Features"
+   },
+   "lines": [
+    {
+     "cap": "Instagram pe ab *90 minute* ki video?",
+     "start": 0.12,
+     "dur": 2.091
+    },
+    {
+     "cap": "Haan, iska test *chal* raha hai.",
+     "start": 2.291,
+     "dur": 1.887
+    },
+    {
+     "cap": "Is format ka naam hai *Features*.",
+     "start": 4.258,
+     "dur": 1.885
+    }
+   ],
+   "start": 0,
+   "end": 6.282
+  },
+  {
+   "label": "01 · lambi video",
+   "graphic": {
+    "kind": "number",
+    "label": "VIDEO LENGTH · test",
+    "from": "Reel",
+    "to": "90 min",
+    "badge": "HORIZONTAL",
+    "switchLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Ye *horizontal* video hai, YouTube jaisi.",
+     "start": 6.422,
+     "dur": 2.601
+    },
+    {
+     "cap": "Ek video *90 minute* tak.",
+     "start": 9.103,
+     "dur": 1.665
+    },
+    {
+     "cap": "Podcast, interview, *poori* film jaisa content.",
+     "start": 10.848,
+     "dur": 3.005
+    },
+    {
+     "cap": "Final limit abhi *tay* nahi hai.",
+     "start": 13.933,
+     "dur": 1.6
+    }
+   ],
+   "start": 6.282,
+   "end": 15.673
+  },
+  {
+   "label": "02 · kahan",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Test *kahan* chal raha?",
+    "items": [
+     {
+      "text": "Brazil",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "US · select creators",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "India · abhi date nahi",
+      "ok": false,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Test pehle *Brazil* me shuru hua,",
+     "start": 15.813,
+     "dur": 1.682
+    },
+    {
+     "cap": "phir US ke *kuch* creators ke saath.",
+     "start": 17.575,
+     "dur": 1.936
+    },
+    {
+     "cap": "India ke liye abhi koi *date* nahi.",
+     "start": 19.591,
+     "dur": 1.707
+    },
+    {
+     "cap": "US me ise *hazaaron* creators tak le jaane ka plan hai.",
+     "start": 21.379,
+     "dur": 2.927
+    }
+   ],
+   "start": 15.673,
+   "end": 24.446
+  },
+  {
+   "label": "03 · kya naya",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "FEED",
+      "title": "Feed + Explore"
+     },
+     {
+      "top": "TV",
+      "title": "TV pe dekho"
+     },
+     {
+      "top": "8 REELS",
+      "title": "Clips as Reels"
+     }
+    ],
+    "nextLine": 0
+   },
+   "lines": [
+    {
+     "cap": "Ye videos *feed* aur Explore me dikhengi.",
+     "start": 24.586,
+     "dur": 2.352
+    },
+    {
+     "cap": "Viewers inhe *TV* pe bhi bhej sakte hain.",
+     "start": 27.018,
+     "dur": 2.124
+    },
+    {
+     "cap": "Aur ek video se *8 reels* tak jod sakte ho.",
+     "start": 29.221,
+     "dur": 2.797
+    },
+    {
+     "cap": "Iska naam hai *Clips as Reels*.",
+     "start": 32.098,
+     "dur": 1.531
+    }
+   ],
+   "start": 24.446,
+   "end": 33.769
+  },
+  {
+   "label": "04 · paisa",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Instagram Features",
+     "value": "Ad share abhi nahi",
+     "ok": false
+    },
+    "right": {
+     "label": "YouTube",
+     "value": "55% ad share",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Ab sabse bada *sawaal*, paisa?",
+     "start": 33.909,
+     "dur": 1.585
+    },
+    {
+     "cap": "Instagram abhi *ad revenue* share nahi kar raha.",
+     "start": 35.574,
+     "dur": 2.58
+    },
+    {
+     "cap": "YouTube creators ko *55%* deta hai.",
+     "start": 38.234,
+     "dur": 2.366
+    },
+    {
+     "cap": "Par Instagram ne aage ke liye *mana* nahi kiya.",
+     "start": 40.679,
+     "dur": 2.269
+    }
+   ],
+   "start": 33.769,
+   "end": 43.088
+  },
+  {
+   "label": "05 · kyun",
+   "graphic": {
+    "kind": "title",
+    "kicker": "KYUN?",
+    "big": "Seedhi *YouTube*\nse takkar",
+    "sub": "Phone se TV tak"
+   },
+   "lines": [
+    {
+     "cap": "Ye move *kyun*?",
+     "start": 43.228,
+     "dur": 0.834
+    },
+    {
+     "cap": "Instagram chahta hai viewers *YouTube* pe na jaayein.",
+     "start": 44.142,
+     "dur": 2.563
+    },
+    {
+     "cap": "Aur ab *TV* pe bhi seedhi takkar hai.",
+     "start": 46.785,
+     "dur": 1.809
+    }
+   ],
+   "start": 43.088,
+   "end": 48.734
+  },
+  {
+   "label": "06 · strategy",
+   "graphic": {
+    "kind": "chat",
+    "who": "Creator strategy",
+    "text": "Long video YouTube pe rakho. Instagram pe uske best clips reels banao.",
+    "note": "Videos exclusive nahi · dono jagah daalo"
+   },
+   "lines": [
+    {
+     "cap": "To aap kya karo?",
+     "start": 48.874,
+     "dur": 0.786
+    },
+    {
+     "cap": "Long video ka *main* ghar abhi YouTube hai.",
+     "start": 49.741,
+     "dur": 2.29
+    },
+    {
+     "cap": "Instagram pe uske best *clips* daalo.",
+     "start": 52.111,
+     "dur": 2.155
+    },
+    {
+     "cap": "Videos *exclusive* nahi hain, dono jagah chal sakti hain.",
+     "start": 54.346,
+     "dur": 3.313
+    }
+   ],
+   "start": 48.734,
+   "end": 57.799
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "LONG"
+   },
+   "lines": [
+    {
+     "cap": "Instagram pe lambi video *dekhoge*?",
+     "start": 57.939,
+     "dur": 2.005
+    },
+    {
+     "cap": "Ya YouTube hi *best* hai?",
+     "start": 60.023,
+     "dur": 1.198
+    },
+    {
+     "cap": "Comment me *LONG* likho,",
+     "start": 61.301,
+     "dur": 1.058
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 62.439,
+     "dur": 0.869
+    }
+   ],
+   "start": 57.799,
+   "end": 64.808
+  }
+ ]
+}

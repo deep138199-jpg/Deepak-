@@ -8,5 +8,10 @@ import r6 from './ig-trial-reels.json';
 import r7 from './ai-editor-tools.json';
 import r8 from './script-prompt.json';
 import r9 from './shorts-photos.json';
+import r10 from './meta-muse-india.json';
+import r11 from './yt-ai-music-payout.json';
+import r12 from './ig-edits-cloud.json';
+import r13 from './ig-story-edit.json';
+import r14 from './ig-90-min-video.json';
 
-export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9];
+export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14];

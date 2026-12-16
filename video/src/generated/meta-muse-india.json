@@ -1,0 +1,349 @@
+{
+ "id": "meta-muse-india",
+ "title": "Meta Muse India me",
+ "duration": 63.659,
+ "sections": [
+  {
+   "label": "aaj ki khabar",
+   "graphic": {
+    "kind": "title",
+    "kicker": "AAJ · 16 DEC 2026 · META",
+    "big": "Meta *Muse*\nIndia me aa gaya",
+    "sub": "Chatbot nahi, AI agent"
+   },
+   "lines": [
+    {
+     "cap": "Meta ka naya AI agent *Muse*,",
+     "start": 0.12,
+     "dur": 2.126
+    },
+    {
+     "cap": "aaj se *India* me launch ho gaya.",
+     "start": 2.326,
+     "dur": 1.671
+    },
+    {
+     "cap": "Aur ye normal *chatbot* nahi hai.",
+     "start": 4.076,
+     "dur": 1.766
+    }
+   ],
+   "start": 0,
+   "end": 5.982
+  },
+  {
+   "label": "01 · farak",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Chatbot",
+     "value": "Sirf baat",
+     "ok": false
+    },
+    "right": {
+     "label": "Muse · agent",
+     "value": "Kaam bhi karta",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Muse sirf *jawab* nahi deta.",
+     "start": 6.122,
+     "dur": 1.585
+    },
+    {
+     "cap": "Chatbot sirf *baat* karta hai,",
+     "start": 7.787,
+     "dur": 1.549
+    },
+    {
+     "cap": "Muse aapke liye *kaam* karta hai.",
+     "start": 9.417,
+     "dur": 1.588
+    },
+    {
+     "cap": "Matlab aap bolo, aur wo *karke* dega.",
+     "start": 11.084,
+     "dur": 2.35
+    }
+   ],
+   "start": 5.982,
+   "end": 13.574
+  },
+  {
+   "label": "02 · kya karega",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Muse *kya* karega?",
+    "items": [
+     {
+      "text": "Online shopping",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "Travel booking",
+      "ok": true,
+      "line": 2
+     },
+     {
+      "text": "Aapki taraf se email",
+      "ok": true,
+      "line": 3
+     },
+     {
+      "text": "Gmail · Calendar · Instagram connect",
+      "ok": true,
+      "line": 4
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "To ye kar kya sakta hai?",
+     "start": 13.714,
+     "dur": 1.072
+    },
+    {
+     "cap": "Online *shopping* kar sakta hai,",
+     "start": 14.866,
+     "dur": 1.459
+    },
+    {
+     "cap": "*travel* book kar sakta hai,",
+     "start": 16.405,
+     "dur": 1.174
+    },
+    {
+     "cap": "aur aapki taraf se *email* bhej sakta hai.",
+     "start": 17.659,
+     "dur": 2.126
+    },
+    {
+     "cap": "Gmail, Calendar aur *Instagram* bhi jod sakte ho.",
+     "start": 19.865,
+     "dur": 2.856
+    }
+   ],
+   "start": 13.574,
+   "end": 22.861
+  },
+  {
+   "label": "03 · india apps",
+   "graphic": {
+    "kind": "tools",
+    "items": [
+     {
+      "abbr": "Zo",
+      "name": "Zomato",
+      "what": "food"
+     },
+     {
+      "abbr": "Sw",
+      "name": "Swiggy",
+      "what": "food"
+     },
+     {
+      "abbr": "Bl",
+      "name": "Blinkit",
+      "what": "grocery"
+     },
+     {
+      "abbr": "BB",
+      "name": "BigBasket",
+      "what": "grocery"
+     },
+     {
+      "abbr": "Pr",
+      "name": "Practo",
+      "what": "health"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Khana mangwana? *Zomato*,",
+     "start": 23.001,
+     "dur": 1.427
+    },
+    {
+     "cap": "ya *Swiggy*.",
+     "start": 24.508,
+     "dur": 0.605
+    },
+    {
+     "cap": "Grocery chahiye? *Blinkit*,",
+     "start": 25.193,
+     "dur": 1.769
+    },
+    {
+     "cap": "ya *BigBasket*.",
+     "start": 27.041,
+     "dur": 0.98
+    },
+    {
+     "cap": "Health ke liye *Practo* aur cult.fit bhi jude hain.",
+     "start": 28.101,
+     "dur": 2.547
+    }
+   ],
+   "start": 22.861,
+   "end": 30.788
+  },
+  {
+   "label": "04 · kahan",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "ABHI",
+      "title": "iPhone app"
+     },
+     {
+      "top": "ABHI",
+      "title": "WhatsApp"
+     },
+     {
+      "top": "JALDI",
+      "title": "Android"
+     }
+    ],
+    "nextLine": 0
+   },
+   "lines": [
+    {
+     "cap": "Abhi ye *iPhone* app pe hai,",
+     "start": 30.928,
+     "dur": 1.519
+    },
+    {
+     "cap": "aur *WhatsApp* pe bhi chalta hai.",
+     "start": 32.526,
+     "dur": 1.573
+    },
+    {
+     "cap": "*Android* jaldi aa raha hai.",
+     "start": 34.18,
+     "dur": 1.258
+    },
+    {
+     "cap": "Free plan hai, aur paid plans *bhi*.",
+     "start": 35.517,
+     "dur": 2.164
+    },
+    {
+     "cap": "Paid ka price app me *check* karo.",
+     "start": 37.761,
+     "dur": 1.673
+    }
+   ],
+   "start": 30.788,
+   "end": 39.575
+  },
+  {
+   "label": "05 · twist",
+   "graphic": {
+    "kind": "alert",
+    "app": "WhatsApp policy",
+    "title": "Rival AI agents bahar",
+    "text": "Business platform pe dusri companies ke general AI assistants ab allowed nahi.",
+    "line": 1
+   },
+   "lines": [
+    {
+     "cap": "Par ek *twist* hai.",
+     "start": 39.715,
+     "dur": 0.935
+    },
+    {
+     "cap": "Kuch din pehle WhatsApp ne *rival* AI agents hata diye.",
+     "start": 40.73,
+     "dur": 3.088
+    },
+    {
+     "cap": "Aur ab wahan Meta ka *Muse* hai.",
+     "start": 43.898,
+     "dur": 1.494
+    },
+    {
+     "cap": "Is pe *competition* ke sawaal uth rahe hain.",
+     "start": 45.472,
+     "dur": 1.969
+    }
+   ],
+   "start": 39.575,
+   "end": 47.58
+  },
+  {
+   "label": "06 · privacy",
+   "graphic": {
+    "kind": "chat",
+    "who": "Privacy tip",
+    "text": "WhatsApp pe Muse sirf wahi dekh sakta hai jo aap uske chat me share karo.",
+    "note": "OTP · bank details share mat karo"
+   },
+   "lines": [
+    {
+     "cap": "Privacy ka kya?",
+     "start": 47.72,
+     "dur": 0.88
+    },
+    {
+     "cap": "WhatsApp pe Muse sirf wahi dekhta hai,",
+     "start": 48.68,
+     "dur": 2.101
+    },
+    {
+     "cap": "jo aap *uske chat* me share karo.",
+     "start": 50.861,
+     "dur": 1.698
+    },
+    {
+     "cap": "Phir bhi *OTP* aur bank details mat do.",
+     "start": 52.639,
+     "dur": 2.407
+    },
+    {
+     "cap": "Aur zaroorat ho tabhi *connect* karo.",
+     "start": 55.126,
+     "dur": 1.694
+    }
+   ],
+   "start": 47.58,
+   "end": 56.96
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "MUSE"
+   },
+   "lines": [
+    {
+     "cap": "Aap Muse *try* karoge?",
+     "start": 57.1,
+     "dur": 1.16
+    },
+    {
+     "cap": "Aur kaunsa kaam *pehle* karwaoge?",
+     "start": 58.34,
+     "dur": 1.756
+    },
+    {
+     "cap": "Comment me *MUSE* likho,",
+     "start": 60.176,
+     "dur": 1.134
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 61.39,
+     "dur": 0.769
+    }
+   ],
+   "start": 56.96,
+   "end": 63.659
+  }
+ ]
+}

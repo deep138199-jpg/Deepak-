@@ -1,0 +1,334 @@
+{
+ "id": "ig-edits-cloud",
+ "title": "Instagram Edits Cloud 10GB",
+ "duration": 64.861,
+ "sections": [
+  {
+   "label": "storage full?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "INSTAGRAM EDITS · DEC 2026",
+    "big": "*10GB* free\ncloud storage",
+    "sub": "Edits Cloud"
+   },
+   "lines": [
+    {
+     "cap": "Phone ki *storage* full rehti hai?",
+     "start": 0.12,
+     "dur": 1.53
+    },
+    {
+     "cap": "Instagram ke Edits app me ab *10GB* free cloud.",
+     "start": 1.73,
+     "dur": 2.754
+    },
+    {
+     "cap": "Naam hai *Edits Cloud*.",
+     "start": 4.564,
+     "dur": 1.325
+    }
+   ],
+   "start": 0,
+   "end": 6.029
+  },
+  {
+   "label": "01 · problem",
+   "graphic": {
+    "kind": "alert",
+    "app": "Phone storage",
+    "title": "Storage full",
+    "text": "Naye video ke liye jagah nahi. Purane projects delete karo?",
+    "line": 1
+   },
+   "lines": [
+    {
+     "cap": "Pehle problem *samjho*.",
+     "start": 6.169,
+     "dur": 1.209
+    },
+    {
+     "cap": "Reels ke projects *bahut* jagah lete hain.",
+     "start": 7.458,
+     "dur": 2.106
+    },
+    {
+     "cap": "Phone full, to purane projects *delete*.",
+     "start": 9.643,
+     "dur": 2.089
+    },
+    {
+     "cap": "Aur phir wo *edit* wapas nahi milta.",
+     "start": 11.813,
+     "dur": 1.957
+    }
+   ],
+   "start": 6.029,
+   "end": 13.909
+  },
+  {
+   "label": "02 · naya",
+   "graphic": {
+    "kind": "number",
+    "label": "FREE CLOUD · EDITS APP",
+    "from": "0 GB",
+    "to": "10 GB",
+    "badge": "FREE",
+    "switchLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Ab Edits me *cloud* aa gaya hai.",
+     "start": 14.049,
+     "dur": 1.539
+    },
+    {
+     "cap": "Har user ko *10GB* free.",
+     "start": 15.668,
+     "dur": 1.517
+    },
+    {
+     "cap": "iPhone aur *Android* dono pe.",
+     "start": 17.265,
+     "dur": 1.907
+    }
+   ],
+   "start": 13.909,
+   "end": 19.313
+  },
+  {
+   "label": "03 · kaise",
+   "graphic": {
+    "kind": "phone",
+    "title": "Edits · project",
+    "rows": [
+     "Duplicate",
+     "Export",
+     "Sync to cloud"
+    ],
+    "toggle": 2,
+    "toggleLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Edits app kholo, apne *project* pe jao.",
+     "start": 19.453,
+     "dur": 2.558
+    },
+    {
+     "cap": "Project ko *cloud* me sync karo.",
+     "start": 22.091,
+     "dur": 1.6
+    },
+    {
+     "cap": "Kaunsa project jaaye, *aap* chuno.",
+     "start": 23.771,
+     "dur": 2.153
+    },
+    {
+     "cap": "Sab kuch *automatic* nahi jaata.",
+     "start": 26.004,
+     "dur": 1.81
+    },
+    {
+     "cap": "Phone se hatao, cloud me *safe*.",
+     "start": 27.894,
+     "dur": 2.039
+    }
+   ],
+   "start": 19.313,
+   "end": 30.073
+  },
+  {
+   "label": "04 · plans",
+   "graphic": {
+    "kind": "table",
+    "head": [
+     "",
+     "Free",
+     "Edits Plus"
+    ],
+    "rows": [
+     [
+      "Cloud storage",
+      "10 GB",
+      "200 GB"
+     ],
+     [
+      "Price / mahina",
+      "$0",
+      "$4.99"
+     ],
+     [
+      "AI feature limits",
+      "Normal",
+      "Zyada"
+     ]
+    ],
+    "rowLines": [
+     0,
+     2,
+     3
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Free me *10GB*.",
+     "start": 30.213,
+     "dur": 0.919
+    },
+    {
+     "cap": "Zyada chahiye? *Edits Plus* me 200GB.",
+     "start": 31.212,
+     "dur": 2.459
+    },
+    {
+     "cap": "Price *4.99 dollar* mahina.",
+     "start": 33.75,
+     "dur": 2.18
+    },
+    {
+     "cap": "Saath me AI features ki *limit* bhi zyada.",
+     "start": 36.011,
+     "dur": 2.404
+    },
+    {
+     "cap": "India ka price app me *check* karo.",
+     "start": 38.494,
+     "dur": 1.718
+    }
+   ],
+   "start": 30.073,
+   "end": 40.352
+  },
+  {
+   "label": "05 · limits",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Abhi ki *limits*",
+    "items": [
+     {
+      "text": "iPhone ↔ Android transfer",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Desktop version",
+      "ok": false,
+      "line": 2
+     },
+     {
+      "text": "Nahi dikha? App update karo",
+      "ok": true,
+      "line": 3
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Kuch *limits* bhi hain.",
+     "start": 40.492,
+     "dur": 1.02
+    },
+    {
+     "cap": "iPhone se Android pe project *nahi* jaata.",
+     "start": 41.592,
+     "dur": 2.255
+    },
+    {
+     "cap": "*Desktop* version abhi aana baaki hai.",
+     "start": 43.927,
+     "dur": 2.292
+    },
+    {
+     "cap": "Aur rollout *dheere* dheere ho raha hai.",
+     "start": 46.299,
+     "dur": 1.847
+    }
+   ],
+   "start": 40.352,
+   "end": 48.285
+  },
+  {
+   "label": "06 · workflow",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "STEP 1",
+      "title": "Shoot"
+     },
+     {
+      "top": "STEP 2",
+      "title": "Edits me cut"
+     },
+     {
+      "top": "STEP 3",
+      "title": "Cloud sync"
+     }
+    ],
+    "nextLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Mera *workflow* suno.",
+     "start": 48.425,
+     "dur": 1.258
+    },
+    {
+     "cap": "Shoot karo, Edits me *cut* karo,",
+     "start": 49.764,
+     "dur": 1.969
+    },
+    {
+     "cap": "post ke baad project *cloud* me daalo.",
+     "start": 51.813,
+     "dur": 1.892
+    },
+    {
+     "cap": "Phone *khali*, edit safe.",
+     "start": 53.784,
+     "dur": 1.577
+    },
+    {
+     "cap": "Aur purana edit *kabhi bhi* wapas.",
+     "start": 55.441,
+     "dur": 1.869
+    }
+   ],
+   "start": 48.285,
+   "end": 57.45
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "CLOUD"
+   },
+   "lines": [
+    {
+     "cap": "Aapke phone me kitni *storage* bachi hai?",
+     "start": 57.59,
+     "dur": 2.03
+    },
+    {
+     "cap": "Ya roz kuch *delete* karte ho?",
+     "start": 59.7,
+     "dur": 1.521
+    },
+    {
+     "cap": "Comment me *CLOUD* likho,",
+     "start": 61.301,
+     "dur": 1.188
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 62.569,
+     "dur": 0.792
+    }
+   ],
+   "start": 57.45,
+   "end": 64.861
+  }
+ ]
+}

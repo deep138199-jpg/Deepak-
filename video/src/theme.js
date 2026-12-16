@@ -22,7 +22,7 @@ if (typeof window !== 'undefined' && 'FontFace' in window) {
 
 // Brand placeholders: swap these once the real brand is decided.
 export const BRAND = {
-  handle: '@deepak',
+  handle: '@deepaksonitalks',
   name: 'DEEPAK',
 };
 

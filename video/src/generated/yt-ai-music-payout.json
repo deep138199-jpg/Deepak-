@@ -1,0 +1,303 @@
+{
+ "id": "yt-ai-music-payout",
+ "title": "YouTube AI music payout",
+ "duration": 64.312,
+ "sections": [
+  {
+   "label": "naya rule",
+   "graphic": {
+    "kind": "title",
+    "kicker": "4 DEC 2026 · YOUTUBE",
+    "big": "AI gaanon ki\n*kamai* kam",
+    "sub": "YouTube Music · Premium"
+   },
+   "lines": [
+    {
+     "cap": "AI se gaane bana ke *paisa* kama rahe ho?",
+     "start": 0.12,
+     "dur": 1.971
+    },
+    {
+     "cap": "YouTube ne *rule* badal diya.",
+     "start": 2.171,
+     "dur": 1.422
+    },
+    {
+     "cap": "4 December ko *announce* hua.",
+     "start": 3.673,
+     "dur": 1.537
+    }
+   ],
+   "start": 0,
+   "end": 5.35
+  },
+  {
+   "label": "01 · kya badla",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Premium · Music payout",
+     "value": "Ab nahi",
+     "ok": false
+    },
+    "right": {
+     "label": "Ad revenue",
+     "value": "Abhi bhi",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Ads ka paisa *abhi bhi* milega.",
+     "start": 5.49,
+     "dur": 1.55
+    },
+    {
+     "cap": "Par *Premium* aur Music subscription ka hissa,",
+     "start": 7.12,
+     "dur": 2.652
+    },
+    {
+     "cap": "poore AI gaanon ko *nahi* milega.",
+     "start": 9.852,
+     "dur": 1.768
+    },
+    {
+     "cap": "Gaana platform pe *rahega*, delete nahi hoga.",
+     "start": 11.7,
+     "dur": 2.722
+    }
+   ],
+   "start": 5.35,
+   "end": 14.562
+  },
+  {
+   "label": "02 · kis pe",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Kis gaane pe *lagega*?",
+    "items": [
+     {
+      "text": "Poora AI se bana gaana",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Insaan ki awaaz + AI beat",
+      "ok": true,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Ab dhyan se suno.",
+     "start": 14.702,
+     "dur": 1.029
+    },
+    {
+     "cap": "Rule sirf *fully* AI gaanon pe hai.",
+     "start": 15.811,
+     "dur": 1.937
+    },
+    {
+     "cap": "Insaan ki awaaz, AI ka beat? Wo *partially* AI hai.",
+     "start": 17.827,
+     "dur": 3.375
+    },
+    {
+     "cap": "Wo abhi bhi *eligible* hai.",
+     "start": 21.282,
+     "dur": 1.475
+    }
+   ],
+   "start": 14.562,
+   "end": 22.897
+  },
+  {
+   "label": "03 · kyun",
+   "graphic": {
+    "kind": "title",
+    "kicker": "KYUN?",
+    "big": "Real artists ka\n*hissa*",
+    "sub": "AI gaanon ki thok production"
+   },
+   "lines": [
+    {
+     "cap": "YouTube ne aisa *kyun* kiya?",
+     "start": 23.037,
+     "dur": 1.558
+    },
+    {
+     "cap": "Log AI se *thok* me gaane bana rahe the.",
+     "start": 24.675,
+     "dur": 2.328
+    },
+    {
+     "cap": "Subscription ka paisa *real* artists tak pahunche,",
+     "start": 27.083,
+     "dur": 2.65
+    },
+    {
+     "cap": "yahi iska *maksad* lagta hai.",
+     "start": 29.813,
+     "dur": 1.652
+    }
+   ],
+   "start": 22.897,
+   "end": 31.605
+  },
+  {
+   "label": "04 · voice clone",
+   "graphic": {
+    "kind": "alert",
+    "app": "Likeness detection",
+    "title": "AI voice clone mila",
+    "text": "Kisi ne artist ki singing voice copy ki hai.",
+    "line": 1
+   },
+   "lines": [
+    {
+     "cap": "Saath me ek naya *tool* bhi aaya.",
+     "start": 31.745,
+     "dur": 2.101
+    },
+    {
+     "cap": "Singing voice ka *clone* pakadne wala.",
+     "start": 33.926,
+     "dur": 2.137
+    },
+    {
+     "cap": "Artist ki awaaz *copy* ki, to pakdi jayegi.",
+     "start": 36.142,
+     "dur": 2.696
+    },
+    {
+     "cap": "Iska rollout *shuru* ho chuka hai.",
+     "start": 38.919,
+     "dur": 1.735
+    },
+    {
+     "cap": "Universal Music ne ise *meaningful* step bataya.",
+     "start": 40.734,
+     "dur": 2.583
+    }
+   ],
+   "start": 31.605,
+   "end": 43.457
+  },
+  {
+   "label": "05 · abhi clear nahi",
+   "graphic": {
+    "kind": "chat",
+    "who": "Abhi clear nahi",
+    "text": "Sab gaanon pe kab tak? Kaun se desh? Purane gaane? YouTube ne abhi nahi bataya.",
+    "note": "Official update ka wait karo"
+   },
+   "lines": [
+    {
+     "cap": "Kuch baatein abhi *clear* nahi hain.",
+     "start": 43.597,
+     "dur": 1.659
+    },
+    {
+     "cap": "Kab tak *sab* gaanon pe lagega,",
+     "start": 45.336,
+     "dur": 1.557
+    },
+    {
+     "cap": "kaun se *desh*,",
+     "start": 46.973,
+     "dur": 0.783
+    },
+    {
+     "cap": "aur *purane* gaanon ka kya hoga.",
+     "start": 47.836,
+     "dur": 1.725
+    }
+   ],
+   "start": 43.457,
+   "end": 49.701
+  },
+  {
+   "label": "06 · aap kya karo",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Aap kya *karo*?",
+    "items": [
+     {
+      "text": "Apni awaaz ya instrument jodo",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "AI ko tool banao",
+      "ok": true,
+      "line": 2
+     },
+     {
+      "text": "Sirf AI se bulk upload",
+      "ok": false,
+      "line": 3
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "To creators kya karein?",
+     "start": 49.841,
+     "dur": 1.085
+    },
+    {
+     "cap": "Apni *awaaz* ya instrument jodo.",
+     "start": 51.006,
+     "dur": 1.945
+    },
+    {
+     "cap": "AI ko *tool* banao, poora kaam nahi.",
+     "start": 53.03,
+     "dur": 2.096
+    },
+    {
+     "cap": "Sirf AI se *bulk* upload? Ab ghaate ka sauda.",
+     "start": 55.206,
+     "dur": 2.673
+    }
+   ],
+   "start": 49.701,
+   "end": 58.019
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "MUSIC"
+   },
+   "lines": [
+    {
+     "cap": "Aap AI music banate ho?",
+     "start": 58.159,
+     "dur": 1.427
+    },
+    {
+     "cap": "Ya sirf *sunte* ho?",
+     "start": 59.666,
+     "dur": 1.024
+    },
+    {
+     "cap": "Comment me *MUSIC* likho,",
+     "start": 60.771,
+     "dur": 1.148
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 61.999,
+     "dur": 0.813
+    }
+   ],
+   "start": 58.019,
+   "end": 64.312
+  }
+ ]
+}

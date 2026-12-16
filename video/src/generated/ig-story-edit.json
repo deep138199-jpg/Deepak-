@@ -1,0 +1,327 @@
+{
+ "id": "ig-story-edit",
+ "title": "Instagram Story edit",
+ "duration": 66.91,
+ "sections": [
+  {
+   "label": "typo?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "INSTAGRAM STORIES",
+    "big": "Story me *typo*?\nAb edit karo",
+    "sub": "15 minute ka window"
+   },
+   "lines": [
+    {
+     "cap": "Story post ki, aur *typo* reh gaya?",
+     "start": 0.12,
+     "dur": 1.845
+    },
+    {
+     "cap": "Ab *delete* karne ki zarurat nahi.",
+     "start": 2.045,
+     "dur": 1.729
+    },
+    {
+     "cap": "Instagram Story ab post ke baad *edit* hoti hai.",
+     "start": 3.855,
+     "dur": 2.697
+    },
+    {
+     "cap": "Creators ke liye ye *bahut* kaam ka update hai.",
+     "start": 6.631,
+     "dur": 2.307
+    }
+   ],
+   "start": 0,
+   "end": 9.078
+  },
+  {
+   "label": "01 · window",
+   "graphic": {
+    "kind": "number",
+    "label": "EDIT WINDOW · post ke baad",
+    "from": "0 min",
+    "to": "15 min",
+    "badge": "NEW",
+    "switchLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Pehle koi option *nahi* tha.",
+     "start": 9.218,
+     "dur": 1.366
+    },
+    {
+     "cap": "Ab post ke baad *15 minute* tak edit kar sakte ho.",
+     "start": 10.665,
+     "dur": 2.739
+    },
+    {
+     "cap": "15 minute ke baad, *lock*.",
+     "start": 13.484,
+     "dur": 1.645
+    },
+    {
+     "cap": "Instagram head *Adam Mosseri* ne announce kiya.",
+     "start": 15.208,
+     "dur": 2.464
+    }
+   ],
+   "start": 9.078,
+   "end": 17.812
+  },
+  {
+   "label": "02 · kya badlega",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Kya *edit* hoga?",
+    "items": [
+     {
+      "text": "Text",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "Music",
+      "ok": true,
+      "line": 2
+     },
+     {
+      "text": "Stickers · drawings",
+      "ok": true,
+      "line": 3
+     },
+     {
+      "text": "Photo ya video badalna",
+      "ok": false,
+      "line": 4
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Kya kya badal sakte ho?",
+     "start": 17.952,
+     "dur": 1.07
+    },
+    {
+     "cap": "Story ka *text*,",
+     "start": 19.103,
+     "dur": 0.98
+    },
+    {
+     "cap": "uska *music*,",
+     "start": 20.163,
+     "dur": 0.875
+    },
+    {
+     "cap": "stickers aur *drawings*.",
+     "start": 21.118,
+     "dur": 1.104
+    },
+    {
+     "cap": "Par photo ya video *swap* nahi hoga.",
+     "start": 22.302,
+     "dur": 2.076
+    }
+   ],
+   "start": 17.812,
+   "end": 24.518
+  },
+  {
+   "label": "03 · kaise",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "STEP 1",
+      "title": "Story kholo"
+     },
+     {
+      "top": "STEP 2",
+      "title": "··· → Edit story"
+     },
+     {
+      "top": "STEP 3",
+      "title": "Save"
+     }
+    ],
+    "nextLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Kaise karna hai?",
+     "start": 24.658,
+     "dur": 0.79
+    },
+    {
+     "cap": "Apni story kholo, neeche *three dots*.",
+     "start": 25.528,
+     "dur": 2.374
+    },
+    {
+     "cap": "*Edit story* pe tap karo.",
+     "start": 27.982,
+     "dur": 1.377
+    },
+    {
+     "cap": "Badlav karo, aur *save*.",
+     "start": 29.44,
+     "dur": 1.483
+    },
+    {
+     "cap": "Bas *15 minute* ke andar.",
+     "start": 31.002,
+     "dur": 1.511
+    }
+   ],
+   "start": 24.518,
+   "end": 32.653
+  },
+  {
+   "label": "04 · fayda",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Delete + repost",
+     "value": "Views zero",
+     "ok": false
+    },
+    "right": {
+     "label": "Edit story",
+     "value": "Views safe",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Sabse bada *fayda*?",
+     "start": 32.793,
+     "dur": 0.973
+    },
+    {
+     "cap": "Delete karke repost kiya, to views *zero* se shuru.",
+     "start": 33.847,
+     "dur": 2.963
+    },
+    {
+     "cap": "Edit karo, to views, likes, replies *safe*.",
+     "start": 36.889,
+     "dur": 3.034
+    },
+    {
+     "cap": "Isliye ab *delete* mat karo, edit karo.",
+     "start": 40.003,
+     "dur": 2.409
+    }
+   ],
+   "start": 32.653,
+   "end": 42.552
+  },
+  {
+   "label": "05 · dhyan do",
+   "graphic": {
+    "kind": "alert",
+    "app": "Edited label",
+    "title": "Edited",
+    "text": "Viewers ko dikhega ki story edit hui hai.",
+    "line": 1
+   },
+   "lines": [
+    {
+     "cap": "Ek baat *dhyan* rakho.",
+     "start": 42.692,
+     "dur": 1.334
+    },
+    {
+     "cap": "Edit ki hui story pe *Edited* label lagega.",
+     "start": 44.106,
+     "dur": 2.362
+    },
+    {
+     "cap": "Option nahi dikh raha? App *update* karo.",
+     "start": 46.548,
+     "dur": 2.19
+    },
+    {
+     "cap": "Rollout *dheere* dheere aa raha hai.",
+     "start": 48.818,
+     "dur": 1.729
+    }
+   ],
+   "start": 42.552,
+   "end": 50.687
+  },
+  {
+   "label": "06 · tip",
+   "graphic": {
+    "kind": "chat",
+    "who": "Pro tip",
+    "text": "Post karte hi apni story ek baar khud dekho: spelling, link, sticker.",
+    "note": "15 min ke andar fix"
+   },
+   "lines": [
+    {
+     "cap": "Meri ek *tip*.",
+     "start": 50.827,
+     "dur": 0.929
+    },
+    {
+     "cap": "Post karte hi ek baar *khud* check karo.",
+     "start": 51.836,
+     "dur": 2.022
+    },
+    {
+     "cap": "Spelling, link, *sticker*.",
+     "start": 53.938,
+     "dur": 1.716
+    },
+    {
+     "cap": "Brand ke liye ye *sabse* zaroori hai.",
+     "start": 55.734,
+     "dur": 1.913
+    },
+    {
+     "cap": "Galti mili? *15 minute* ke andar fix.",
+     "start": 57.728,
+     "dur": 2.226
+    }
+   ],
+   "start": 50.687,
+   "end": 60.094
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "EDIT"
+   },
+   "lines": [
+    {
+     "cap": "Ye feature kaisa laga?",
+     "start": 60.234,
+     "dur": 1.185
+    },
+    {
+     "cap": "Aapse kitni baar *typo* hua hai?",
+     "start": 61.499,
+     "dur": 1.657
+    },
+    {
+     "cap": "Comment me *EDIT* likho,",
+     "start": 63.236,
+     "dur": 1.293
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 64.61,
+     "dur": 0.8
+    }
+   ],
+   "start": 60.094,
+   "end": 66.91
+  }
+ ]
+}
