@@ -13,7 +13,7 @@ Har video me **mera chehra, meri awaaz, mera brand** rahega.
 | Infowt AI | 100s | 30 | ~150 words/min | 4 | Light grey-white, ek red accent |
 | teq_nik | 56s | 30 | ~165 words/min | 3 | Black → maroon glow, yellow accent |
 | Aaditya Nishad | 20s | 60 | ~270 words/min (very fast) | 1 | Black, har step ka alag neon color |
-| ta_nu_007__ | 107s | 30 | — | — | Cream paper, italic serif, coral/blue/green |
+| ta_nu_007__ | 107s | 30 | ~150 words/min | 3 | Cream paper, italic serif, coral/blue/green |
 | The Dev Index | 31s | 30 | — | — | Pink-white, red caption pills |
 
 Sab 9:16, 1080×1920. Pehla word **0.0s pe** — koi intro, koi logo sting nahi.
