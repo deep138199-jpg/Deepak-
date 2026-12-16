@@ -1,0 +1,124 @@
+{
+ "id": "ig-content-protection",
+ "title": "Instagram content protection",
+ "duration": 19.939,
+ "sections": [
+  {
+   "label": "chori?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "INSTAGRAM",
+    "big": "Aapki reel\n*chori* hui?",
+    "sub": "Repost ab pakda jayega"
+   },
+   "lines": [
+    {
+     "cap": "Kisi ne aapki reel *chura* li?",
+     "start": 0.12,
+     "dur": 1.343
+    },
+    {
+     "cap": "Instagram ab *pakdega*.",
+     "start": 1.543,
+     "dur": 1.323
+    }
+   ],
+   "start": 0,
+   "end": 3.006
+  },
+  {
+   "label": "01 · feature",
+   "graphic": {
+    "kind": "alert",
+    "app": "Content protection",
+    "title": "Match mila",
+    "text": "Kisi account ne aapka original video repost kiya hai.",
+    "line": 2
+   },
+   "lines": [
+    {
+     "cap": "*Content protection* feature",
+     "start": 3.146,
+     "dur": 1.323
+    },
+    {
+     "cap": "aapke original video ke *repost* dhoondta hai,",
+     "start": 4.55,
+     "dur": 2.557
+    },
+    {
+     "cap": "aur aapko *alert* bhejta hai.",
+     "start": 7.186,
+     "dur": 1.49
+    }
+   ],
+   "start": 3.006,
+   "end": 8.816
+  },
+  {
+   "label": "02 · options",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Aap kya kar sakte ho",
+    "items": [
+     {
+      "text": "Block karo",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "\"Original by\" link lagao",
+      "ok": true,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Phir aap *block* kar sakte ho,",
+     "start": 8.956,
+     "dur": 1.322
+    },
+    {
+     "cap": "ya *original by* link laga sakte ho.",
+     "start": 10.358,
+     "dur": 1.977
+    },
+    {
+     "cap": "Ye dheere dheere *rollout* ho raha hai.",
+     "start": 12.415,
+     "dur": 1.898
+    }
+   ],
+   "start": 8.816,
+   "end": 14.454
+  },
+  {
+   "label": "share karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "share",
+    "word": "Creator dost"
+   },
+   "lines": [
+    {
+     "cap": "Share karo us creator ko",
+     "start": 14.594,
+     "dur": 1.414
+    },
+    {
+     "cap": "jiski reel *chori* hoti hai.",
+     "start": 16.087,
+     "dur": 1.508
+    },
+    {
+     "cap": "Aur *follow* karo!",
+     "start": 17.675,
+     "dur": 0.764
+    }
+   ],
+   "start": 14.454,
+   "end": 19.939
+  }
+ ]
+}

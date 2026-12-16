@@ -1,0 +1,164 @@
+{
+ "id": "ig-ai-label",
+ "title": "Instagram AI label rule",
+ "duration": 24.84,
+ "sections": [
+  {
+   "label": "warning",
+   "graphic": {
+    "kind": "number",
+    "label": "NON-FOLLOWER REACH · example",
+    "from": "12,400",
+    "to": "0",
+    "badge": "NO AI LABEL",
+    "switchLine": 1,
+    "bad": true
+   },
+   "lines": [
+    {
+     "cap": "AI photo daali, *label* nahi lagaya?",
+     "start": 0.12,
+     "dur": 1.87
+    },
+    {
+     "cap": "Toh reach *gayi*.",
+     "start": 2.07,
+     "dur": 0.717
+    }
+   ],
+   "start": 0,
+   "end": 2.927
+  },
+  {
+   "label": "01 · naya rule",
+   "graphic": {
+    "kind": "title",
+    "kicker": "2 DEC 2026 SE · META",
+    "big": "Realistic AI =\n*label* zaroori",
+    "sub": "Instagram · Facebook · Threads"
+   },
+   "lines": [
+    {
+     "cap": "2 December se Meta ka *naya rule*.",
+     "start": 3.067,
+     "dur": 2.116
+    },
+    {
+     "cap": "Realistic AI photo, video ya audio pe",
+     "start": 5.263,
+     "dur": 2.817
+    },
+    {
+     "cap": "*AI label* zaroori hai.",
+     "start": 8.16,
+     "dur": 1.222
+    }
+   ],
+   "start": 2.927,
+   "end": 9.522
+  },
+  {
+   "label": "02 · nahi lagaya toh",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Label nahi lagaya toh",
+    "items": [
+     {
+      "text": "Post delete nahi hogi",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "Non-followers ko recommend nahi",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Baar baar · poora profile",
+      "ok": false,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Post delete nahi hogi,",
+     "start": 9.662,
+     "dur": 1.256
+    },
+    {
+     "cap": "par *non-followers* ko nahi dikhegi.",
+     "start": 10.998,
+     "dur": 1.646
+    },
+    {
+     "cap": "Baar baar kiya, toh *poora profile*.",
+     "start": 12.724,
+     "dur": 2.132
+    }
+   ],
+   "start": 9.522,
+   "end": 14.995
+  },
+  {
+   "label": "03 · fix",
+   "graphic": {
+    "kind": "phone",
+    "title": "New reel · settings",
+    "rows": [
+     "Tag people",
+     "Add location",
+     "AI label"
+    ],
+    "toggle": 2,
+    "toggleLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Fix simple hai:",
+     "start": 15.135,
+     "dur": 0.867
+    },
+    {
+     "cap": "post me *AI label* on karo.",
+     "start": 16.082,
+     "dur": 1.516
+    },
+    {
+     "cap": "Cartoon style pe *zaroorat nahi*.",
+     "start": 17.678,
+     "dur": 1.694
+    }
+   ],
+   "start": 14.995,
+   "end": 19.513
+  },
+  {
+   "label": "share karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "share",
+    "word": "AI wala dost"
+   },
+   "lines": [
+    {
+     "cap": "Share karo us dost ko",
+     "start": 19.653,
+     "dur": 1.338
+    },
+    {
+     "cap": "jo *AI photos* daalta hai.",
+     "start": 21.07,
+     "dur": 1.419
+    },
+    {
+     "cap": "Aur *follow* karo!",
+     "start": 22.569,
+     "dur": 0.77
+    }
+   ],
+   "start": 19.513,
+   "end": 24.84
+  }
+ ]
+}

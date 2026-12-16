@@ -1,0 +1,142 @@
+{
+ "id": "ai-editor-tools",
+ "title": "5 free tools = video editor",
+ "duration": 18.499,
+ "sections": [
+  {
+   "label": "editor?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "AI VIDEO EDITING",
+    "big": "*5 free tools* = editor",
+    "sub": "Bina editor ke reels"
+   },
+   "lines": [
+    {
+     "cap": "Editor nahi hai?",
+     "start": 0.12,
+     "dur": 0.87
+    },
+    {
+     "cap": "*5 free tools* kaafi hain.",
+     "start": 1.07,
+     "dur": 1.251
+    }
+   ],
+   "start": 0,
+   "end": 2.461
+  },
+  {
+   "label": "01 · tools",
+   "graphic": {
+    "kind": "tools",
+    "items": [
+     {
+      "abbr": "Re",
+      "name": "Remotion",
+      "what": "graphics"
+     },
+     {
+      "abbr": "FF",
+      "name": "FFmpeg",
+      "what": "cutting"
+     },
+     {
+      "abbr": "Wh",
+      "name": "Whisper",
+      "what": "captions"
+     },
+     {
+      "abbr": "yt",
+      "name": "yt-dlp",
+      "what": "references"
+     },
+     {
+      "abbr": "Pw",
+      "name": "Playwright",
+      "what": "screenshots"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "*Remotion* se graphics,",
+     "start": 2.601,
+     "dur": 1.146
+    },
+    {
+     "cap": "*FFmpeg* se cutting,",
+     "start": 3.827,
+     "dur": 1.644
+    },
+    {
+     "cap": "*Whisper* se captions,",
+     "start": 5.551,
+     "dur": 1.186
+    },
+    {
+     "cap": "*yt-dlp* se references,",
+     "start": 6.817,
+     "dur": 1.904
+    },
+    {
+     "cap": "*Playwright* se screenshots.",
+     "start": 8.801,
+     "dur": 1.313
+    }
+   ],
+   "start": 2.461,
+   "end": 10.254
+  },
+  {
+   "label": "02 · jodo",
+   "graphic": {
+    "kind": "chat",
+    "who": "Claude ko prompt",
+    "text": "Raw footage edit karo: dead air kaato, captions lagao, music set karo.",
+    "note": "Ye reel bhi aise hi bani hai"
+   },
+   "lines": [
+    {
+     "cap": "Aur *Claude* sabko jodta hai,",
+     "start": 10.394,
+     "dur": 1.506
+    },
+    {
+     "cap": "ek *prompt* me.",
+     "start": 11.98,
+     "dur": 0.96
+    },
+    {
+     "cap": "Ye reel bhi *aise hi* bani hai.",
+     "start": 13.02,
+     "dur": 1.672
+    }
+   ],
+   "start": 10.254,
+   "end": 14.832
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "TOOLS"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *TOOLS* likho,",
+     "start": 14.972,
+     "dur": 1.119
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 16.172,
+     "dur": 0.827
+    }
+   ],
+   "start": 14.832,
+   "end": 18.499
+  }
+ ]
+}

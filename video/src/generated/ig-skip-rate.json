@@ -1,0 +1,130 @@
+{
+ "id": "ig-skip-rate",
+ "title": "Instagram skip rate",
+ "duration": 17.021,
+ "sections": [
+  {
+   "label": "insights",
+   "graphic": {
+    "kind": "title",
+    "kicker": "INSTAGRAM INSIGHTS",
+    "big": "*Skip rate* dekha?",
+    "sub": "Reels ka sabse seedha signal"
+   },
+   "lines": [
+    {
+     "cap": "Instagram ka sabse *zaroori* number?",
+     "start": 0.12,
+     "dur": 1.945
+    },
+    {
+     "cap": "*Skip rate.*",
+     "start": 2.145,
+     "dur": 0.678
+    }
+   ],
+   "start": 0,
+   "end": 2.963
+  },
+  {
+   "label": "01 · kya hai",
+   "graphic": {
+    "kind": "bars",
+    "title": "Viewers · har second (example)",
+    "values": [
+     100,
+     74,
+     58,
+     49,
+     46,
+     44,
+     43,
+     42
+    ],
+    "marker": 3,
+    "markerLabel": "3 sec"
+   },
+   "lines": [
+    {
+     "cap": "Kitne log *3 second* me",
+     "start": 3.103,
+     "dur": 1.423
+    },
+    {
+     "cap": "aapki reel *skip* kar dete hain.",
+     "start": 4.606,
+     "dur": 1.514
+    },
+    {
+     "cap": "Ye Insights me *dikhta* hai.",
+     "start": 6.2,
+     "dur": 1.434
+    }
+   ],
+   "start": 2.963,
+   "end": 7.774
+  },
+  {
+   "label": "02 · kam karo",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Skip rate kam karo",
+    "items": [
+     {
+      "text": "Pehla shabd 0 sec pe",
+      "ok": true
+     },
+     {
+      "text": "Pehle frame me sawaal ya number",
+      "ok": true
+     },
+     {
+      "text": "Logo intro hatao",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Pehla shabd *0 second* pe bolo.",
+     "start": 7.914,
+     "dur": 1.902
+    },
+    {
+     "cap": "Pehle frame me *sawaal* ya number.",
+     "start": 9.896,
+     "dur": 1.643
+    },
+    {
+     "cap": "Logo intro *hatao*.",
+     "start": 11.619,
+     "dur": 1.292
+    }
+   ],
+   "start": 7.774,
+   "end": 13.05
+  },
+  {
+   "label": "aapka number?",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "42%"
+   },
+   "lines": [
+    {
+     "cap": "Apna skip rate *comment* karo,",
+     "start": 13.19,
+     "dur": 1.444
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 14.714,
+     "dur": 0.807
+    }
+   ],
+   "start": 13.05,
+   "end": 17.021
+  }
+ ]
+}

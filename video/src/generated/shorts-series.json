@@ -1,0 +1,141 @@
+{
+ "id": "shorts-series",
+ "title": "YouTube Shorts series",
+ "duration": 19.168,
+ "sections": [
+  {
+   "label": "naya feature",
+   "graphic": {
+    "kind": "title",
+    "kicker": "YOUTUBE SHORTS",
+    "big": "Ab Shorts me\n*Season 1*",
+    "sub": "Seasons · Episodes"
+   },
+   "lines": [
+    {
+     "cap": "YouTube Shorts me ab *series* bana sakte ho.",
+     "start": 0.12,
+     "dur": 2.321
+    }
+   ],
+   "start": 0,
+   "end": 2.581
+  },
+  {
+   "label": "01 · kya hai",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "S1 · E1",
+      "title": "Shuruaat"
+     },
+     {
+      "top": "S1 · E2",
+      "title": "Agla step"
+     },
+     {
+      "top": "S1 · E3",
+      "title": "Final"
+     }
+    ],
+    "nextLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Videos ko *season* aur *episode* me jodo.",
+     "start": 2.721,
+     "dur": 2.39
+    },
+    {
+     "cap": "Ek khatam, toh *agla* khud chalega.",
+     "start": 5.191,
+     "dur": 1.868
+    }
+   ],
+   "start": 2.581,
+   "end": 7.199
+  },
+  {
+   "label": "02 · fayda",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Fayda",
+    "items": [
+     {
+      "text": "Binge watching",
+      "ok": true
+     },
+     {
+      "text": "Har episode ka apna thumbnail",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Matlab *binge* watching,",
+     "start": 7.339,
+     "dur": 1.102
+    },
+    {
+     "cap": "aur har episode pe apna *thumbnail*.",
+     "start": 8.521,
+     "dur": 1.973
+    }
+   ],
+   "start": 7.199,
+   "end": 10.634
+  },
+  {
+   "label": "03 · idea",
+   "graphic": {
+    "kind": "chat",
+    "who": "Series idea",
+    "text": "30 din, 30 AI tools. Har din ek tool, ek episode.",
+    "note": "Rollout chal raha hai · app update karo"
+   },
+   "lines": [
+    {
+     "cap": "Idea chahiye?",
+     "start": 10.774,
+     "dur": 0.852
+    },
+    {
+     "cap": "*30 din, 30 AI tools.*",
+     "start": 11.706,
+     "dur": 1.636
+    },
+    {
+     "cap": "Rollout *chal raha* hai, check karo.",
+     "start": 13.422,
+     "dur": 1.9
+    }
+   ],
+   "start": 10.634,
+   "end": 15.462
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "SERIES"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *SERIES* likho,",
+     "start": 15.602,
+     "dur": 1.237
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 16.919,
+     "dur": 0.749
+    }
+   ],
+   "start": 15.462,
+   "end": 19.168
+  }
+ ]
+}

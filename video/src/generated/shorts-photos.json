@@ -1,0 +1,145 @@
+{
+ "id": "shorts-photos",
+ "title": "Shorts me photos",
+ "duration": 15.612,
+ "sections": [
+  {
+   "label": "naya",
+   "graphic": {
+    "kind": "title",
+    "kicker": "YOUTUBE SHORTS",
+    "big": "Shorts me ab\n*photos*",
+    "sub": "Image posts · Carousels"
+   },
+   "lines": [
+    {
+     "cap": "YouTube Shorts feed me ab *photos* bhi.",
+     "start": 0.12,
+     "dur": 1.917
+    }
+   ],
+   "start": 0,
+   "end": 2.177
+  },
+  {
+   "label": "01 · kya",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "1 / 3",
+      "title": "Tip #1"
+     },
+     {
+      "top": "2 / 3",
+      "title": "Tip #2"
+     },
+     {
+      "top": "3 / 3",
+      "title": "Tip #3"
+     }
+    ],
+    "nextLine": 1
+   },
+   "lines": [
+    {
+     "cap": "*Image posts* aur *carousels*",
+     "start": 2.317,
+     "dur": 1.756
+    },
+    {
+     "cap": "ab Shorts feed me dikhte hain.",
+     "start": 4.152,
+     "dur": 1.398
+    }
+   ],
+   "start": 2.177,
+   "end": 5.691
+  },
+  {
+   "label": "02 · kya daalo",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Kya daalo",
+    "items": [
+     {
+      "text": "Tips ki list",
+      "ok": true
+     },
+     {
+      "text": "Before / After",
+      "ok": true
+     },
+     {
+      "text": "Infographic",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Daalo *tips* ki list,",
+     "start": 5.831,
+     "dur": 1.166
+    },
+    {
+     "cap": "*before after*,",
+     "start": 7.077,
+     "dur": 0.837
+    },
+    {
+     "cap": "ya *infographic*.",
+     "start": 7.994,
+     "dur": 0.94
+    }
+   ],
+   "start": 5.691,
+   "end": 9.074
+  },
+  {
+   "label": "03 · fayda",
+   "graphic": {
+    "kind": "title",
+    "kicker": "TIME NAHI?",
+    "big": "Video nahi?\n*Phir bhi* post",
+    "sub": "Har din kuch na kuch"
+   },
+   "lines": [
+    {
+     "cap": "Video banane ka time nahi?",
+     "start": 9.214,
+     "dur": 1.415
+    },
+    {
+     "cap": "Phir bhi *post* karo.",
+     "start": 10.709,
+     "dur": 0.978
+    }
+   ],
+   "start": 9.074,
+   "end": 11.826
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "PHOTO"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *PHOTO* likho,",
+     "start": 11.966,
+     "dur": 1.173
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 13.22,
+     "dur": 0.892
+    }
+   ],
+   "start": 11.826,
+   "end": 15.612
+  }
+ ]
+}

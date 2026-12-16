@@ -1,0 +1,141 @@
+{
+ "id": "ig-trial-reels",
+ "title": "Instagram trial reels",
+ "duration": 17.851,
+ "sections": [
+  {
+   "label": "dar?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "INSTAGRAM",
+    "big": "*Trial reels*\nuse karte ho?",
+    "sub": "Nayi style, bina risk"
+   },
+   "lines": [
+    {
+     "cap": "Nayi reel se *dar* lagta hai?",
+     "start": 0.12,
+     "dur": 1.4
+    },
+    {
+     "cap": "*Trial reels* use karo.",
+     "start": 1.6,
+     "dur": 1.209
+    }
+   ],
+   "start": 0,
+   "end": 2.949
+  },
+  {
+   "label": "01 · kya hai",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Followers",
+     "value": "Nahi dikhegi",
+     "ok": false
+    },
+    "right": {
+     "label": "Non-followers",
+     "value": "Pehle yahan",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Trial reel pehle sirf *non-followers* ko jaati hai.",
+     "start": 3.089,
+     "dur": 2.542
+    },
+    {
+     "cap": "Followers ko *dikhti nahi*.",
+     "start": 5.711,
+     "dur": 1.223
+    }
+   ],
+   "start": 2.949,
+   "end": 7.074
+  },
+  {
+   "label": "02 · kaise",
+   "graphic": {
+    "kind": "phone",
+    "title": "New reel · share",
+    "rows": [
+     "Tag people",
+     "Add location",
+     "Trial"
+    ],
+    "toggle": 2,
+    "toggleLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Share karne se pehle",
+     "start": 7.214,
+     "dur": 1.16
+    },
+    {
+     "cap": "*Trial* option on karo.",
+     "start": 8.455,
+     "dur": 1.189
+    }
+   ],
+   "start": 7.074,
+   "end": 9.784
+  },
+  {
+   "label": "03 · phir",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Result dekho",
+    "items": [
+     {
+      "text": "Achhi chali · sabko share",
+      "ok": true
+     },
+     {
+      "text": "Nahi chali · koi nuksaan nahi",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Achhi chali, toh *sabko* share karo.",
+     "start": 9.924,
+     "dur": 2.001
+    },
+    {
+     "cap": "Nahi chali, toh *koi nuksaan* nahi.",
+     "start": 12.004,
+     "dur": 2.005
+    }
+   ],
+   "start": 9.784,
+   "end": 14.149
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "TRIAL"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *TRIAL* likho,",
+     "start": 14.289,
+     "dur": 1.149
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 15.518,
+     "dur": 0.832
+    }
+   ],
+   "start": 14.149,
+   "end": 17.851
+  }
+ ]
+}

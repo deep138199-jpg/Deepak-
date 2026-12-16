@@ -1,0 +1,116 @@
+{
+ "id": "script-prompt",
+ "title": "Viral script ka 1 prompt",
+ "duration": 15.609,
+ "sections": [
+  {
+   "label": "script",
+   "graphic": {
+    "kind": "title",
+    "kicker": "AI SCRIPT",
+    "big": "Reel script ka\n*1 prompt*",
+    "sub": "Hook · Steps · CTA"
+   },
+   "lines": [
+    {
+     "cap": "Script likhne me *ghante* lagte hain?",
+     "start": 0.12,
+     "dur": 1.67
+    },
+    {
+     "cap": "Ye *ek prompt* copy karo.",
+     "start": 1.87,
+     "dur": 1.642
+    }
+   ],
+   "start": 0,
+   "end": 3.652
+  },
+  {
+   "label": "01 · prompt",
+   "graphic": {
+    "kind": "chat",
+    "who": "Prompt",
+    "text": "30 sec reel script likho: [topic]. 0 sec pe hook (sawaal ya number), phir 3 steps, end me CTA. Hinglish, chhote sentences.",
+    "note": "[topic] badlo, bas"
+   },
+   "lines": [
+    {
+     "cap": "Topic do,",
+     "start": 3.792,
+     "dur": 0.631
+    },
+    {
+     "cap": "*hook* 0 second pe maango,",
+     "start": 4.503,
+     "dur": 1.586
+    },
+    {
+     "cap": "phir *3 steps*,",
+     "start": 6.169,
+     "dur": 0.866
+    },
+    {
+     "cap": "aur end me *CTA*.",
+     "start": 7.115,
+     "dur": 1.119
+    }
+   ],
+   "start": 3.652,
+   "end": 8.374
+  },
+  {
+   "label": "02 · trick",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Pro trick",
+    "items": [
+     {
+      "text": "Chhote sentences",
+      "ok": true
+     },
+     {
+      "text": "Zor se padh ke check karo",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Maango: *chhote* sentences.",
+     "start": 8.514,
+     "dur": 1.556
+    },
+    {
+     "cap": "Phir *zor se* padh ke check karo.",
+     "start": 10.149,
+     "dur": 1.515
+    }
+   ],
+   "start": 8.374,
+   "end": 11.804
+  },
+  {
+   "label": "prompt chahiye?",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "PROMPT"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *PROMPT* likho,",
+     "start": 11.944,
+     "dur": 1.285
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 13.309,
+     "dur": 0.8
+    }
+   ],
+   "start": 11.804,
+   "end": 15.609
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "yt-8000-hours",
+ "title": "YouTube monetization double",
+ "duration": 24.541,
+ "sections": [
+  {
+   "label": "naya rule",
+   "graphic": {
+    "kind": "number",
+    "label": "WATCH HOURS · naye channels",
+    "from": "4,000",
+    "to": "8,000",
+    "badge": "1 FEB 2027",
+    "switchLine": 2
+   },
+   "lines": [
+    {
+     "cap": "YouTube monetization *double* ho gaya.",
+     "start": 0.12,
+     "dur": 2.03
+    },
+    {
+     "cap": "1 Feb 2027 se",
+     "start": 2.23,
+     "dur": 2.214
+    },
+    {
+     "cap": "4,000 nahi, *8,000* ghante.",
+     "start": 4.524,
+     "dur": 2.27
+    }
+   ],
+   "start": 0,
+   "end": 6.934
+  },
+  {
+   "label": "01 · kya badla",
+   "graphic": {
+    "kind": "table",
+    "head": [
+     "",
+     "Abhi",
+     "1 Feb se"
+    ],
+    "rows": [
+     [
+      "Subscribers",
+      "1,000",
+      "1,000"
+     ],
+     [
+      "Watch hours (365 din)",
+      "4,000",
+      "8,000"
+     ],
+     [
+      "Shorts views (90 din)",
+      "1 Cr",
+      "2 Cr"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Subscribers wahi *1,000*.",
+     "start": 7.074,
+     "dur": 1.958
+    },
+    {
+     "cap": "Watch hours *8,000*, 365 din me.",
+     "start": 9.112,
+     "dur": 3.006
+    },
+    {
+     "cap": "Ya Shorts pe *2 crore* views,",
+     "start": 12.198,
+     "dur": 1.67
+    },
+    {
+     "cap": "sirf 90 din me.",
+     "start": 13.948,
+     "dur": 1.064
+    }
+   ],
+   "start": 6.934,
+   "end": 15.152
+  },
+  {
+   "label": "02 · kis pe",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Kis pe lagega?",
+    "items": [
+     {
+      "text": "Existing partners · status safe",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "Naye applicants · 8,000 hours",
+      "ok": false,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Jo pehle se *partner* hain,",
+     "start": 15.292,
+     "dur": 1.324
+    },
+    {
+     "cap": "unka status *safe* hai.",
+     "start": 16.696,
+     "dur": 1.311
+    },
+    {
+     "cap": "Naye channels pe *lagega*.",
+     "start": 18.087,
+     "dur": 1.344
+    }
+   ],
+   "start": 15.152,
+   "end": 19.571
+  },
+  {
+   "label": "aapka channel?",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "HOURS"
+   },
+   "lines": [
+    {
+     "cap": "Aapka channel kahan hai?",
+     "start": 19.711,
+     "dur": 1.179
+    },
+    {
+     "cap": "Comment me *HOURS* likho.",
+     "start": 20.969,
+     "dur": 1.166
+    },
+    {
+     "cap": "Aur *follow* karo!",
+     "start": 22.215,
+     "dur": 0.826
+    }
+   ],
+   "start": 19.571,
+   "end": 24.541
+  }
+ ]
+}

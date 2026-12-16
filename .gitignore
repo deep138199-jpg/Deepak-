@@ -2,3 +2,4 @@ node_modules/
 .cache/
 raw-footage/*.mp4
 video/public/footage/
+__pycache__/
