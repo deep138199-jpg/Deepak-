@@ -11,6 +11,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import { C, F, BRAND } from './theme';
+import { SHORTS_KINDS } from './scenes/shorts';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const BAD = '#E5484D';
@@ -459,7 +460,7 @@ const Cta = ({ g, at, lines }) => {
   );
 };
 
-const KINDS = { title: Title, number: NumberG, table: Table, checklist: Checklist, phone: Phone, chat: Chat, cards: Cards, alert: Alert, compare: Compare, bars: Bars, tools: Tools, cta: Cta };
+const KINDS = { title: Title, number: NumberG, table: Table, checklist: Checklist, phone: Phone, chat: Chat, cards: Cards, alert: Alert, compare: Compare, bars: Bars, tools: Tools, cta: Cta, ...SHORTS_KINDS };
 
 // ---------- section + persistent layers ----------
 const SectionView = ({ sec }) => {
@@ -619,6 +620,9 @@ const sfxEvents = (reel) => {
         break;
       }
       default:
+        // Topic scenes list their own cues: [line, fraction, sound, volume, duration?]
+        add(s0 + 0.1, 'pop', 0.28);
+        (g.sfx || []).forEach(([i, f, name, vol, dur]) => add(at(i, f), name, vol ?? 0.28, dur));
         break;
     }
   });
