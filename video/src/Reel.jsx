@@ -2,6 +2,7 @@ import React from 'react';
 import {
   AbsoluteFill,
   Audio,
+  Img,
   Sequence,
   interpolate,
   spring,
@@ -549,6 +550,167 @@ const Captions = ({ lines }) => {
   );
 };
 
+// ---------- sound effects ----------
+// Event times mirror the graphic timings above (SectionView's `at`), in absolute seconds.
+const sfxEvents = (reel) => {
+  const ev = [];
+  const add = (t, name, volume, dur) => ev.push({ t: Math.max(0, t), name, volume, dur });
+  reel.sections.forEach((sec, k) => {
+    const g = sec.graphic;
+    const n = sec.lines.length;
+    const at = (i, f = 0) => {
+      const l = sec.lines[Math.min(i, n - 1)];
+      return l ? l.start + f * l.dur : sec.start + 0.3;
+    };
+    if (k > 0) add(sec.start - 0.12, 'whoosh', 0.32);
+    const s0 = sec.start;
+    switch (g.kind) {
+      case 'title':
+        add(s0 + 0.25, 'pop', 0.3);
+        break;
+      case 'number':
+        add(s0 + 0.1, 'pop', 0.3);
+        add(at(g.switchLine ?? 1, 0.35) - 0.1, 'whoosh', 0.22);
+        add(at(g.switchLine ?? 1, 0.35) + 0.05, 'ding', 0.28);
+        break;
+      case 'table':
+        g.rows.forEach((_, i) => add(at(g.rowLines?.[i] ?? i, 0.2), 'pop', 0.28));
+        break;
+      case 'checklist':
+        add(s0 + 0.1, 'pop', 0.25);
+        g.items.forEach((it, i) => add(at(it.line ?? i, 0.15), it.ok ? 'ding' : 'buzz', it.ok ? 0.22 : 0.3));
+        break;
+      case 'phone':
+        add(s0 + 0.1, 'pop', 0.3);
+        add(at(g.toggleLine ?? 1, 0.4), 'click', 0.55);
+        add(at(g.toggleLine ?? 1, 0.4) + 0.25, 'success', 0.3);
+        break;
+      case 'chat': {
+        add(s0 + 0.1, 'pop', 0.3);
+        const a = at(0, 0.3);
+        const b = Math.max(a + 0.8, at(Math.max(0, n - 1), 0));
+        add(a, 'typing', 0.22, b - a);
+        break;
+      }
+      case 'cards':
+        g.cards.forEach((_, i) => add(s0 + 0.15 + i * 0.15, 'pop', 0.26));
+        break;
+      case 'alert':
+        add(s0 + 0.1, 'pop', 0.3);
+        add(at(g.line ?? 1, 0.2), 'alert', 0.32);
+        break;
+      case 'compare':
+        add(at(0, 0.3), 'pop', 0.3);
+        add(at(1, 0.1), 'pop', 0.3);
+        break;
+      case 'bars':
+        add(at(0, 0), 'whoosh', 0.2);
+        add(at(1, 0.2), 'alert', 0.28);
+        break;
+      case 'tools':
+        g.items.forEach((_, i) => add(at(i, 0.05), 'pop', 0.26));
+        break;
+      case 'cta': {
+        add(s0 + 0.1, 'pop', 0.3);
+        const act = at(Math.max(0, n - 2), 0.35);
+        if (g.mode === 'comment') add(act, 'typing', 0.25, g.word.length * 0.09 + 0.1);
+        add(act + 0.5, 'success', 0.32);
+        add(at(n - 1, 0.1), 'pop', 0.32);
+        break;
+      }
+      default:
+        break;
+    }
+  });
+  return ev;
+};
+
+const Sfx = ({ reel }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <>
+      {sfxEvents(reel).map((e, i) => (
+        <Sequence key={i} from={Math.round(e.t * fps)} durationInFrames={e.dur ? Math.max(1, Math.round(e.dur * fps)) : undefined} layout="none">
+          <Audio src={staticFile(`sfx/${e.name}.wav`)} volume={e.volume} loop={e.name === 'typing'} />
+        </Sequence>
+      ))}
+    </>
+  );
+};
+
+// ---------- talking character (Deepak's photo as a puppet) ----------
+// Asset: public/character/deepak.png (650x650 cutout). The jaw below the lip line
+// moves with the voice; the head bobs, hops on section changes and grows for the CTA.
+const JAW = [[190, 447.5], [465, 447.5], [452.5, 505], [405, 545], [325, 567.5], [250, 545], [200, 505]];
+const jawClip = `polygon(${JAW.map(([x, y]) => `${(x / 650) * 100}% ${(y / 650) * 100}%`).join(', ')})`;
+
+const Character = ({ reel }) => {
+  const { t, fps } = useSec();
+  const frame = Math.round(t * fps);
+  const mouth = reel.mouth?.[frame] ?? 0;
+  const size = 300;
+  const k = size / 650;
+  const enter = spring({ frame: (t - 0.15) * fps, fps, config: { damping: 11, stiffness: 140 } });
+  const secStart = [...reel.sections].reverse().find((s) => t >= s.start)?.start ?? 0;
+  const hop = secStart > 0 ? Math.sin(Math.min(1, (t - secStart) / 0.35) * Math.PI) : 0;
+  const last = reel.sections[reel.sections.length - 1];
+  const cta = spring({ frame: (t - last.start) * fps, fps, config: { damping: 14, stiffness: 120 } });
+  const bob = Math.sin(t * 2.2) * 4;
+  const tilt = Math.sin(t * 1.3) * 2.2 + mouth * 1.5;
+  const open = mouth * 12; // px in 650 space
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: 50,
+        top: 1520,
+        width: size,
+        height: size,
+        transformOrigin: '50% 100%',
+        transform: `translateY(${(1 - enter) * 360 - hop * 26 + bob}px) scale(${(0.6 + 0.4 * enter) * (1 + 0.12 * cta)}) rotate(${tilt}deg)`,
+      }}
+    >
+      <div style={{ position: 'absolute', inset: 0, borderRadius: size, background: C.accent, boxShadow: `0 0 0 10px ${C.accentSoft}, 0 30px 60px -24px rgba(17,17,20,0.5)` }} />
+      <div style={{ position: 'absolute', inset: 0, borderRadius: size, overflow: 'hidden' }}>
+        <div style={{ position: 'absolute', left: (size - 650 * k * 1.25) / 2, top: -30, width: 650 * k * 1.25, height: 650 * k * 1.25 }}>
+          <div style={{ position: 'absolute', inset: 0, transform: `scale(${1.25})`, transformOrigin: '0 0', width: 650 * k, height: 650 * k }}>
+            <Img src={staticFile('character/deepak.png')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }} />
+            {/* open mouth: dark oval in the gap the jaw leaves */}
+            <div
+              style={{
+                position: 'absolute',
+                left: (314 - 52) * k,
+                top: (447.5 - 4) * k,
+                width: 104 * k,
+                height: (8 + open * 1.3) * k,
+                borderRadius: '50%',
+                background: 'radial-gradient(ellipse at 50% 30%, #5A1E1E, #2A0B0B 70%)',
+                opacity: mouth > 0.02 ? 1 : 0,
+              }}
+            />
+            {/* jaw */}
+            <Img
+              src={staticFile('character/deepak.png')}
+              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', clipPath: jawClip, transform: `translateY(${open * k}px)` }}
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const NameTag = () => {
+  const { t, fps } = useSec();
+  const p = spring({ frame: (t - 0.45) * fps, fps, config: { damping: 14, stiffness: 160 } });
+  return (
+    <div style={{ position: 'absolute', left: 380, top: 1610, opacity: p, transform: `translateX(${(1 - p) * -40}px)` }}>
+      <div style={{ fontFamily: F.sans, fontWeight: 800, fontSize: 46, color: C.ink, letterSpacing: -1 }}>Deepak</div>
+      <Mono style={{ color: C.accent, marginTop: 4 }}>{BRAND.handle}</Mono>
+    </div>
+  );
+};
+
 export const Reel = ({ reel }) => {
   const { fps } = useVideoConfig();
   const lines = reel.sections.flatMap((s) => s.lines);
@@ -562,10 +724,10 @@ export const Reel = ({ reel }) => {
       ))}
       <TopBar reel={reel} />
       <Captions lines={lines} />
-      <div style={{ position: 'absolute', top: 1570, left: 0, right: 0, textAlign: 'center' }}>
-        <Mono style={{ color: '#A6A6AD' }}>{BRAND.handle}</Mono>
-      </div>
+      <Character reel={reel} />
+      <NameTag />
       <Audio src={staticFile(`voice/${reel.id}.wav`)} />
+      <Sfx reel={reel} />
     </AbsoluteFill>
   );
 };
