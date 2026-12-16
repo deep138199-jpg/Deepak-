@@ -1,6 +1,8 @@
 import React from 'react';
 import {
   AbsoluteFill,
+  Audio,
+  staticFile,
   Sequence,
   interpolate,
   spring,
@@ -8,7 +10,10 @@ import {
   useVideoConfig,
 } from 'remotion';
 import { C, F, BRAND } from './theme';
-import { SECTIONS, parseChunks, DURATION_S } from './script';
+import { SECTIONS, parseChunks, DURATION_S, cue } from './script';
+
+// Cue time of chunk i (at fraction f) relative to the start of section k.
+const rel = (k, i, f = 0) => cue(i, f) - SECTIONS[k][0];
 
 const CHUNKS = parseChunks();
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
@@ -109,7 +114,7 @@ const Stage = ({ children }) => (
 // ---------- sections ----------
 const Hook = () => {
   const { t } = useSec();
-  const strike = interpolate(t, [2.3, 2.6], [0, 100], clamp);
+  const strike = interpolate(t, [rel(0, 2, 0.3), rel(0, 2, 0.5)], [0, 100], clamp);
   return (
     <Stage>
       <Pop at={0.05} style={{ width: 960 }}>
@@ -121,7 +126,7 @@ const Hook = () => {
                 fontFamily: F.sans,
                 fontWeight: 800,
                 fontSize: 170,
-                color: t > 2.5 ? C.muted : C.ink,
+                color: t > rel(0, 2, 0.45) ? C.muted : C.ink,
                 letterSpacing: -4,
               }}
             >
@@ -139,7 +144,7 @@ const Hook = () => {
               }}
             />
           </div>
-          <Pop at={2.55}>
+          <Pop at={rel(0, 2, 0.5)}>
             <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 24 }}>
               <span style={{ fontFamily: F.serif, fontStyle: 'italic', fontSize: 110, color: C.accent }}>
                 0:10:00
@@ -184,10 +189,10 @@ const Footage = () => (
           </div>
           <div style={{ fontFamily: F.sans, fontWeight: 800, fontSize: 52, color: C.ink }}>raw-footage/</div>
         </div>
-        <FileRow at={1.0} name="clip_001.mp4" dur="0:48" />
-        <FileRow at={2.9} name="clip_002.mp4" dur="0:21" />
-        <FileRow at={4.0} name="clip_003.mp4" dur="0:35" />
-        <Pop at={4.5}>
+        <FileRow at={rel(1, 4, 0.2)} name="clip_001.mp4" dur="0:48" />
+        <FileRow at={rel(1, 5, 0.3)} name="clip_002.mp4" dur="0:21" />
+        <FileRow at={rel(1, 6, 0.4)} name="clip_003.mp4" dur="0:35" />
+        <Pop at={rel(1, 6, 0.95)}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginTop: 26 }}>
             <Check />
             <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 34, color: C.ok }}>3 clips · ready</div>
@@ -238,7 +243,7 @@ const Thumb = ({ i, at }) => {
 const Taste = () => (
   <Stage>
     <div style={{ width: 960, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-      <Pop at={0.7}>
+      <Pop at={0.15}>
         <div
           style={{
             fontFamily: F.mono,
@@ -254,10 +259,10 @@ const Taste = () => (
       </Pop>
       <div style={{ display: 'flex', marginTop: 40, height: 320 }}>
         {THUMBS.map((_, i) => (
-          <Thumb key={i} i={i} at={2.2 + i * 0.22} />
+          <Thumb key={i} i={i} at={rel(2, 9, 0) + i * 0.18} />
         ))}
       </div>
-      <Pop at={4.75}>
+      <Pop at={rel(2, 11, 0.4)}>
         <div style={{ display: 'flex', gap: 20, marginTop: 10 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: C.card, padding: '16px 26px', borderRadius: 40, boxShadow: '0 10px 30px -15px rgba(0,0,0,0.3)' }}>
             <Check size={34} />
@@ -284,8 +289,8 @@ const Track = ({ label, children }) => (
 
 const Edit = () => {
   const { t } = useSec();
-  const gap = interpolate(t, [2.1, 2.7], [1, 0], clamp);
-  const prog = interpolate(t, [0.6, 5.4], [0, 100], clamp);
+  const gap = interpolate(t, [rel(3, 14, 0), rel(3, 14, 0.7)], [1, 0], clamp);
+  const prog = interpolate(t, [0.5, rel(3, 16, 1) + 0.2], [0, 100], clamp);
   const cuts = [90, 140, 70, 120, 100];
   return (
     <Stage>
@@ -315,13 +320,13 @@ const Edit = () => {
           </Track>
           <Track label="Captions">
             {[0, 1, 2, 3, 4].map((i) => {
-              const p = interpolate(t, [3.3 + i * 0.1, 3.5 + i * 0.1], [0, 1], clamp);
+              const p = interpolate(t, [rel(3, 15, 0) + i * 0.08, rel(3, 15, 0) + 0.2 + i * 0.08], [0, 1], clamp);
               return <div key={i} style={{ width: 100, height: 30, borderRadius: 30, background: C.ink, opacity: p, transform: `scale(${p})` }} />;
             })}
           </Track>
           <Track label="Music">
             {Array.from({ length: 48 }).map((_, i) => {
-              const h = interpolate(t, [4.4 + i * 0.01, 4.8 + i * 0.01], [0, 1], clamp) * (14 + 30 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.6)));
+              const h = interpolate(t, [rel(3, 16, 0.3) + i * 0.01, rel(3, 16, 0.3) + 0.4 + i * 0.01], [0, 1], clamp) * (14 + 30 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.6)));
               return <div key={i} style={{ width: 7, height: h, borderRadius: 4, background: '#7C8BA6' }} />;
             })}
           </Track>
@@ -338,8 +343,8 @@ const Edit = () => {
 const Cta = () => {
   const { t } = useSec();
   const word = 'EDIT';
-  const typed = word.slice(0, Math.max(0, Math.min(word.length, Math.floor((t - 1.3) / 0.13) + 1)));
-  const sent = t > 2.4;
+  const typed = word.slice(0, Math.max(0, Math.min(word.length, Math.floor((t - rel(4, 18, 0.45)) / 0.09) + 1)));
+  const sent = t > rel(4, 18, 1) + 0.1;
   const cursor = Math.floor(t * 2.5) % 2 === 0 && !sent;
   return (
     <Stage>
@@ -385,7 +390,7 @@ const Cta = () => {
             </div>
           </Card>
         </Pop>
-        <Pop at={3.0}>
+        <Pop at={rel(4, 19, 0.2)}>
           <div style={{ display: 'flex', justifyContent: 'center', marginTop: 40 }}>
             <div
               style={{
@@ -439,8 +444,11 @@ const Captions = () => {
   const { t, fps } = useSec();
   const chunk = CHUNKS.find((c) => t >= c.start && t < c.end);
   if (!chunk) return null;
+  // Long lines shrink so a chunk always stays on one line and never spills onto the face.
+  const len = chunk.words.reduce((n, w) => n + w.text.length + 1, 0);
+  const k = Math.max(0.66, Math.min(1, 20 / len));
   return (
-    <div style={{ position: 'absolute', top: 790, left: 40, right: 40, height: 160, display: 'flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap', gap: '0 22px' }}>
+    <div style={{ position: 'absolute', top: 790, left: 40, right: 40, height: 160, display: 'flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'nowrap', whiteSpace: 'nowrap', gap: `0 ${22 * k}px` }}>
       {chunk.words.map((w, i) => {
         const p = spring({ frame: (t - w.t) * fps, fps, config: { damping: 15, stiffness: 220 } });
         const shown = t >= w.t;
@@ -451,7 +459,7 @@ const Captions = () => {
               fontFamily: w.emph ? F.serif : F.sans,
               fontStyle: w.emph ? 'italic' : 'normal',
               fontWeight: w.emph ? 400 : 800,
-              fontSize: w.emph ? 96 : 76,
+              fontSize: (w.emph ? 96 : 76) * k,
               color: w.emph ? C.accent : C.ink,
               opacity: shown ? p : 0.12,
               transform: `translateY(${shown ? (1 - p) * 20 : 0}px)`,
@@ -481,11 +489,11 @@ const FaceZone = () => {
   const corner = (pos) => ({ position: 'absolute', width: 70, height: 70, borderColor: C.ink, borderStyle: 'solid', borderWidth: 0, opacity: 0.35, ...pos });
   return (
     <div style={{ position: 'absolute', top: 990, left: 40, right: 40, bottom: 60, borderRadius: 48, overflow: 'hidden', background: 'linear-gradient(180deg,#ECEBE6,#E2E0D9)' }}>
-      <div style={{ position: 'absolute', inset: 0, transform: `scale(${zoom})`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ width: 230, height: 230, borderRadius: 230, background: '#CFCCC3' }} />
-        <div style={{ width: 460, height: 230, borderRadius: '230px 230px 0 0', background: '#CFCCC3', marginTop: 24 }} />
+      <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
+        <div style={{ width: 230 * zoom, height: 230 * zoom, borderRadius: 230, background: '#CFCCC3' }} />
+        <div style={{ width: 460 * zoom, height: 230 * zoom, borderRadius: `${230 * zoom}px ${230 * zoom}px 0 0`, background: '#CFCCC3', marginTop: 24 * zoom }} />
         <div style={{ position: 'absolute', bottom: 120, textAlign: 'center' }}>
-          <div style={{ fontFamily: F.sans, fontWeight: 700, fontSize: 48, color: C.ink }}>Aapka chehra yahan</div>
+          <div style={{ fontFamily: F.sans, fontWeight: 700, fontSize: 48 * zoom, color: C.ink }}>Aapka chehra yahan</div>
           <Mono style={{ marginTop: 10 }}>raw-footage/clip_001.mp4</Mono>
         </div>
       </div>
@@ -521,6 +529,7 @@ export const DemoReel = () => {
       <TopBar />
       <Captions />
       <FaceZone />
+      <Audio src={staticFile('voice.wav')} />
     </AbsoluteFill>
   );
 };

@@ -1,10 +1,24 @@
-import { loadFont as loadInter } from '@remotion/google-fonts/Inter';
-import { loadFont as loadSerif } from '@remotion/google-fonts/InstrumentSerif';
-import { loadFont as loadMono } from '@remotion/google-fonts/JetBrainsMono';
+import { continueRender, delayRender, staticFile } from 'remotion';
 
-const inter = loadInter('normal', { weights: ['500', '600', '800'], subsets: ['latin'] });
-const serif = loadSerif('italic', { weights: ['400'], subsets: ['latin'] });
-const mono = loadMono('normal', { weights: ['500'], subsets: ['latin'] });
+// Fonts are bundled in public/fonts so renders never depend on the network.
+const FONTS = [
+  ['Inter', 'Inter-var.woff2', { weight: '100 900', style: 'normal' }],
+  ['Instrument Serif', 'InstrumentSerif-Italic.woff2', { weight: '400', style: 'italic' }],
+  ['JetBrains Mono', 'JetBrainsMono-500.woff2', { weight: '500', style: 'normal' }],
+];
+if (typeof window !== 'undefined' && 'FontFace' in window) {
+  const handle = delayRender('Loading fonts');
+  Promise.all(
+    FONTS.map(([family, file, desc]) =>
+      new FontFace(family, `url(${staticFile(`fonts/${file}`)}) format('woff2')`, desc).load().then((f) => document.fonts.add(f))
+    )
+  )
+    .then(() => continueRender(handle))
+    .catch((e) => {
+      console.error(e);
+      continueRender(handle);
+    });
+}
 
 // Brand placeholders: swap these once the real brand is decided.
 export const BRAND = {
@@ -24,7 +38,7 @@ export const C = {
 };
 
 export const F = {
-  sans: inter.fontFamily,
-  serif: serif.fontFamily,
-  mono: mono.fontFamily,
+  sans: "'Inter', sans-serif",
+  serif: "'Instrument Serif', serif",
+  mono: "'JetBrains Mono', monospace",
 };
