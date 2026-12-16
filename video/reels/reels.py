@@ -1114,3 +1114,352 @@ REELS += [
         ],
     },
 ]
+
+# ── Batch 3 (Dec 2026) ─────────────────────────────────────────────
+REELS += [
+    # 21 ────────────────────────────────────────────────────────────
+    {
+        'id': 'wa-scam-alert',
+        'title': 'WhatsApp Scam Alert',
+        'sections': [
+            {'label': 'naya feature', 'graphic': {'kind': 'title', 'kicker': 'WHATSAPP + SEBI · DEC 2026', 'big': 'WhatsApp ka\n*Scam Alert*', 'sub': 'Anjaan number se fraud? Chat ruk jayegi'},
+             'lines': [
+                 ('Anjaan number se *stock tip* aati hai?', 'अनजान नंबर से स्टॉक टिप आती है?'),
+                 ('WhatsApp ne naya *Scam Alert* nikala hai.', 'व्हाट्सऐप ने नया स्कैम अलर्ट निकाला है।'),
+                 ('Aur isme *SEBI* ne bhi madad ki hai.', 'और इसमें सेबी ने भी मदद की है।'),
+             ]},
+            {'label': '01 · kaam kaise', 'graphic': {'kind': 'alert', 'app': 'WhatsApp · Scam Alert', 'title': 'Ye chat roki gayi', 'text': 'Sender kahan se message kar raha hai, aur common groups kaunse hain, dekho.', 'line': 1},
+             'lines': [
+                 ('Anjaan number se scam jaisa *message* aaya,', 'अनजान नंबर से स्कैम जैसा मैसेज आया,'),
+                 ('to WhatsApp chat ko *pause* kar dega.', 'तो व्हाट्सऐप चैट को पॉज़ कर देगा।'),
+                 ('Aur batayega sender *kahan* se message kar raha hai.', 'और बताएगा सेंडर कहाँ से मैसेज कर रहा है।'),
+                 ('Kaunse *groups* aap dono me common hain.', 'कौनसे ग्रुप्स आप दोनों में कॉमन हैं।'),
+             ]},
+            {'label': '02 · privacy', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'PHONE', 'title': 'Sirf phone pe'}, {'top': 'E2E', 'title': 'Encrypted'}, {'top': 'OPTIONAL', 'title': 'Aapki marzi'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Privacy ka kya?', 'प्राइवेसी का क्या?'),
+                 ('WhatsApp kehta hai ye *sirf* aapke phone pe chalta hai.', 'व्हाट्सऐप कहता है ये सिर्फ़ आपके फ़ोन पे चलता है।'),
+                 ('Messages *end-to-end* encrypted rehte hain.', 'मैसेजेज़ एंड टू एंड एन्क्रिप्टेड रहते हैं।'),
+                 ('Aur ye *optional* hai, on aapko karna hai.', 'और ये ऑप्शनल है, ऑन आपको करना है।'),
+             ]},
+            {'label': '03 · on karo', 'graphic': {'kind': 'phone', 'title': 'Settings · Account', 'rows': ['Privacy', 'Security', 'Scam Alert'], 'toggle': 2, 'toggleLine': 1},
+             'lines': [
+                 ('On kaise karein?', 'ऑन कैसे करें?'),
+                 ('Settings, phir *Account*,', 'सेटिंग्स, फिर अकाउंट,'),
+                 ('phir *Scam Alert*, aur on.', 'फिर स्कैम अलर्ट, और ऑन।'),
+                 ('Option nahi dikha? Ye *dheere dheere* aa raha hai.', 'ऑप्शन नहीं दिखा? ये धीरे धीरे आ रहा है।'),
+                 ('App *update* karke rakho.', 'ऐप अपडेट करके रखो।'),
+             ]},
+            {'label': '04 · limit', 'graphic': {'kind': 'compare', 'left': {'label': 'Contact me fraudster', 'value': 'Shayad nahi pakdega', 'ok': False}, 'right': {'label': 'Anjaan number', 'value': 'Alert milega', 'ok': True}},
+             'lines': [
+                 ('Lekin ye *jaadu* nahi hai.', 'लेकिन ये जादू नहीं है।'),
+                 ('Jo scammer pehle se aapke *contacts* me hai,', 'जो स्कैमर पहले से आपके कॉन्टैक्ट्स में है,'),
+                 ('ya naya tareeka use kare, wo *chhoot* sakta hai.', 'या नया तरीका यूज़ करे, वो छूट सकता है।'),
+                 ('SEBI ne bhi kaha, *saavdhani* zaroori hai.', 'सेबी ने भी कहा, सावधानी ज़रूरी है।'),
+             ]},
+            {'label': '05 · SEBI tips', 'graphic': {'kind': 'checklist', 'title': 'SEBI ki *salah*', 'items': [
+                {'text': 'Anjaan stock tip groups join mat karo', 'ok': False, 'line': 1},
+                {'text': 'Foreign number wale "expert" se bacho', 'ok': False, 'line': 2},
+                {'text': 'Advisor ka SEBI registration check karo', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('SEBI ki teen *salah*.', 'सेबी की तीन सलाह।'),
+                 ('Anjaan logon ke stock tip *groups* join mat karo.', 'अनजान लोगों के स्टॉक टिप ग्रुप्स जॉइन मत करो।'),
+                 ('Khaas kar *foreign* number wale groups.', 'ख़ास कर फ़ॉरेन नंबर वाले ग्रुप्स।'),
+                 ('Paisa dene se pehle *SEBI registration* check karo.', 'पैसा देने से पहले सेबी रजिस्ट्रेशन चेक करो।'),
+             ]},
+            {'label': '06 · share karo', 'graphic': {'kind': 'chat', 'who': 'Family group', 'text': 'WhatsApp me Settings > Account > Scam Alert ON kar lo. Anjaan stock tip groups se door raho.', 'note': 'Ye message forward karo'},
+             'lines': [
+                 ('Ye ghar walon ko *zaroor* bhejo.', 'ये घर वालों को ज़रूर भेजो।'),
+                 ('Sabse zyada fraud *bade* logon ke saath hota hai.', 'सबसे ज़्यादा फ़्रॉड बड़े लोगों के साथ होता है।'),
+                 ('Ek message, *bada* nuksaan bacha sakta hai.', 'एक मैसेज, बड़ा नुक़सान बचा सकता है।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'SAFE'},
+             'lines': [
+                 ('Aapko kabhi aisa *scam* message aaya?', 'आपको कभी ऐसा स्कैम मैसेज आया?'),
+                 ('Feature on kar liya?', 'फ़ीचर ऑन कर लिया?'),
+                 ('Comment me *SAFE* likho,', 'कमेंट में सेफ़ लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 22 ────────────────────────────────────────────────────────────
+    {
+        'id': 'wa-schedule-msg',
+        'title': 'WhatsApp scheduled messages',
+        'sections': [
+            {'label': 'finally', 'graphic': {'kind': 'title', 'kicker': 'WHATSAPP · ANDROID + iPHONE', 'big': 'Message ab\n*schedule* karo', 'sub': '14 din pehle tak set karo'},
+             'lines': [
+                 ('Raat 12 baje *birthday wish* bhejna bhool jaate ho?', 'रात बारह बजे बर्थडे विश भेजना भूल जाते हो?'),
+                 ('Ab WhatsApp pe message *schedule* kar sakte ho.', 'अब व्हाट्सऐप पे मैसेज शेड्यूल कर सकते हो।'),
+                 ('Bahut time se *maanga* gaya feature, finally aa gaya.', 'बहुत टाइम से माँगा गया फ़ीचर, फ़ाइनली आ गया।'),
+             ]},
+            {'label': '01 · timing', 'graphic': {'kind': 'cards', 'cards': [{'top': 'MIN', 'title': '10 minute aage'}, {'top': 'MAX', 'title': '14 din aage'}, {'top': 'KAHAN', 'title': 'Chat + group'}], 'nextLine': 1},
+             'lines': [
+                 ('Kam se kam *10 minute* aage,', 'कम से कम दस मिनट आगे,'),
+                 ('aur zyada se zyada *14 din* aage.', 'और ज़्यादा से ज़्यादा चौदह दिन आगे।'),
+                 ('Personal chat aur *group*, dono me.', 'पर्सनल चैट और ग्रुप, दोनों में।'),
+                 ('Android aur *iPhone*, dono pe aa raha hai.', 'ऐंड्रॉइड और आईफ़ोन, दोनों पे आ रहा है।'),
+             ]},
+            {'label': '02 · kya jayega', 'graphic': {'kind': 'checklist', 'title': 'Kya *schedule* hoga?', 'items': [
+                {'text': 'Text, photo, video', 'ok': True, 'line': 1},
+                {'text': 'Voice note, document', 'ok': False, 'line': 2},
+                {'text': 'WhatsApp Web, Business app', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Kya kya bhej sakte ho?', 'क्या क्या भेज सकते हो?'),
+                 ('*Text*, photo aur video.', 'टेक्स्ट, फ़ोटो और वीडियो।'),
+                 ('*Voice note* aur document abhi nahi.', 'वॉइस नोट और डॉक्यूमेंट अभी नहीं।'),
+                 ('Aur WhatsApp Web, Business app me *abhi* nahi.', 'और व्हाट्सऐप वेब, बिज़नेस ऐप में अभी नहीं।'),
+             ]},
+            {'label': '03 · group rule', 'graphic': {'kind': 'compare', 'left': {'label': 'Baad me join kiya', 'value': 'Message nahi milega', 'ok': False}, 'right': {'label': 'Schedule ke time member', 'value': 'Message milega', 'ok': True}},
+             'lines': [
+                 ('Group me ek *twist* hai.', 'ग्रुप में एक ट्विस्ट है।'),
+                 ('Jo schedule ke time *member* the, unko milega.', 'जो शेड्यूल के टाइम मेम्बर थे, उनको मिलेगा।'),
+                 ('Jo *baad* me join kare, unko nahi.', 'जो बाद में जॉइन करे, उनको नहीं।'),
+                 ('Isliye bade announcement se pehle *members* add kar lo.', 'इसलिए बड़े अनाउंसमेंट से पहले मेम्बर्स ऐड कर लो।'),
+             ]},
+            {'label': '04 · business', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'OFFER', 'title': 'Sale reminder'}, {'top': 'LIVE', 'title': 'Reel / live alert'}, {'top': 'WISH', 'title': 'Client birthday'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Creators aur shop walon ke liye *kamaal* ka hai.', 'क्रिएटर्स और शॉप वालों के लिए कमाल का है।'),
+                 ('Sale ka *reminder* pehle se set karo.', 'सेल का रिमाइंडर पहले से सेट करो।'),
+                 ('Nayi reel ya *live* ka alert group me.', 'नई रील या लाइव का अलर्ट ग्रुप में।'),
+                 ('Client ka *birthday* kabhi miss nahi.', 'क्लाइंट का बर्थडे कभी मिस नहीं।'),
+             ]},
+            {'label': '05 · nahi dikha?', 'graphic': {'kind': 'checklist', 'title': 'Option *nahi* dikha?', 'items': [
+                {'text': 'Play Store / App Store se update', 'ok': True, 'line': 1},
+                {'text': 'Kuch hafte wait karo', 'ok': True, 'line': 2},
+                {'text': 'Fake "schedule" apps se bacho', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Aapko abhi nahi dikha?', 'आपको अभी नहीं दिखा?'),
+                 ('Pehle WhatsApp *update* karo.', 'पहले व्हाट्सऐप अपडेट करो।'),
+                 ('Ye sabko *dheere dheere* mil raha hai.', 'ये सबको धीरे धीरे मिल रहा है।'),
+                 ('Aur kisi *fake* schedule app ko permission mat do.', 'और किसी फ़ेक शेड्यूल ऐप को परमिशन मत दो।'),
+             ]},
+            {'label': '06 · tip', 'graphic': {'kind': 'chat', 'who': 'Scheduled · 12:00 AM', 'text': 'Happy Birthday bhai! 🎂 Saal bhar khush raho.', 'note': 'Aaj hi set karo'},
+             'lines': [
+                 ('Mera tip?', 'मेरा टिप?'),
+                 ('Is mahine ke saare *birthdays* aaj hi set kar do.', 'इस महीने के सारे बर्थडेज़ आज ही सेट कर दो।'),
+                 ('Sab sochenge aap *raat 12 baje* jaage the.', 'सब सोचेंगे आप रात बारह बजे जागे थे।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'TIME'},
+             'lines': [
+                 ('Aap pehla message *kisko* schedule karoge?', 'आप पहला मैसेज किसको शेड्यूल करोगे?'),
+                 ('Comment me *TIME* likho,', 'कमेंट में टाइम लिखो,'),
+                 ('aur *follow* karo,', 'और फ़ॉलो करो,'),
+                 ('aise hi *updates* ke liye!', 'ऐसे ही अपडेट्स के लिए!'),
+             ]},
+        ],
+    },
+    # 23 ────────────────────────────────────────────────────────────
+    {
+        'id': 'yt-dynamic-thumbnails',
+        'title': 'YouTube Dynamic Thumbnails',
+        'sections': [
+            {'label': 'naya tool', 'graphic': {'kind': 'title', 'kicker': 'YOUTUBE STUDIO · DEC 2026', 'big': 'Ek video,\n*3 thumbnail*', 'sub': 'Har audience ko alag thumbnail'},
+             'lines': [
+                 ('Thumbnail choose karne me *ghanta* lagta hai?', 'थंबनेल चूज़ करने में घंटा लगता है?'),
+                 ('Ab ek video pe *teen* thumbnail laga sakte ho.', 'अब एक वीडियो पे तीन थंबनेल लगा सकते हो।'),
+                 ('YouTube ka naya feature: *Dynamic Thumbnails*.', 'यूट्यूब का नया फ़ीचर: डायनेमिक थंबनेल्स।'),
+             ]},
+            {'label': '01 · kaise', 'graphic': {'kind': 'tools', 'items': [
+                {'abbr': '1', 'name': 'Thumbnail A', 'what': 'Face + bada text'},
+                {'abbr': '2', 'name': 'Thumbnail B', 'what': 'Result / before-after'},
+                {'abbr': '3', 'name': 'Thumbnail C', 'what': 'Sawaal wala'},
+            ]},
+             'lines': [
+                 ('Aap *teen* thumbnail upload karo.', 'आप तीन थंबनेल अपलोड करो।'),
+                 ('Har thumbnail ke saath alag *title* bhi de sakte ho.', 'हर थंबनेल के साथ अलग टाइटल भी दे सकते हो।'),
+                 ('Shuru me YouTube sabko *mix* karke dikhata hai.', 'शुरू में यूट्यूब सबको मिक्स करके दिखाता है।'),
+                 ('Phir har *group* ko wo dikhata hai jo zyada chale.', 'फिर हर ग्रुप को वो दिखाता है जो ज़्यादा चले।'),
+             ]},
+            {'label': '02 · fark', 'graphic': {'kind': 'compare', 'left': {'label': 'Test & Compare', 'value': 'Ek winner, sabko', 'ok': False}, 'right': {'label': 'Dynamic', 'value': 'Alag log, alag thumbnail', 'ok': True}},
+             'lines': [
+                 ('Pehle *Test and Compare* tha.', 'पहले टेस्ट ऐंड कम्पेयर था।'),
+                 ('Wo ek *winner* chunta tha, sabko wahi dikhata tha.', 'वो एक विनर चुनता था, सबको वही दिखाता था।'),
+                 ('Dynamic me teeno *chalte* rehte hain.', 'डायनेमिक में तीनों चलते रहते हैं।'),
+                 ('Jab tak aap khud *band* na karo.', 'जब तक आप ख़ुद बंद न करो।'),
+             ]},
+            {'label': '03 · watch time', 'graphic': {'kind': 'number', 'label': 'YOUTUBE KYA DEKHTA HAI', 'from': 'Clicks', 'to': 'Watch time', 'badge': 'IMPORTANT', 'switchLine': 1},
+             'lines': [
+                 ('Ek important baat.', 'एक इम्पॉर्टेंट बात।'),
+                 ('Ye sirf click nahi, *watch time* dekhta hai.', 'ये सिर्फ़ क्लिक नहीं, वॉच टाइम देखता है।'),
+                 ('Yaani *clickbait* thumbnail kaam nahi aayega.', 'यानी क्लिकबेट थंबनेल काम नहीं आएगा।'),
+                 ('Thumbnail wahi do jo video *sach* me deta hai.', 'थंबनेल वही दो जो वीडियो सच में देता है।'),
+                 ('Warna log aayenge, aur *turant* chale jayenge.', 'वरना लोग आएँगे, और तुरंत चले जाएँगे।'),
+             ]},
+            {'label': '04 · shart', 'graphic': {'kind': 'checklist', 'title': 'Shartein *yaad* rakho', 'items': [
+                {'text': 'Setup sirf desktop pe', 'ok': True, 'line': 1},
+                {'text': 'Advanced features access chahiye', 'ok': True, 'line': 2},
+                {'text': 'Shorts, Made for Kids, age-restricted', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Kuch *shartein* hain.', 'कुछ शर्तें हैं।'),
+                 ('Setup sirf *computer* se hoga, YouTube Studio me.', 'सेटअप सिर्फ़ कम्प्यूटर से होगा, यूट्यूब स्टूडियो में।'),
+                 ('Channel pe *advanced features* on hone chahiye.', 'चैनल पे एडवांस्ड फ़ीचर्स ऑन होने चाहिए।'),
+                 ('Aur *Shorts* pe ye nahi chalega.', 'और शॉर्ट्स पे ये नहीं चलेगा।'),
+                 ('Made for Kids aur *age-restricted* video pe bhi nahi.', 'मेड फ़ॉर किड्स और एज रिस्ट्रिक्टेड वीडियो पे भी नहीं।'),
+                 ('Result aap *mobile* pe bhi dekh sakte ho.', 'रिज़ल्ट आप मोबाइल पे भी देख सकते हो।'),
+             ]},
+            {'label': '05 · formula', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'A', 'title': 'Emotion'}, {'top': 'B', 'title': 'Result'}, {'top': 'C', 'title': 'Curiosity'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Teen thumbnail kaise *banao*?', 'तीन थंबनेल कैसे बनाओ?'),
+                 ('Ek me aapka *chehra* aur emotion.', 'एक में आपका चेहरा और इमोशन।'),
+                 ('Ek me *result*, jaise before after.', 'एक में रिज़ल्ट, जैसे बिफ़ोर आफ़्टर।'),
+                 ('Aur ek me *sawaal*, jo curiosity jagaye.', 'और एक में सवाल, जो क्यूरियोसिटी जगाए।'),
+                 ('Teeno alag *rakho*, tabhi seekh milegi.', 'तीनों अलग रखो, तभी सीख मिलेगी।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'THUMB'},
+             'lines': [
+                 ('Aapko ye feature *mila*?', 'आपको ये फ़ीचर मिला?'),
+                 ('Comment me *THUMB* likho,', 'कमेंट में थंब लिखो,'),
+                 ('main thumbnail ke aur *tips* dunga.', 'मैं थंबनेल के और टिप्स दूँगा।'),
+                 ('Aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 24 ────────────────────────────────────────────────────────────
+    {
+        'id': 'yt-video-banner',
+        'title': 'YouTube video banner',
+        'sections': [
+            {'label': 'naya update', 'graphic': {'kind': 'title', 'kicker': 'YOUTUBE · CHANNEL PAGE', 'big': 'Banner ab\n*video* hoga', 'sub': 'Channel ke top pe looping clip'},
+             'lines': [
+                 ('Aapke YouTube channel ka *banner* boring hai?', 'आपके यूट्यूब चैनल का बैनर बोरिंग है?'),
+                 ('Ab wahan *chalti hui video* laga sakte ho.', 'अब वहाँ चलती हुई वीडियो लगा सकते हो।'),
+                 ('YouTube ke CEO *Neal Mohan* ne ye announce kiya.', 'यूट्यूब के सीईओ नील मोहन ने ये अनाउंस किया।'),
+             ]},
+            {'label': '01 · kya hai', 'graphic': {'kind': 'compare', 'left': {'label': 'Pehle', 'value': 'Static photo', 'ok': False}, 'right': {'label': 'Ab', 'value': 'Looping video', 'ok': True}},
+             'lines': [
+                 ('Pehle banner sirf ek *photo* tha.', 'पहले बैनर सिर्फ़ एक फ़ोटो था।'),
+                 ('Ab apni kisi video ka *hissa* chun lo.', 'अब अपनी किसी वीडियो का हिस्सा चुन लो।'),
+                 ('Wo channel ke *upar* bina awaaz loop me chalega.', 'वो चैनल के ऊपर बिना आवाज़ लूप में चलेगा।'),
+                 ('Mobile aur *desktop*, dono pe.', 'मोबाइल और डेस्कटॉप, दोनों पे।'),
+                 ('Naya visitor aate hi *samajh* jayega aap kya banate ho.', 'नया विज़िटर आते ही समझ जाएगा आप क्या बनाते हो।'),
+             ]},
+            {'label': '02 · shart', 'graphic': {'kind': 'checklist', 'title': 'Kaunsi video *chalegi*?', 'items': [
+                {'text': 'Horizontal 16:9 video', 'ok': True, 'line': 1},
+                {'text': 'Kam se kam 6 second', 'ok': True, 'line': 2},
+                {'text': 'Public ya unlisted', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('Video kaisi honi chahiye?', 'वीडियो कैसी होनी चाहिए?'),
+                 ('*Horizontal*, yaani sixteen by nine.', 'हॉरिज़ॉन्टल, यानी सिक्सटीन बाय नाइन।'),
+                 ('Kam se kam *6 second* lambi.', 'कम से कम छह सेकंड लंबी।'),
+                 ('Public ho ya *unlisted*, dono chalegi.', 'पब्लिक हो या अनलिस्टेड, दोनों चलेगी।'),
+                 ('Shorts wali *vertical* video yahan nahi chalegi.', 'शॉर्ट्स वाली वर्टिकल वीडियो यहाँ नहीं चलेगी।'),
+             ]},
+            {'label': '03 · kya lagayein', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'BEST', 'title': 'Best moment'}, {'top': 'WORK', 'title': 'Behind the scenes'}, {'top': 'BRAND', 'title': 'Product / shop'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Banner me kya *dikhayein*?', 'बैनर में क्या दिखाएँ?'),
+                 ('Apni best video ka *wow* moment.', 'अपनी बेस्ट वीडियो का वाउ मोमेंट।'),
+                 ('Ya *shooting* ke peeche ka scene.', 'या शूटिंग के पीछे का सीन।'),
+                 ('Business ho to apna *product* ya shop.', 'बिज़नेस हो तो अपना प्रोडक्ट या शॉप।'),
+                 ('Bas pehle *second* me samajh aaye aap kya karte ho.', 'बस पहले सेकंड में समझ आए आप क्या करते हो।'),
+             ]},
+            {'label': '04 · GIF comments', 'graphic': {'kind': 'chat', 'who': 'Comments · mobile', 'text': '🔥 GIF reply — ab mobile pe bhi', 'note': 'Fans ke saath maza'},
+             'lines': [
+                 ('Saath me do aur *updates*.', 'साथ में दो और अपडेट्स।'),
+                 ('Mobile pe comments me ab *GIF* bhi chalega.', 'मोबाइल पे कमेंट्स में अब जिफ़ भी चलेगा।'),
+                 ('Fans ko *GIF* se reply karo, engagement badhega.', 'फ़ैन्स को जिफ़ से रिप्लाई करो, एंगेजमेंट बढ़ेगा।'),
+                 ('Bas *dhyan* rahe, reply relevant ho.', 'बस ध्यान रहे, रिप्लाई रिलेवेंट हो।'),
+             ]},
+            {'label': '05 · deepfake', 'graphic': {'kind': 'alert', 'app': 'YouTube · Likeness detection', 'title': 'Aapke chehre wali AI video mili', 'text': 'Review karo aur hatane ki request bhejo.', 'line': 1},
+             'lines': [
+                 ('Aur *likeness detection* ab mobile app me aa raha hai.', 'और लाइकनेस डिटेक्शन अब मोबाइल ऐप में आ रहा है।'),
+                 ('Koi aapke chehre se *AI video* banaye,', 'कोई आपके चेहरे से एआई वीडियो बनाए,'),
+                 ('to aap review karke *hatane* ki request de sakte ho.', 'तो आप रिव्यू करके हटाने की रिक्वेस्ट दे सकते हो।'),
+                 ('Creators ke liye ye *bahut* zaroori hai.', 'क्रिएटर्स के लिए ये बहुत ज़रूरी है।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'BANNER'},
+             'lines': [
+                 ('Aap banner me *kaunsa* clip lagaoge?', 'आप बैनर में कौनसा क्लिप लगाओगे?'),
+                 ('Comment me *BANNER* likho,', 'कमेंट में बैनर लिखो,'),
+                 ('aur *follow* karo,', 'और फ़ॉलो करो,'),
+                 ('YouTube growth ke liye!', 'यूट्यूब ग्रोथ के लिए!'),
+             ]},
+        ],
+    },
+    # 25 ────────────────────────────────────────────────────────────
+    {
+        'id': 'google-dec-core-update',
+        'title': 'Google December core update',
+        'sections': [
+            {'label': 'alert', 'graphic': {'kind': 'title', 'kicker': 'GOOGLE SEARCH · DEC 2026', 'big': 'Google ne\n*pehle hi bata* diya', 'sub': 'December core update aa raha hai'},
+             'lines': [
+                 ('Website ya Google *Business* profile hai?', 'वेबसाइट या गूगल बिज़नेस प्रोफ़ाइल है?'),
+                 ('To ye *zaroor* suno.', 'तो ये ज़रूर सुनो।'),
+                 ('Google ka *December core update* aa raha hai.', 'गूगल का दिसंबर कोर अपडेट आ रहा है।'),
+             ]},
+            {'label': '01 · pehli baar', 'graphic': {'kind': 'number', 'label': 'CORE UPDATE · ADVANCE NOTICE', 'from': 'Bina bataye', 'to': 'Pehle bataya', 'badge': 'PEHLI BAAR', 'switchLine': 1},
+             'lines': [
+                 ('Aam taur pe Google *bina bataye* update karta hai.', 'आम तौर पे गूगल बिना बताए अपडेट करता है।'),
+                 ('Is baar *pehli baar* advance me bataya.', 'इस बार पहली बार एडवांस में बताया।'),
+                 ('*24 November* ko announce kiya,', 'चौबीस नवंबर को अनाउंस किया,'),
+                 ('aur kaha, start hone wale *din* bhi batayenge.', 'और कहा, स्टार्ट होने वाले दिन भी बताएँगे।'),
+             ]},
+            {'label': '02 · kya badlega', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'RANK', 'title': 'Relevant content upar'}, {'top': 'YOU', 'title': 'Personal results'}, {'top': 'ALL', 'title': 'Hindi bhi'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Google ke hisaab se kya *badlega*?', 'गूगल के हिसाब से क्या बदलेगा?'),
+                 ('*Relevant* content ko behtar rank karna.', 'रिलेवेंट कंटेंट को बेहतर रैंक करना।'),
+                 ('Results ko aur *personal* banana.', 'रिज़ल्ट्स को और पर्सनल बनाना।'),
+                 ('Aur ye har *bhasha* me hoga, Hindi me bhi.', 'और ये हर भाषा में होगा, हिंदी में भी।'),
+             ]},
+            {'label': '03 · traffic', 'graphic': {'kind': 'compare', 'left': {'label': 'Update ke dauraan', 'value': 'Panic changes', 'ok': False}, 'right': {'label': 'Update ke dauraan', 'value': 'Wait + note karo', 'ok': True}},
+             'lines': [
+                 ('Update ke time traffic *upar neeche* ho sakta hai.', 'अपडेट के टाइम ट्रैफ़िक ऊपर नीचे हो सकता है।'),
+                 ('Pichle updates *do hafte* tak chale.', 'पिछले अपडेट्स दो हफ़्ते तक चले।'),
+                 ('Isliye *ghabrao* mat.', 'इसलिए घबराओ मत।'),
+                 ('Update *poora* hone tak koi bada change mat karo.', 'अपडेट पूरा होने तक कोई बड़ा चेंज मत करो।'),
+                 ('Google khud *status dashboard* pe batata hai kab khatam hua.', 'गूगल ख़ुद स्टेटस डैशबोर्ड पे बताता है कब ख़त्म हुआ।'),
+             ]},
+            {'label': '04 · ye karo', 'graphic': {'kind': 'checklist', 'title': 'Abhi ye *karo*', 'items': [
+                {'text': 'Search Console me baseline note karo', 'ok': True, 'line': 1},
+                {'text': 'Purane pages update karo', 'ok': True, 'line': 2},
+                {'text': 'Customer ke sawaalon ka seedha jawab', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('Abhi kya karein?', 'अभी क्या करें?'),
+                 ('*Search Console* me abhi ka traffic note kar lo.', 'सर्च कंसोल में अभी का ट्रैफ़िक नोट कर लो।'),
+                 ('Purane pages ki *info* update karo.', 'पुराने पेजेज़ की इन्फ़ो अपडेट करो।'),
+                 ('Customer jo *poochte* hain, uska seedha jawab likho.', 'कस्टमर जो पूछते हैं, उसका सीधा जवाब लिखो।'),
+             ]},
+            {'label': '05 · mat karo', 'graphic': {'kind': 'checklist', 'title': 'Ye *galti* mat karo', 'items': [
+                {'text': 'AI se bulk copy-paste pages', 'ok': False, 'line': 1},
+                {'text': 'Keyword stuffing', 'ok': False, 'line': 2},
+                {'text': 'Sasti backlinks kharidna', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Aur ye *galtiyan* mat karo.', 'और ये ग़लतियाँ मत करो।'),
+                 ('AI se *bulk* me copy paste pages.', 'एआई से बल्क में कॉपी पेस्ट पेजेज़।'),
+                 ('Ek hi *keyword* baar baar bharna.', 'एक ही कीवर्ड बार बार भरना।'),
+                 ('Aur *sasti* backlinks kharidna.', 'और सस्ती बैकलिंक्स ख़रीदना।'),
+             ]},
+            {'label': '06 · rule', 'graphic': {'kind': 'chat', 'who': 'Google ka seedha rule', 'text': 'Logon ke liye likho, Google ke liye nahi.', 'note': 'Yahi asli SEO hai'},
+             'lines': [
+                 ('Simple rule yaad rakho.', 'सिंपल रूल याद रखो।'),
+                 ('Logon ke liye likho, *Google* ke liye nahi.', 'लोगों के लिए लिखो, गूगल के लिए नहीं।'),
+                 ('Yahi har update me *bachata* hai.', 'यही हर अपडेट में बचाता है।'),
+                 ('Jo page sach me *madad* kare, wahi upar jayega.', 'जो पेज सच में मदद करे, वही ऊपर जाएगा।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'SEO'},
+             'lines': [
+                 ('Free website *check* chahiye?', 'फ़्री वेबसाइट चेक चाहिए?'),
+                 ('Comment me *SEO* likho,', 'कमेंट में एसईओ लिखो,'),
+                 ('aur *follow* karo,', 'और फ़ॉलो करो,'),
+                 ('Social Partner Digital ko!', 'सोशल पार्टनर डिजिटल को!'),
+             ]},
+        ],
+    },
+]

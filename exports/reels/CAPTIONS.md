@@ -163,3 +163,85 @@ Aap kiske top fan ho? Comment me FAN likho 👇
 Follow @socialpartnerdigital
 
 #YouTubeRecap #YouTubeRecap2026 #TopFan #YouTube #YouTuber #CreatorTips #FanEngagement #CommunityBuilding #YouTubeGrowth #SocialPartnerDigital
+
+---
+
+# Batch 3 (21–25)
+
+## 21 · WhatsApp Scam Alert · `21-wa-scam-alert.mp4`
+
+WhatsApp ka naya SCAM ALERT 🚨 SEBI ke saath launch
+
+🛑 Anjaan number se scam jaisa message aaya to chat ruk jayegi
+📍 Sender kahan se message kar raha hai, dikhega
+⚙️ Settings → Account → Scam Alert → ON
+⚠️ Anjaan stock tip groups join mat karo
+
+Ghar walon ko zaroor bhejo 🙏 Comment me SAFE likho 👇
+Follow @socialpartnerdigital
+
+#WhatsApp #ScamAlert #WhatsAppUpdate #SEBI #CyberSafety #OnlineFraud #StockMarketScam #TechNews #DigitalSafety #SocialPartnerDigital
+
+---
+
+## 22 · WhatsApp scheduled messages · `22-wa-schedule-msg.mp4`
+
+WhatsApp pe message ab SCHEDULE karo ⏰
+
+🕙 10 minute se 14 din aage tak
+👥 Personal chat + group dono
+✅ Text, photo, video · ❌ Voice note, document (abhi)
+🎂 Raat 12 baje wali birthday wish ab kabhi miss nahi
+
+Pehla message kisko schedule karoge? Comment me TIME likho 👇
+Follow @socialpartnerdigital
+
+#WhatsApp #WhatsAppUpdate #WhatsAppTips #ScheduledMessages #TechTips #SmallBusiness #WhatsAppMarketing #TechNews #NewFeature #SocialPartnerDigital
+
+---
+
+## 23 · YouTube Dynamic Thumbnails · `23-yt-dynamic-thumbnails.mp4`
+
+Ek video, 3 thumbnail 🖼️ YouTube ka naya Dynamic Thumbnails
+
+1️⃣ 3 thumbnail upload karo (title bhi alag de sakte ho)
+2️⃣ YouTube har audience ko alag dikhata hai
+⏱️ Click nahi, WATCH TIME dekhta hai, clickbait mat karo
+🖥️ Setup desktop se · Shorts pe nahi
+
+Feature mila? Comment me THUMB likho 👇
+Follow @socialpartnerdigital
+
+#YouTube #YouTubeThumbnail #DynamicThumbnails #YouTubeStudio #YouTubeTips #YouTubeGrowth #SmallYouTuber #CreatorTips #Thumbnail #SocialPartnerDigital
+
+---
+
+## 24 · YouTube video banner · `24-yt-video-banner.mp4`
+
+YouTube channel banner ab VIDEO hoga 🎬
+
+▶️ Apni video ka looping clip channel ke top pe
+📐 Horizontal 16:9 · kam se kam 6 second · public/unlisted
+😂 Mobile comments me ab GIF
+🛡️ Likeness detection: aapke chehre wali AI video pakdo
+
+Banner me kaunsa clip lagaoge? Comment me BANNER likho 👇
+Follow @socialpartnerdigital
+
+#YouTube #YouTubeUpdate #ChannelBanner #YouTubeTips #YouTubeGrowth #YouTuber #CreatorTips #Deepfake #ContentCreator #SocialPartnerDigital
+
+---
+
+## 25 · Google December core update · `25-google-dec-core-update.mp4`
+
+Google ne PEHLE HI bata diya ⚠️ December core update aa raha hai
+
+📈 Traffic upar neeche ho sakta hai, ghabrao mat
+✅ Search Console baseline note karo, purane pages update karo
+❌ AI bulk pages, keyword stuffing, sasti backlinks
+💡 Logon ke liye likho, Google ke liye nahi
+
+Free website check chahiye? Comment me SEO likho 👇
+Follow @socialpartnerdigital
+
+#GoogleCoreUpdate #SEO #GoogleSearch #DigitalMarketing #SmallBusiness #LocalSEO #WebsiteTraffic #SEOTips #GoogleUpdate #SocialPartnerDigital

@@ -18,5 +18,10 @@ import r16 from './canva-yt-shorts.json';
 import r17 from './gemini-mac-free.json';
 import r18 from './yt-long-to-shorts.json';
 import r19 from './yt-recap-top-fan.json';
+import r20 from './wa-scam-alert.json';
+import r21 from './wa-schedule-msg.json';
+import r22 from './yt-dynamic-thumbnails.json';
+import r23 from './yt-video-banner.json';
+import r24 from './google-dec-core-update.json';
 
-export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19];
+export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24];
