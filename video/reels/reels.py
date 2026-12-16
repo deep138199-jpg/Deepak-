@@ -1463,3 +1463,80 @@ REELS += [
         ],
     },
 ]
+
+# ── Request: YouTube link (AI Shorts from long video) ──────────────
+REELS += [
+    # 26 ────────────────────────────────────────────────────────────
+    {
+        'id': 'yt-ai-shorts-hindi',
+        'title': 'YouTube AI Shorts (Hindi)',
+        'sections': [
+            {'label': 'bada update', 'graphic': {'kind': 'title', 'kicker': 'YOUTUBE STUDIO · AI SHORTS', 'big': 'Shorts ab\n*YouTube banayega*', 'sub': 'Aapki long video se, Hindi me bhi'},
+             'lines': [
+                 ('Shorts banane me *ghante* lagte hain?', 'शॉर्ट्स बनाने में घंटे लगते हैं?'),
+                 ('Ab YouTube khud aapki *long video* se Shorts nikalega.', 'अब यूट्यूब ख़ुद आपकी लॉन्ग वीडियो से शॉर्ट्स निकालेगा।'),
+                 ('Aur ye *India* me, *Hindi* me bhi chalta hai.', 'और ये इंडिया में, हिंदी में भी चलता है।'),
+             ]},
+            {'label': '01 · kya hai', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'AI', 'title': 'Best moment chunta'}, {'top': '9:16', 'title': 'Vertical crop'}, {'top': 'CC', 'title': 'Captions'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('YouTube Studio ka *clips tool* ab Shorts banata hai.', 'यूट्यूब स्टूडियो का क्लिप्स टूल अब शॉर्ट्स बनाता है।'),
+                 ('AI aapki video ke *best moments* suggest karta hai.', 'एआई आपकी वीडियो के बेस्ट मोमेंट्स सजेस्ट करता है।'),
+                 ('Horizontal video ko *vertical* me badalta hai.', 'हॉरिज़ॉन्टल वीडियो को वर्टिकल में बदलता है।'),
+                 ('Aur *captions* bhi check kar sakte ho.', 'और कैप्शन्स भी चेक कर सकते हो।'),
+             ]},
+            {'label': '02 · kahan', 'graphic': {'kind': 'checklist', 'title': 'AI suggestions *kahan*?', 'items': [
+                {'text': 'India samet 10 desh', 'ok': True, 'line': 1},
+                {'text': 'Hindi + English + 5 aur bhasha', 'ok': True, 'line': 2},
+                {'text': 'Shorts 3 minute tak', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('AI suggestions abhi *har jagah* nahi hain.', 'एआई सजेशन्स अभी हर जगह नहीं हैं।'),
+                 ('Lekin *India* list me hai.', 'लेकिन इंडिया लिस्ट में है।'),
+                 ('Aur *Hindi* video pe bhi kaam karta hai.', 'और हिंदी वीडियो पे भी काम करता है।'),
+                 ('Short *3 minute* tak lamba ho sakta hai.', 'शॉर्ट तीन मिनट तक लंबा हो सकता है।'),
+             ]},
+            {'label': '03 · kaise', 'graphic': {'kind': 'cards', 'cards': [{'top': 'STEP 1', 'title': 'Studio me long video'}, {'top': 'STEP 2', 'title': 'Left menu: Shorts'}, {'top': 'STEP 3', 'title': 'AI pick + publish'}], 'nextLine': 1},
+             'lines': [
+                 ('Kaise use karein?', 'कैसे यूज़ करें?'),
+                 ('YouTube Studio me apni *long video* kholo.', 'यूट्यूब स्टूडियो में अपनी लॉन्ग वीडियो खोलो।'),
+                 ('Left menu me *Shorts* pe jao.', 'लेफ़्ट मेन्यू में शॉर्ट्स पे जाओ।'),
+                 ('AI ke *suggestions* dekho, pasand wala chuno.', 'एआई के सजेशन्स देखो, पसंद वाला चुनो।'),
+                 ('Crop aur *captions* check karo, phir publish.', 'क्रॉप और कैप्शन्स चेक करो, फिर पब्लिश।'),
+             ]},
+            {'label': '04 · fayda', 'graphic': {'kind': 'compare', 'left': {'label': 'Pehle', 'value': 'Editor + ghante', 'ok': False}, 'right': {'label': 'Ab', 'value': 'Studio me minute', 'ok': True}},
+             'lines': [
+                 ('Fayda kya hai?', 'फ़ायदा क्या है?'),
+                 ('Ek video se *kai* Shorts, bina editor ke.', 'एक वीडियो से कई शॉर्ट्स, बिना एडिटर के।'),
+                 ('Short pe aapki *long video* ka link bhi judta hai.', 'शॉर्ट पे आपकी लॉन्ग वीडियो का लिंक भी जुड़ता है।'),
+                 ('Yaani Shorts dekhne wale *poori video* tak aate hain.', 'यानी शॉर्ट्स देखने वाले पूरी वीडियो तक आते हैं।'),
+             ]},
+            {'label': '05 · dhyan do', 'graphic': {'kind': 'checklist', 'title': 'AI pe *aankh band* mat karo', 'items': [
+                {'text': 'Pehle 2 second me hook', 'ok': True, 'line': 1},
+                {'text': 'Captions ki spelling check', 'ok': True, 'line': 2},
+                {'text': 'Adhoori baat pe cut nahi', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Lekin AI pe *aankh band* karke bharosa mat karo.', 'लेकिन एआई पे आँख बंद करके भरोसा मत करो।'),
+                 ('Pehle *do second* me hook hona chahiye.', 'पहले दो सेकंड में हुक होना चाहिए।'),
+                 ('Hindi captions ki *spelling* check karo.', 'हिंदी कैप्शन्स की स्पेलिंग चेक करो।'),
+                 ('Aur baat *adhoori* pe cut na ho.', 'और बात अधूरी पे कट न हो।'),
+             ]},
+            {'label': '06 · tip', 'graphic': {'kind': 'chat', 'who': 'Mera tip', 'text': 'Har long video se 3 Shorts: ek hook, ek tip, ek result. Har din ek post karo.', 'note': 'Is hafte try karo'},
+             'lines': [
+                 ('Mera tip?', 'मेरा टिप?'),
+                 ('Har long video se *teen* Shorts nikalo.', 'हर लॉन्ग वीडियो से तीन शॉर्ट्स निकालो।'),
+                 ('Ek *hook*, ek *tip*, ek *result*.', 'एक हुक, एक टिप, एक रिज़ल्ट।'),
+                 ('Aur har din *ek* post karo.', 'और हर दिन एक पोस्ट करो।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'SHORTS'},
+             'lines': [
+                 ('Aapko ye option *dikha*?', 'आपको ये ऑप्शन दिखा?'),
+                 ('Comment me *SHORTS* likho,', 'कमेंट में शॉर्ट्स लिखो,'),
+                 ('aur *follow* karo,', 'और फ़ॉलो करो,'),
+                 ('YouTube growth ke liye!', 'यूट्यूब ग्रोथ के लिए!'),
+             ]},
+        ],
+    },
+]

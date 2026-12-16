@@ -56,3 +56,13 @@ Awaaz: AI voice (Piper, `hi_IN-pratham-medium`). Aapki apni awaaz nahi.
 | 25 | google-dec-core-update | 24 Nov 2026 Google ne pehli baar core update advance me announce kiya (December 2026); start ke din batayenge; relevant content ranking + personalization; sab bhasha/desh; pichhle updates ~12–14 din | [Search Engine Roundtable](https://www.seroundtable.com/google-december-2026-core-update-preannounced-42615.html), [Search Engine Journal](https://www.searchenginejournal.com/google-december-2026-core-update/), [Google Search Status Dashboard](https://status.search.google.com/) | 16 Dec tak start confirm nahi mila, isliye reel me "aa raha hai" bola. "Ye karo / mat karo" general SEO salah hai |
 
 Awaaz: AI voice (Piper, `hi_IN-pratham-medium`). Aapki apni awaaz nahi.
+
+---
+
+# Reel 26 (user ka YouTube link, 16 Dec 2026)
+
+Reference: "YouTube Will Create Shorts For You! Biggest Shorts Update" (Technical Yogi, https://youtu.be/X_XDtD8bd3M). Sirf title mila (YouTube ne download/transcript bot-check se roka), isliye content uske topic par apna banaya, copy nahi.
+
+| # | Reel | Claim | Source | Status |
+|---|---|---|---|---|
+| 26 | yt-ai-shorts-hindi | YouTube Studio clips tool ab long video se Shorts banata hai (~12 Nov 2026); AI suggestions 10 deshon me (India samet), bhashayein: English, French, German, Hindi, Korean, Portuguese, Spanish; Studio → video → Shorts → AI suggestions → crop/captions check; Shorts 3 min tak; Short pe long video link | [Medium/YouSEO](https://medium.com/@youseo.app/youtube-studio-now-turns-long-videos-into-shorts-how-to-use-it-and-make-clips-that-perform-da485ba7bfba), [shortshort.io](https://www.shortshort.io/learn/youtube-studio-clips-vs-clip-maker), [larven.ai](https://larven.ai/blogs/youtube-studio-auto-shorts), [PPC Land](https://ppc.land/youtube-kills-clips-and-bets-on-timestamp-sharing-in-2026/) | **Verify**: sab secondary blogs; official YouTube help page se desh/bhasha list confirm karo. "3 Shorts / roz ek post" meri salah hai |
