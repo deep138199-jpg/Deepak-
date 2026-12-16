@@ -743,3 +743,374 @@ REELS += [
         ],
     },
 ]
+
+# ═══════════════════════════════════════════════════════════════════
+# Trending batch 2 · 16 Dec 2026 · 5 reels, 60s+ each (see SOURCES.md)
+# ═══════════════════════════════════════════════════════════════════
+REELS += [
+    # 16 ────────────────────────────────────────────────────────────
+    {
+        'id': 'upi-sms-500',
+        'title': 'UPI SMS alert ₹500 rule',
+        'sections': [
+            {'label': 'alert', 'graphic': {'kind': 'title', 'kicker': '1 JAN 2027 SE · HDFC BANK', 'big': '₹500 tak UPI?\n*SMS nahi* aayega', 'sub': 'Email alert chalu rahega'},
+             'lines': [
+                 ('UPI se chhota payment karte ho?', 'यूपीआई से छोटा पेमेंट करते हो?'),
+                 ('1 January se *SMS* aana band ho sakta hai.', 'एक जनवरी से एसएमएस आना बंद हो सकता है।'),
+                 ('Ye change *HDFC Bank* ne confirm kiya hai.', 'ये चेंज एचडीएफ़सी बैंक ने कन्फ़र्म किया है।'),
+             ]},
+            {'label': '01 · kya badla', 'graphic': {'kind': 'table', 'head': ['UPI payment', 'Abhi', '1 Jan 2027 se'], 'rows': [
+                ['₹500 ya kam · SMS', 'Haan', 'Nahi'],
+                ['₹500 se zyada · SMS', 'Haan', 'Haan'],
+                ['Email alert', 'Haan', 'Haan'],
+            ], 'rowLines': [0, 1, 2]},
+             'lines': [
+                 ('*₹500* ya usse kam ke UPI payment pe,', 'पाँच सौ रुपये या उससे कम के यूपीआई पेमेंट पे,'),
+                 ('HDFC ab *SMS* nahi bhejega.', 'एचडीएफ़सी अब एसएमएस नहीं भेजेगा।'),
+                 ('₹500 se zyada pe SMS *aata* rahega.', 'पाँच सौ से ज़्यादा पे एसएमएस आता रहेगा।'),
+                 ('Aur *email* alert har payment pe milega.', 'और ईमेल अलर्ट हर पेमेंट पे मिलेगा।'),
+             ]},
+            {'label': '02 · RBI rule', 'graphic': {'kind': 'compare', 'left': {'label': '₹500 ya kam', 'value': 'Bank ki marzi', 'ok': False}, 'right': {'label': '₹500 se zyada', 'value': 'SMS zaroori', 'ok': True}},
+             'lines': [
+                 ('Ye sab *RBI* ke naye rule se hua.', 'ये सब आरबीआई के नए रूल से हुआ।'),
+                 ('₹500 se upar ke payment pe SMS *zaroori* hai.', 'पाँच सौ से ऊपर के पेमेंट पे एसएमएस ज़रूरी है।'),
+                 ('Usse kam pe, bank ki *marzi*.', 'उससे कम पे, बैंक की मर्ज़ी।'),
+                 ('Ye rule RBI ne *June 2026* me nikala tha.', 'ये रूल आरबीआई ने जून दो हज़ार छब्बीस में निकाला था।'),
+                 ('Yaani dusre banks bhi aisa *kar* sakte hain.', 'यानी दूसरे बैंक्स भी ऐसा कर सकते हैं।'),
+             ]},
+            {'label': '03 · risk', 'graphic': {'kind': 'alert', 'app': 'Fraud alert', 'title': '₹499 debit hua', 'text': 'SMS nahi aaya, to aapko pata bhi nahi chalega.', 'line': 1},
+             'lines': [
+                 ('Dikkat kya hai?', 'दिक्कत क्या है?'),
+                 ('Chhote fraud payment ka *pata* hi nahi chalega.', 'छोटे फ़्रॉड पेमेंट का पता ही नहीं चलेगा।'),
+                 ('Scammer chhoti *chhoti* amount kaat sakte hain.', 'स्कैमर छोटी छोटी अमाउंट काट सकते हैं।'),
+                 ('Isliye *khud* nazar rakhni padegi.', 'इसलिए ख़ुद नज़र रखनी पड़ेगी।'),
+             ]},
+            {'label': '04 · ye karo', 'graphic': {'kind': 'checklist', 'title': 'Abhi ye *karo*', 'items': [
+                {'text': 'Bank app notifications ON', 'ok': True, 'line': 1},
+                {'text': 'Email alerts check karo', 'ok': True, 'line': 2},
+                {'text': 'Har hafte transaction history', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('To ab kya karein?', 'तो अब क्या करें?'),
+                 ('Bank app ki *notifications* on karo.', 'बैंक ऐप की नोटिफ़िकेशन्स ऑन करो।'),
+                 ('Sirf *SMS* ke bharose mat raho.', 'सिर्फ़ एसएमएस के भरोसे मत रहो।'),
+                 ('Email me bank ke *alerts* dekhte raho.', 'ईमेल में बैंक के अलर्ट्स देखते रहो।'),
+                 ('Aur har hafte *transaction history* check karo.', 'और हर हफ़्ते ट्रांज़ैक्शन हिस्ट्री चेक करो।'),
+             ]},
+            {'label': '05 · kabhi nahi', 'graphic': {'kind': 'checklist', 'title': 'Kabhi *share* mat karo', 'items': [
+                {'text': 'UPI PIN', 'ok': False, 'line': 1},
+                {'text': 'OTP', 'ok': False, 'line': 2},
+                {'text': 'Anjaan QR code scan', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Aur ek baat *yaad* rakho.', 'और एक बात याद रखो।'),
+                 ('Bank kabhi aapka *UPI PIN* nahi maangta.', 'बैंक कभी आपका यूपीआई पिन नहीं माँगता।'),
+                 ('Na hi *OTP*.', 'न ही ओ टी पी।'),
+                 ('Anjaan *QR code* scan mat karo.', 'अनजान क्यूआर कोड स्कैन मत करो।'),
+             ]},
+            {'label': '06 · share karo', 'graphic': {'kind': 'chat', 'who': 'Family group', 'text': '1 Jan se ₹500 tak ke UPI payment ka SMS nahi aayega. Bank app notification ON kar lo.', 'note': 'Ye message forward karo'},
+             'lines': [
+                 ('Ye baat ghar walon ko *zaroor* batao.', 'ये बात घर वालों को ज़रूर बताओ।'),
+                 ('Khaas kar *mummy papa* ko,', 'ख़ास कर मम्मी पापा को,'),
+                 ('jo sirf SMS *dekhte* hain.', 'जो सिर्फ़ एसएमएस देखते हैं।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'UPI'},
+             'lines': [
+                 ('Aapka bank kaunsa hai?', 'आपका बैंक कौनसा है?'),
+                 ('Usne aapko *message* bheja?', 'उसने आपको मैसेज भेजा?'),
+                 ('Comment me *UPI* likho,', 'कमेंट में यूपीआई लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 17 ────────────────────────────────────────────────────────────
+    {
+        'id': 'canva-yt-shorts',
+        'title': 'Canva + YouTube Shorts',
+        'sections': [
+            {'label': 'aaj ki khabar', 'graphic': {'kind': 'title', 'kicker': 'AAJ · CANVA × YOUTUBE', 'big': 'Canva se seedha\n*Shorts* pe', 'sub': '20,000+ templates'},
+             'lines': [
+                 ('Canva aur *YouTube Shorts* ki partnership ho gayi.', 'कैनवा और यूट्यूब शॉर्ट्स की पार्टनरशिप हो गई।'),
+                 ('Ye announcement *aaj* hi hua hai.', 'ये अनाउंसमेंट आज ही हुआ है।'),
+                 ('Shorts banana ab aur *aasaan*.', 'शॉर्ट्स बनाना अब और आसान।'),
+                 ('Teen bade *features* aaye hain.', 'तीन बड़े फ़ीचर्स आए हैं।'),
+             ]},
+            {'label': '01 · templates', 'graphic': {'kind': 'number', 'label': 'SHORTS-READY VIDEO TEMPLATES', 'from': '0', 'to': '20,000+', 'badge': 'CANVA', 'switchLine': 1},
+             'lines': [
+                 ('Pehla, *templates*.', 'पहला, टेम्पलेट्स।'),
+                 ('Canva me *20,000* se zyada Shorts templates.', 'कैनवा में बीस हज़ार से ज़्यादा शॉर्ट्स टेम्पलेट्स।'),
+                 ('Sab *vertical*, Shorts ke size me.', 'सब वर्टिकल, शॉर्ट्स के साइज़ में।'),
+                 ('Template chuno, text aur photo *badlo*.', 'टेम्पलेट चुनो, टेक्स्ट और फ़ोटो बदलो।'),
+                 ('Aur Short *minuton* me ready.', 'और शॉर्ट मिनटों में रेडी।'),
+             ]},
+            {'label': '02 · publish', 'graphic': {'kind': 'phone', 'title': 'Canva · share', 'rows': ['Download', 'Copy link', 'Publish to Shorts'], 'toggle': 2, 'toggleLine': 1},
+             'lines': [
+                 ('Dusra, *direct publish*.', 'दूसरा, डायरेक्ट पब्लिश।'),
+                 ('Canva me *Publish to YouTube Shorts* dabao.', 'कैनवा में पब्लिश टू यूट्यूब शॉर्ट्स दबाओ।'),
+                 ('Download karke dobara *upload* ki zarurat nahi.', 'डाउनलोड करके दोबारा अपलोड की ज़रूरत नहीं।'),
+                 ('Ek *click* me Short live.', 'एक क्लिक में शॉर्ट लाइव।'),
+             ]},
+            {'label': '03 · edit in canva', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'SHORT DEKHA', 'title': 'Pasand aaya'}, {'top': 'TAP', 'title': 'Edit in Canva'}, {'top': 'APNA', 'title': 'Naya version'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Teesra, *Edit in Canva* button.', 'तीसरा, एडिट इन कैनवा बटन।'),
+                 ('Kuch Shorts pe ye button *dikhega*.', 'कुछ शॉर्ट्स पे ये बटन दिखेगा।'),
+                 ('Tap karo, wahi template Canva me *khulega*.', 'टैप करो, वही टेम्पलेट कैनवा में खुलेगा।'),
+                 ('Aur aap apna *version* bana sakte ho.', 'और आप अपना वर्ज़न बना सकते हो।'),
+             ]},
+            {'label': '04 · dhyan do', 'graphic': {'kind': 'checklist', 'title': 'Button *kab* dikhega?', 'items': [
+                {'text': 'Free Canva template se bana Short', 'ok': True, 'line': 1},
+                {'text': 'Har Short pe nahi', 'ok': False, 'line': 2},
+            ]},
+             'lines': [
+                 ('Par dhyan do.', 'पर ध्यान दो।'),
+                 ('Ye button sirf *free* Canva template wale Shorts pe hai.', 'ये बटन सिर्फ़ फ़्री कैनवा टेम्पलेट वाले शॉर्ट्स पे है।'),
+                 ('Har Short pe *nahi* aayega.', 'हर शॉर्ट पे नहीं आएगा।'),
+             ]},
+            {'label': '05 · dream lab', 'graphic': {'kind': 'title', 'kicker': 'BONUS · CANVA', 'big': '*Dream Lab*\nAI video bhi', 'sub': 'Free, Pro aur Business me'},
+             'lines': [
+                 ('Aur ek *bonus*.', 'और एक बोनस।'),
+                 ('Canva ne *Dream Lab* dobara launch kiya.', 'कैनवा ने ड्रीम लैब दोबारा लॉन्च किया।'),
+                 ('Ab isme AI se *video* bhi ban sakti hai.', 'अब इसमें एआई से वीडियो भी बन सकती है।'),
+                 ('Free, Pro aur *Business*, sab users ke liye.', 'फ़्री, प्रो और बिज़नेस, सब यूज़र्स के लिए।'),
+                 ('Canva web pe *More* menu me milega.', 'कैनवा वेब पे मोर मेनू में मिलेगा।'),
+             ]},
+            {'label': '06 · tip', 'graphic': {'kind': 'chat', 'who': 'Creator tip', 'text': 'Template lo, apna face aur awaaz jodo. Sirf template copy kiya to sab ek jaise dikhenge.', 'note': 'Template = start, copy nahi'},
+             'lines': [
+                 ('Meri *tip*.', 'मेरी टिप।'),
+                 ('Template sirf *shuruaat* hai.', 'टेम्पलेट सिर्फ़ शुरुआत है।'),
+                 ('Usme apna *face* aur awaaz jodo.', 'उसमें अपना फ़ेस और आवाज़ जोड़ो।'),
+                 ('Warna sabke Shorts *ek jaise* dikhenge.', 'वरना सबके शॉर्ट्स एक जैसे दिखेंगे।'),
+                 ('Aur pehle *2 second* me hook rakho.', 'और पहले दो सेकंड में हुक रखो।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'CANVA'},
+             'lines': [
+                 ('Aap Canva use karte ho?', 'आप कैनवा यूज़ करते हो?'),
+                 ('Ya koi aur *app*?', 'या कोई और ऐप?'),
+                 ('Comment me *CANVA* likho,', 'कमेंट में कैनवा लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 18 ────────────────────────────────────────────────────────────
+    {
+        'id': 'gemini-mac-free',
+        'title': 'Gemini computer use free',
+        'sections': [
+            {'label': 'free!', 'graphic': {'kind': 'title', 'kicker': '15 DEC 2026 · GOOGLE', 'big': 'Gemini chalayega\naapka *Mac*', 'sub': 'Computer use · ab free'},
+             'lines': [
+                 ('Mac use karte ho?', 'मैक यूज़ करते हो?'),
+                 ('Google Gemini ab aapka *computer* chala sakta hai.', 'गूगल जेमिनी अब आपका कंप्यूटर चला सकता है।'),
+                 ('Aur ab ye *free* hai.', 'और अब ये फ़्री है।'),
+                 ('15 December ko Google ne *announce* kiya.', 'पंद्रह दिसंबर को गूगल ने अनाउंस किया।'),
+             ]},
+            {'label': '01 · kya hai', 'graphic': {'kind': 'chat', 'who': 'Gemini ko bolo', 'text': 'Meri Downloads folder ki saari PDF ek naye folder me daal do.', 'note': 'Gemini khud click aur type karega'},
+             'lines': [
+                 ('Computer use matlab kya?', 'कंप्यूटर यूज़ मतलब क्या?'),
+                 ('Aap kaam *bolo*,', 'आप काम बोलो,'),
+                 ('aur Gemini khud *click* aur type karke karega.', 'और जेमिनी ख़ुद क्लिक और टाइप करके करेगा।'),
+                 ('Jaise koi *assistant* aapka laptop chala raha ho.', 'जैसे कोई असिस्टेंट आपका लैपटॉप चला रहा हो।'),
+                 ('Jaise, Downloads ki saari *PDF* ek folder me daal do.', 'जैसे, डाउनलोड्स की सारी पीडीएफ़ एक फ़ोल्डर में डाल दो।'),
+             ]},
+            {'label': '02 · free kahan', 'graphic': {'kind': 'checklist', 'title': 'Free *kahan* hai?', 'items': [
+                {'text': 'India', 'ok': True, 'line': 1},
+                {'text': 'US · Japan · South Korea', 'ok': True, 'line': 2},
+                {'text': 'Europe · UK', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Achhi khabar, *India* list me hai.', 'अच्छी ख़बर, इंडिया लिस्ट में है।'),
+                 ('India, US, Japan aur *South Korea*.', 'इंडिया, यूएस, जापान और साउथ कोरिया।'),
+                 ('Pehle ye sirf *paid* plans me tha.', 'पहले ये सिर्फ़ पेड प्लान्स में था।'),
+                 ('Europe aur UK abhi *bahar* hain.', 'यूरोप और यूके अभी बाहर हैं।'),
+             ]},
+            {'label': '03 · shartein', 'graphic': {'kind': 'checklist', 'title': 'Kya *chahiye*?', 'items': [
+                {'text': 'Personal Google account', 'ok': True, 'line': 1},
+                {'text': 'Umar 18+', 'ok': True, 'line': 2},
+                {'text': 'Language: English', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('Kuch *shartein* hain.', 'कुछ शर्तें हैं।'),
+                 ('*Personal* Google account chahiye,', 'पर्सनल गूगल अकाउंट चाहिए,'),
+                 ('umar *18* se zyada,', 'उम्र अठारह से ज़्यादा,'),
+                 ('aur abhi sirf *English* me.', 'और अभी सिर्फ़ इंग्लिश में।'),
+                 ('Mac par Gemini app *update* rakho.', 'मैक पर जेमिनी ऐप अपडेट रखो।'),
+             ]},
+            {'label': '04 · catch', 'graphic': {'kind': 'compare', 'left': {'label': 'Apple apps connect', 'value': 'Abhi sirf US', 'ok': False}, 'right': {'label': 'Computer use', 'value': 'India me free', 'ok': True}},
+             'lines': [
+                 ('Ek *catch* bhi hai.', 'एक कैच भी है।'),
+                 ('Mail, Notes, Messages jaise Apple apps se *connection*,', 'मेल, नोट्स, मैसेजेज़ जैसे ऐपल ऐप्स से कनेक्शन,'),
+                 ('abhi sirf *US* me hai.', 'अभी सिर्फ़ यूएस में है।'),
+                 ('India me computer use milega, Apple apps ka *connection* nahi.', 'इंडिया में कंप्यूटर यूज़ मिलेगा, ऐपल ऐप्स का कनेक्शन नहीं।'),
+             ]},
+            {'label': '05 · ideas', 'graphic': {'kind': 'tools', 'items': [
+                {'abbr': '📁', 'name': 'Files', 'what': 'arrange'},
+                {'abbr': '📊', 'name': 'Sheets', 'what': 'data bharo'},
+                {'abbr': '🔎', 'name': 'Research', 'what': 'tabs kholo'},
+            ]},
+             'lines': [
+                 ('Kis kaam me lo?', 'किस काम में लो?'),
+                 ('*Files* arrange karwao,', 'फ़ाइल्स अरेंज करवाओ,'),
+                 ('sheet me *data* bharwao,', 'शीट में डेटा भरवाओ,'),
+                 ('ya *research* ke tabs khulwao.', 'या रिसर्च के टैब्स खुलवाओ।'),
+                 ('Bas kaam *saaf* shabdon me batao.', 'बस काम साफ़ शब्दों में बताओ।'),
+             ]},
+            {'label': '06 · safety', 'graphic': {'kind': 'alert', 'app': 'Safety', 'title': 'Payment pe khud check', 'text': 'Password, payment aur delete jaise kaam khud confirm karo.', 'line': 1},
+             'lines': [
+                 ('Par *samajhdari* se.', 'पर समझदारी से।'),
+                 ('Password, payment ya *delete* wale kaam,', 'पासवर्ड, पेमेंट या डिलीट वाले काम,'),
+                 ('hamesha *khud* check karo.', 'हमेशा ख़ुद चेक करो।'),
+                 ('AI *galti* bhi kar sakta hai.', 'एआई ग़लती भी कर सकता है।'),
+                 ('Kaam ke baad ek baar *dekh* lo.', 'काम के बाद एक बार देख लो।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'GEMINI'},
+             'lines': [
+                 ('Aap Gemini se kya *karwaoge*?', 'आप जेमिनी से क्या करवाओगे?'),
+                 ('Ya khud hi *click* karoge?', 'या ख़ुद ही क्लिक करोगे?'),
+                 ('Comment me *GEMINI* likho,', 'कमेंट में जेमिनी लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 19 ────────────────────────────────────────────────────────────
+    {
+        'id': 'yt-long-to-shorts',
+        'title': 'YouTube Studio: long video se Shorts',
+        'sections': [
+            {'label': 'hack', 'graphic': {'kind': 'title', 'kicker': 'YOUTUBE STUDIO', 'big': 'Ek video se\n*kai Shorts*', 'sub': 'Bina naya shoot kiye'},
+             'lines': [
+                 ('Har din naya *Short* shoot karna mushkil hai?', 'हर दिन नया शॉर्ट शूट करना मुश्किल है?'),
+                 ('Apni *purani* long videos use karo.', 'अपनी पुरानी लॉन्ग वीडियोज़ यूज़ करो।'),
+                 ('YouTube Studio khud *Shorts* bana deta hai.', 'यूट्यूब स्टूडियो ख़ुद शॉर्ट्स बना देता है।'),
+                 ('Ek long video se *kai* Shorts.', 'एक लॉन्ग वीडियो से कई शॉर्ट्स।'),
+             ]},
+            {'label': '01 · kahan', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'STEP 1', 'title': 'Content → video'}, {'top': 'STEP 2', 'title': 'Clips and Shorts'}, {'top': 'STEP 3', 'title': 'Create → Short'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Computer pe *YouTube Studio* kholo.', 'कंप्यूटर पे यूट्यूब स्टूडियो खोलो।'),
+                 ('Content me apni *long video* chuno.', 'कंटेंट में अपनी लॉन्ग वीडियो चुनो।'),
+                 ('*Clips and Shorts* pe jao.', 'क्लिप्स ऐंड शॉर्ट्स पे जाओ।'),
+                 ('Phir *Create*, aur Short chuno.', 'फिर क्रिएट, और शॉर्ट चुनो।'),
+             ]},
+            {'label': '02 · hissa chuno', 'graphic': {'kind': 'chat', 'who': 'Transcript', 'text': '[02:14] Sabse badi galti jo naye creators karte hain...', 'note': 'Line chuno ya timestamp daalo'},
+             'lines': [
+                 ('Ab hissa *chuno*.', 'अब हिस्सा चुनो।'),
+                 ('*Transcript* me se lines select karo,', 'ट्रांसक्रिप्ट में से लाइन्स सिलेक्ट करो,'),
+                 ('ya *timestamp* daalo.', 'या टाइमस्टैम्प डालो।'),
+                 ('Kuch jagah YouTube khud *suggest* bhi karta hai.', 'कुछ जगह यूट्यूब ख़ुद सजेस्ट भी करता है।'),
+             ]},
+            {'label': '03 · auto', 'graphic': {'kind': 'compare', 'left': {'label': 'Pehle', 'value': 'Horizontal', 'ok': False}, 'right': {'label': 'Short', 'value': 'Vertical 9:16', 'ok': True}},
+             'lines': [
+                 ('Horizontal video ko ye *vertical* me badal deta hai.', 'हॉरिज़ॉन्टल वीडियो को ये वर्टिकल में बदल देता है।'),
+                 ('Aapko alag se *edit* nahi karna.', 'आपको अलग से एडिट नहीं करना।'),
+                 ('Kuch cases me *captions* bhi khud lagte hain.', 'कुछ केसेज़ में कैप्शन्स भी ख़ुद लगते हैं।'),
+                 ('Aur Short pe aapki *long video* ka link judta hai.', 'और शॉर्ट पे आपकी लॉन्ग वीडियो का लिंक जुड़ता है।'),
+             ]},
+            {'label': '04 · fayda', 'graphic': {'kind': 'number', 'label': 'SHORT → LONG VIDEO', 'from': 'Views', 'to': 'Watch time', 'badge': 'LINKED', 'switchLine': 1},
+             'lines': [
+                 ('Fayda samjho.', 'फ़ायदा समझो।'),
+                 ('Short dekhne wala seedha aapki *long video* pe jaa sakta hai.', 'शॉर्ट देखने वाला सीधा आपकी लॉन्ग वीडियो पे जा सकता है।'),
+                 ('Matlab Shorts se *watch time* bhi.', 'मतलब शॉर्ट्स से वॉच टाइम भी।'),
+                 ('Isliye har Short ko long video ka *teaser* banao.', 'इसलिए हर शॉर्ट को लॉन्ग वीडियो का टीज़र बनाओ।'),
+             ]},
+            {'label': '05 · shartein', 'graphic': {'kind': 'checklist', 'title': 'Kaunsi video *chalegi*?', 'items': [
+                {'text': 'Aapki apni public long video', 'ok': True, 'line': 1},
+                {'text': 'Private ya unlisted', 'ok': False, 'line': 2},
+                {'text': 'Copyright claim wali', 'ok': False, 'line': 3},
+            ]},
+             'lines': [
+                 ('Par har video nahi *chalegi*.', 'पर हर वीडियो नहीं चलेगी।'),
+                 ('Sirf aapki apni *public* long video.', 'सिर्फ़ आपकी अपनी पब्लिक लॉन्ग वीडियो।'),
+                 ('Private ya unlisted *nahi*.', 'प्राइवेट या अनलिस्टेड नहीं।'),
+                 ('Aur jis pe *copyright* claim hai, wo bhi nahi.', 'और जिस पे कॉपीराइट क्लेम है, वो भी नहीं।'),
+             ]},
+            {'label': '06 · tip', 'graphic': {'kind': 'chat', 'who': 'Pro tip', 'text': 'Har Short ke pehle 2 second me hook rakho: sawaal, number ya shocking line.', 'note': 'Hook wali line se cut shuru karo'},
+             'lines': [
+                 ('Meri tip.', 'मेरी टिप।'),
+                 ('Cut wahan se *shuru* karo jahan hook ho.', 'कट वहाँ से शुरू करो जहाँ हुक हो।'),
+                 ('Koi *sawaal*, number ya shocking line.', 'कोई सवाल, नंबर या शॉकिंग लाइन।'),
+                 ('Shorts ab *3 minute* tak ho sakte hain,', 'शॉर्ट्स अब तीन मिनट तक हो सकते हैं,'),
+                 ('par *chhota* aur tight rakho.', 'पर छोटा और टाइट रखो।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'SHORTS'},
+             'lines': [
+                 ('Aapki kitni long videos *padi* hain?', 'आपकी कितनी लॉन्ग वीडियोज़ पड़ी हैं?'),
+                 ('Aaj ek *try* karo.', 'आज एक ट्राय करो।'),
+                 ('Comment me *SHORTS* likho,', 'कमेंट में शॉर्ट्स लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 20 ────────────────────────────────────────────────────────────
+    {
+        'id': 'yt-recap-top-fan',
+        'title': 'YouTube Recap top fan',
+        'sections': [
+            {'label': 'recap', 'graphic': {'kind': 'title', 'kicker': 'YOUTUBE RECAP 2026', 'big': 'Aap kiske\n*top fan* ho?', 'sub': 'Naya badge'},
+             'lines': [
+                 ('YouTube *Recap 2026* aa gaya hai.', 'यूट्यूब रीकैप दो हज़ार छब्बीस आ गया है।'),
+                 ('Aur isme ek naya *top fan* badge hai.', 'और इसमें एक नया टॉप फ़ैन बैज है।'),
+                 ('Creators ke liye ye *mauka* hai.', 'क्रिएटर्स के लिए ये मौक़ा है।'),
+                 ('Fans ke saath *rishta* banane ka.', 'फ़ैन्स के साथ रिश्ता बनाने का।'),
+             ]},
+            {'label': '01 · kya hai', 'graphic': {'kind': 'number', 'label': 'TOP FAN BADGE · har creator ke', 'from': 'Sab fans', 'to': 'Top 5,000', 'badge': 'TOP FAN', 'switchLine': 1},
+             'lines': [
+                 ('Agar aap kisi creator ke *sabse bade* fans me ho,', 'अगर आप किसी क्रिएटर के सबसे बड़े फ़ैन्स में हो,'),
+                 ('yaani *top 5,000* me,', 'यानी टॉप पाँच हज़ार में,'),
+                 ('ya *shuruaati* subscribers me,', 'या शुरुआती सब्सक्राइबर्स में,'),
+                 ('to aapke Recap me *top fan* badge aayega.', 'तो आपके रीकैप में टॉप फ़ैन बैज आएगा।'),
+                 ('YouTube ne ye nahi bataya ki top fan *kaise* naapte hain.', 'यूट्यूब ने ये नहीं बताया कि टॉप फ़ैन कैसे नापते हैं।'),
+             ]},
+            {'label': '02 · kahan', 'graphic': {'kind': 'phone', 'title': 'YouTube · You', 'rows': ['History', 'Playlists', 'Recap 2026'], 'toggle': 2, 'toggleLine': 1},
+             'lines': [
+                 ('Recap *1 December* se live hai.', 'रीकैप एक दिसंबर से लाइव है।'),
+                 ('App me *You* tab pe Recap dhundo.', 'ऐप में यू टैब पे रीकैप ढूँढो।'),
+                 ('Isme *scrapbook* aur quiz bhi hai.', 'इसमें स्क्रैपबुक और क्विज़ भी है।'),
+             ]},
+            {'label': '03 · catch', 'graphic': {'kind': 'alert', 'app': 'Creators ke liye', 'title': 'List nahi milti', 'text': 'Creator ko pata nahi chalta ki uske top fans kaun hain.', 'line': 1},
+             'lines': [
+                 ('Creators ke liye ek *catch* hai.', 'क्रिएटर्स के लिए एक कैच है।'),
+                 ('Aapko top fans ki *list* nahi milti.', 'आपको टॉप फ़ैन्स की लिस्ट नहीं मिलती।'),
+                 ('Studio me koi *report* nahi hai.', 'स्टूडियो में कोई रिपोर्ट नहीं है।'),
+                 ('Koi *notification* bhi nahi aata.', 'कोई नोटिफ़िकेशन भी नहीं आता।'),
+             ]},
+            {'label': '04 · use karo', 'graphic': {'kind': 'checklist', 'title': 'Creators kya *karein*?', 'items': [
+                {'text': 'Fans ko Recap share karne bolo', 'ok': True, 'line': 1},
+                {'text': 'Unki story reshare karo', 'ok': True, 'line': 2},
+                {'text': 'Community post me shoutout', 'ok': True, 'line': 3},
+            ]},
+             'lines': [
+                 ('To creators kya karein?', 'तो क्रिएटर्स क्या करें?'),
+                 ('Fans ko bolo, apna badge *screenshot* share karein.', 'फ़ैन्स को बोलो, अपना बैज स्क्रीनशॉट शेयर करें।'),
+                 ('Unki stories *reshare* karo.', 'उनकी स्टोरीज़ रीशेयर करो।'),
+                 ('Community post me unko *shoutout* do.', 'कम्युनिटी पोस्ट में उनको शाउटआउट दो।'),
+                 ('Best comment ko *pin* karke reply do.', 'बेस्ट कमेंट को पिन करके रिप्लाई दो।'),
+             ]},
+            {'label': '05 · fayda', 'graphic': {'kind': 'cards', 'cards': [
+                {'top': 'FAN', 'title': 'Badge share'}, {'top': 'DOST', 'title': 'Channel dekhe'}, {'top': 'AAP', 'title': 'Naye subs'},
+            ], 'nextLine': 1},
+             'lines': [
+                 ('Isse kya hoga?', 'इससे क्या होगा?'),
+                 ('Fan *khush*, wo badge share karega.', 'फ़ैन ख़ुश, वो बैज शेयर करेगा।'),
+                 ('Uske dost aapka *channel* dekhenge.', 'उसके दोस्त आपका चैनल देखेंगे।'),
+                 ('Free ka *promotion*.', 'फ़्री का प्रमोशन।'),
+                 ('Aur fans ke saath *rishta* aur gehra.', 'और फ़ैन्स के साथ रिश्ता और गहरा।'),
+             ]},
+            {'label': '06 · idea', 'graphic': {'kind': 'chat', 'who': 'Post idea', 'text': 'Kya aap mere top fan ho? Apna Recap badge comment me bhejo, sabko shoutout milega!', 'note': 'Ye line copy karo'},
+             'lines': [
+                 ('Ek ready *post* idea.', 'एक रेडी पोस्ट आइडिया।'),
+                 ('Kya aap mere *top fan* ho?', 'क्या आप मेरे टॉप फ़ैन हो?'),
+                 ('Badge bhejo, sabko *shoutout* milega.', 'बैज भेजो, सबको शाउटआउट मिलेगा।'),
+                 ('Isse *comments* bhi badhenge.', 'इससे कमेंट्स भी बढ़ेंगे।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'FAN'},
+             'lines': [
+                 ('Aap kiske top fan nikle?', 'आप किसके टॉप फ़ैन निकले?'),
+                 ('Ya aapka *koi* top fan hai?', 'या आपका कोई टॉप फ़ैन है?'),
+                 ('Comment me *FAN* likho,', 'कमेंट में फ़ैन लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+]

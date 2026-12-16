@@ -81,3 +81,85 @@ Instagram pe lambi video dekhoge? Comment me LONG likho 👇
 Follow @deepaksonitalks
 
 #Instagram #InstagramUpdate #InstagramFeatures #LongFormVideo #YouTubeVsInstagram #CreatorEconomy #Podcast #ContentStrategy #SocialMediaNews #SocialPartnerDigital #DeepakSoniTalks
+
+---
+
+# Batch 2
+
+## 16 · UPI SMS ₹500 rule · `16-upi-sms-500.mp4`
+
+1 January se ₹500 tak ke UPI payment ka SMS NAHI aayega? 📵
+
+🏦 HDFC Bank: ₹500 ya kam pe SMS band, email alert chalu
+📜 RBI rule: ₹500 se zyada pe SMS zaroori, kam pe bank ki marzi
+✅ Bank app notifications ON karo
+✅ Har hafte transaction history check karo
+❌ UPI PIN / OTP kabhi share mat karo
+
+Ghar walon ko forward karo! Aapka bank kaunsa hai? Comment me UPI likho 👇
+Follow @deepaksonitalks
+
+#UPI #UPIAlert #HDFCBank #RBI #DigitalPayments #FraudAlert #CyberSafety #PaytmPhonePeGPay #PersonalFinance #MoneyTips #TechNewsHindi #DeepakSoniTalks
+
+---
+
+## 17 · Canva + YouTube Shorts · `17-canva-yt-shorts.mp4`
+
+Canva × YouTube Shorts partnership! 🎬 Shorts banana ab aur aasaan
+
+📐 20,000+ Shorts-ready templates
+🚀 "Publish to YouTube Shorts": ek click me live
+✏️ "Edit in Canva" button (free Canva template wale Shorts pe)
+🤖 Bonus: Dream Lab me AI video
+
+Aap Canva use karte ho? Comment me CANVA likho 👇
+Follow @deepaksonitalks
+
+#Canva #YouTubeShorts #CanvaTemplates #ContentCreator #ShortsCreator #VideoEditing #DesignTools #CreatorTools #SocialMediaTips #SocialPartnerDigital #DeepakSoniTalks
+
+---
+
+## 18 · Gemini computer use free · `18-gemini-mac-free.mp4`
+
+Google Gemini ab aapka Mac chalayega, FREE me! 💻 India bhi list me hai 🇮🇳
+
+🖱️ Aap kaam bolo, Gemini khud click + type kare
+✅ Personal account · 18+ · English
+🍎 Apple apps connection abhi sirf US
+⚠️ Password, payment, delete wale kaam khud check karo
+
+Aap Gemini se kya karwaoge? Comment me GEMINI likho 👇
+Follow @deepaksonitalks
+
+#Gemini #GoogleGemini #AI #AIAgent #MacBook #ProductivityHacks #AITools #ArtificialIntelligence #TechNews #TechNewsHindi #DeepakSoniTalks
+
+---
+
+## 19 · Long video se Shorts · `19-yt-long-to-shorts.mp4`
+
+Ek long video = kai Shorts! ✂️ YouTube Studio khud banata hai
+
+1️⃣ Studio → Content → apni video
+2️⃣ Clips and Shorts → Create → Short
+3️⃣ Transcript se line chuno ya timestamp daalo
+🔗 Short pe aapki long video ka link juda rehta hai
+
+Aapki kitni long videos padi hain? Comment me SHORTS likho 👇
+Follow @deepaksonitalks
+
+#YouTubeShorts #YouTubeStudio #YouTubeTips #ContentRepurposing #YouTubeGrowth #SmallYouTuber #CreatorTips #ShortsTips #VideoMarketing #SocialPartnerDigital #DeepakSoniTalks
+
+---
+
+## 20 · YouTube Recap top fan · `20-yt-recap-top-fan.mp4`
+
+YouTube Recap 2026 me aap kiske TOP FAN nikle? 🏆
+
+⭐ Top 5,000 fans ya early subscribers ko badge
+🙈 Creators ko list nahi milti
+💡 Fans ko badge share karne bolo, story reshare karo, shoutout do
+
+Aap kiske top fan ho? Comment me FAN likho 👇
+Follow @deepaksonitalks
+
+#YouTubeRecap #YouTubeRecap2026 #TopFan #YouTube #YouTuber #CreatorTips #FanEngagement #CommunityBuilding #YouTubeGrowth #SocialPartnerDigital #DeepakSoniTalks

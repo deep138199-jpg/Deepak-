@@ -13,5 +13,10 @@ import r11 from './yt-ai-music-payout.json';
 import r12 from './ig-edits-cloud.json';
 import r13 from './ig-story-edit.json';
 import r14 from './ig-90-min-video.json';
+import r15 from './upi-sms-500.json';
+import r16 from './canva-yt-shorts.json';
+import r17 from './gemini-mac-free.json';
+import r18 from './yt-long-to-shorts.json';
+import r19 from './yt-recap-top-fan.json';
 
-export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14];
+export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19];
