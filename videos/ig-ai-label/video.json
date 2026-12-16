@@ -1,0 +1,17 @@
+{
+  "title": "Instagram AI label rule",
+  "theme": "midnight",
+  "size": "reels",
+  "voice": "hm_omega",
+  "pace": 1.1,
+  "music": true,
+  "captions": "bold",
+  "transition": "push",
+  "cover": "hook@0.6",
+  "defaults": "0.6",
+  "language": "hi",
+  "watermark": false,
+  "brand": {
+    "accent": "#ffd43b"
+  }
+}
