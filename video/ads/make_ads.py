@@ -14,7 +14,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'story'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audio import CLARITY, FPS, RATE, SR, envelope, sfx_sound, synth, words_and_check, write_wav  # noqa: E402
+import os  # noqa: E402
+from audio import CLARITY, FPS, RATE, SR, envelope, sfx_sound, synth, synth_eleven, words_and_check, write_wav  # noqa: E402
 from make_story import music  # noqa: E402
 from ads import ADS  # noqa: E402
 
@@ -22,6 +23,21 @@ VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])
 MODEL = VOICES / 'hi_IN-pratham-medium.onnx'
 LS, PITCH = 0.86, 1.0
+
+# TTS_ENGINE=elevenlabs ELEVEN_VOICE_ID=<id> switches the voice to ElevenLabs (key from ELEVENLABS_API_KEY / .env).
+ENGINE = os.environ.get('TTS_ENGINE', 'piper')
+ELEVEN_VOICE = os.environ.get('ELEVEN_VOICE_ID')
+ELEVEN_MODEL = os.environ.get('ELEVEN_MODEL')
+if ENGINE == 'elevenlabs' and not ELEVEN_VOICE:
+    raise SystemExit('Set ELEVEN_VOICE_ID to the ElevenLabs voice to use.')
+
+
+def speak(text, out, opt):
+    if ENGINE == 'elevenlabs':
+        # ElevenLabs paces itself; slow the phone number a little through its speed setting instead of length-scale
+        speed = 0.9 if opt.get('ls', LS) > LS else 1.0
+        return synth_eleven(text, ELEVEN_VOICE, out, ELEVEN_MODEL, {'speed': speed})
+    return synth(text, MODEL, opt.get('ls', LS), PITCH, out)
 
 TMP = ROOT / '.cache' / 'ads'
 GEN = ROOT / 'src' / 'generated' / 'ads'
@@ -81,7 +97,7 @@ def build(ad):
         lines = []
         for li, (cap, say, *opt) in enumerate(sec['lines']):
             o = opt[0] if opt else {}
-            pcm, clip = synth(say, MODEL, o.get('ls', LS), PITCH, TMP / f'{aid}-{si}-{li}.wav')
+            pcm, clip = speak(say, TMP / f'{ENGINE}-{aid}-{si}-{li}.wav', o)
             dur = len(pcm) / RATE
             starts, err, heard = words_and_check(clip, say)
             report.append((err, cap, heard))

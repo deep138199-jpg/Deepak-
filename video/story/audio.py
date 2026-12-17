@@ -55,6 +55,18 @@ def cer(a, b):
     return d[-1] / max(1, len(a))
 
 
+def _trim(path):
+    """Load a WAV, cut leading/trailing silence, save the clip next to it. Returns (pcm, clip path)."""
+    with wave.open(str(path)) as w:
+        s = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
+    loud = np.nonzero(np.abs(s) > 300)[0]
+    a, b = (loud[0], loud[-1]) if len(loud) else (0, len(s) - 1)
+    s = s[max(0, a - int(0.02 * RATE)):min(len(s), b + int(0.06 * RATE))]
+    clip = path.with_suffix('.clip.wav')
+    write_wav(clip, s, RATE)
+    return s, clip
+
+
 def synth(text, model, ls, pitch, out):
     """Piper TTS -> trimmed int16 PCM at RATE, plus the path of the trimmed clip."""
     raw = out.with_suffix('.raw.wav')
@@ -62,14 +74,14 @@ def synth(text, model, ls, pitch, out):
                     '--sentence-silence', '0.1', '-f', str(raw)], input=text.encode(), check=True, capture_output=True)
     af = f'asetrate={RATE * pitch:.0f},aresample={RATE},atempo={1 / pitch:.4f}' if abs(pitch - 1) > 1e-3 else 'anull'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-af', af, '-ar', str(RATE), '-ac', '1', str(out)], check=True)
-    with wave.open(str(out)) as w:
-        s = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)
-    loud = np.nonzero(np.abs(s) > 300)[0]
-    a, b = (loud[0], loud[-1]) if len(loud) else (0, len(s) - 1)
-    s = s[max(0, a - int(0.02 * RATE)):min(len(s), b + int(0.06 * RATE))]
-    clip = out.with_suffix('.clip.wav')
-    write_wav(clip, s, RATE)
-    return s, clip
+    return _trim(out)
+
+
+def synth_eleven(text, voice_id, out, model=None, settings=None):
+    """ElevenLabs TTS -> trimmed int16 PCM at RATE, plus the path of the trimmed clip."""
+    from eleven import DEFAULT_MODEL, tts
+    tts(text, out, voice_id, model or DEFAULT_MODEL, settings, rate=RATE)
+    return _trim(out)
 
 
 def words_and_check(clip, text):
