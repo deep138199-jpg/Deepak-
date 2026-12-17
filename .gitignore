@@ -3,3 +3,7 @@ node_modules/
 raw-footage/*.mp4
 video/public/footage/
 __pycache__/
+# Local secrets written by `elevenlabs onboard`
+/.env
+.env
+.env.*
