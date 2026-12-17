@@ -1,0 +1,173 @@
+{
+ "id": "ai-agents-apps",
+ "title": "AI agents vs apps",
+ "duration": 32.657,
+ "sections": [
+  {
+   "label": "apps khatam?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "AI AGENTS · 2027?",
+    "big": "Apps *khatam*?",
+    "sub": "Phone ka naya tareeka"
+   },
+   "lines": [
+    {
+     "cap": "Ho sakta hai 2027 tak",
+     "start": 0.12,
+     "dur": 1.948
+    },
+    {
+     "cap": "aapko *koi app kholna* hi na pade.",
+     "start": 2.148,
+     "dur": 1.929
+    }
+   ],
+   "start": 0,
+   "end": 4.217
+  },
+  {
+   "label": "01 · aaj",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Khana mangwana = 5 step",
+    "items": [
+     {
+      "text": "App kholo",
+      "ok": false,
+      "line": 0
+     },
+     {
+      "text": "Restaurant dhoondo",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Cart bharo · pata daalo",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Payment karo",
+      "ok": false,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Aaj khana mangwana ho toh app kholo,",
+     "start": 4.357,
+     "dur": 2.224
+    },
+    {
+     "cap": "restaurant dhoondo, cart bharo, pata daalo,",
+     "start": 6.661,
+     "dur": 2.557
+    },
+    {
+     "cap": "*payment* karo.",
+     "start": 9.298,
+     "dur": 0.721
+    },
+    {
+     "cap": "Ek chhote kaam ke *5 step*.",
+     "start": 10.099,
+     "dur": 2.122
+    }
+   ],
+   "start": 4.217,
+   "end": 12.361
+  },
+  {
+   "label": "02 · AI agent",
+   "graphic": {
+    "kind": "chat",
+    "who": "Aap → AI agent",
+    "text": "Kal raat wali biryani phir se mangwa do.",
+    "note": "Restaurant · pata · payment: agent khud"
+   },
+   "lines": [
+    {
+     "cap": "Ab *AI agents* aa rahe hain.",
+     "start": 12.501,
+     "dur": 1.604
+    },
+    {
+     "cap": "Bas bolo: kal raat wali *biryani* phir se mangwa do.",
+     "start": 14.185,
+     "dur": 3.081
+    },
+    {
+     "cap": "Baaki sab *agent khud* sambhalega.",
+     "start": 17.345,
+     "dur": 2.002
+    }
+   ],
+   "start": 12.361,
+   "end": 19.487
+  },
+  {
+   "label": "03 · asli baat",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Ab",
+     "value": "Bolo",
+     "ok": true
+    },
+    "right": {
+     "label": "Pehle",
+     "value": "Tap karo",
+     "ok": false
+    }
+   },
+   "lines": [
+    {
+     "cap": "Toh kya apps *mar* jaayenge?",
+     "start": 19.627,
+     "dur": 1.174
+    },
+    {
+     "cap": "Nahi. Apps chalenge, bas *AI chalayega*.",
+     "start": 20.881,
+     "dur": 2.962
+    },
+    {
+     "cap": "Tap ka zamana ja raha hai, ab *bolkar* kaam hoga.",
+     "start": 23.923,
+     "dur": 2.807
+    }
+   ],
+   "start": 19.487,
+   "end": 26.87
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "APP"
+   },
+   "lines": [
+    {
+     "cap": "Sabse pehle kaunsa app *AI ko* doge?",
+     "start": 27.01,
+     "dur": 2.06
+    },
+    {
+     "cap": "Comment me *naam* likho,",
+     "start": 29.15,
+     "dur": 1.191
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 30.422,
+     "dur": 0.735
+    }
+   ],
+   "start": 26.87,
+   "end": 32.657
+  }
+ ]
+}

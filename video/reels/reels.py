@@ -373,4 +373,46 @@ REELS = [
              ]},
         ],
     },
+    # 11 ─────────────────────────────────────────────────────────────
+    {
+        'id': 'ai-agents-apps',
+        'title': 'AI agents vs apps',
+        'sections': [
+            {'label': 'apps khatam?', 'graphic': {'kind': 'title', 'kicker': 'AI AGENTS · 2027?', 'big': 'Apps *khatam*?', 'sub': 'Phone ka naya tareeka'},
+             'lines': [
+                 ('Ho sakta hai 2027 tak', 'हो सकता है दो हज़ार सत्ताईस तक'),
+                 ('aapko *koi app kholna* hi na pade.', 'आपको कोई ऐप खोलना ही न पड़े।'),
+             ]},
+            {'label': '01 · aaj', 'graphic': {'kind': 'checklist', 'title': 'Khana mangwana = 5 step', 'items': [
+                {'text': 'App kholo', 'ok': False, 'line': 0},
+                {'text': 'Restaurant dhoondo', 'ok': False, 'line': 1},
+                {'text': 'Cart bharo · pata daalo', 'ok': False, 'line': 1},
+                {'text': 'Payment karo', 'ok': False, 'line': 2},
+            ]},
+             'lines': [
+                 ('Aaj khana mangwana ho toh app kholo,', 'आज खाना मँगवाना हो तो ऐप खोलो,'),
+                 ('restaurant dhoondo, cart bharo, pata daalo,', 'रेस्टोरेंट ढूँढो, कार्ट भरो, पता डालो,'),
+                 ('*payment* karo.', 'पेमेंट करो।'),
+                 ('Ek chhote kaam ke *5 step*.', 'एक छोटे से काम के लिए पाँच स्टेप।'),
+             ]},
+            {'label': '02 · AI agent', 'graphic': {'kind': 'chat', 'who': 'Aap → AI agent', 'text': 'Kal raat wali biryani phir se mangwa do.', 'note': 'Restaurant · pata · payment: agent khud'},
+             'lines': [
+                 ('Ab *AI agents* aa rahe hain.', 'अब एआई एजेंट्स आ रहे हैं।'),
+                 ('Bas bolo: kal raat wali *biryani* phir se mangwa do.', 'बस बोलो, कल रात वाली बिरयानी फिर से मँगवा दो।'),
+                 ('Baaki sab *agent khud* sambhalega.', 'बाक़ी सब एजेंट ख़ुद संभालेगा।'),
+             ]},
+            {'label': '03 · asli baat', 'graphic': {'kind': 'compare', 'left': {'label': 'Ab', 'value': 'Bolo', 'ok': True}, 'right': {'label': 'Pehle', 'value': 'Tap karo', 'ok': False}},
+             'lines': [
+                 ('Toh kya apps *mar* jaayenge?', 'तो क्या ऐप्स मर जाएँगे?'),
+                 ('Nahi. Apps chalenge, bas *AI chalayega*.', 'नहीं। ऐप्स चलेंगे, बस उन्हें एआई चलाएगा।'),
+                 ('Tap ka zamana ja raha hai, ab *bolkar* kaam hoga.', 'टैप का ज़माना जा रहा है, अब बोलकर काम होगा।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'APP'},
+             'lines': [
+                 ('Sabse pehle kaunsa app *AI ko* doge?', 'सबसे पहले कौन सा ऐप एआई को दोगे?'),
+                 ('Comment me *naam* likho,', 'कमेंट में नाम लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
 ]

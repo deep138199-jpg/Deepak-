@@ -14,5 +14,6 @@ Zyada tar sources third-party blogs hain. **Post karne se pehle official page pe
 | 8 | ai-editor-tools | Remotion, FFmpeg, Whisper, yt-dlp, Playwright + Claude; ye reels khud isi se bani | Is project me khud use kiya | Theek |
 | 9 | script-prompt | Prompt formula (hook 0 sec, 3 steps, CTA) | Apna tareeka (reference reels ki study) | Opinion/tip |
 | 10 | shorts-photos | Image posts aur carousels Shorts feed me | [Analytics Insight](https://www.analyticsinsight.net/news/youtube-2026-update-ai-editing-ask-youtube-shopping-shorts-series-announced), [webwave](https://cdn.webwave.me/news/youtube-2026) | Rollout platform/device pe depend |
+| 11 | ai-agents-apps | AI agents apps ki jagah kaam karenge; "2027 tak" ek possibility hai, pakka nahi. Koi number ya company claim nahi | Topic: Trakin AI Hindi ka video "Are AI Agents Killing Smartphone Apps?" (sirf title padha, video nahi) | Opinion/trend; hook me "ho sakta hai" rakha hai |
 
 Awaaz: AI voice (Piper, `hi_IN-pratham-medium`). Aapki apni awaaz nahi.
