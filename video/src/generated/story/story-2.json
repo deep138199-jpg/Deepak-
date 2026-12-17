@@ -1,0 +1,297 @@
+{
+ "id": "story-2",
+ "part": 2,
+ "title": "Pind Ch Hungama",
+ "duration": 43.868,
+ "speakers": {
+  "narrator": {
+   "name": "",
+   "color": "#FFB020",
+   "face": ""
+  },
+  "guri": {
+   "name": "Guri",
+   "role": "Pind da gaayak",
+   "color": "#FFB020",
+   "face": "👳🏽‍♂️"
+  },
+  "bapu": {
+   "name": "Bapu ji",
+   "role": "Guri de Bapu",
+   "color": "#F87171",
+   "face": "👴🏽"
+  },
+  "bebe": {
+   "name": "Bebe",
+   "role": "Guri di Bebe",
+   "color": "#F0ABFC",
+   "face": "👵🏽"
+  },
+  "jassa": {
+   "name": "Jassa",
+   "role": "Editor · yaar",
+   "color": "#38BDF8",
+   "face": "🧑🏽‍💻"
+  },
+  "lucky": {
+   "name": "Lucky",
+   "role": "Farming vlogger",
+   "color": "#4ADE80",
+   "face": "🧑🏽‍🌾"
+  },
+  "simran": {
+   "name": "Simran",
+   "role": "Makeup vlogger",
+   "color": "#FB7185",
+   "face": "👩🏽"
+  },
+  "bunty": {
+   "name": "Bunty",
+   "role": "Comedy reels",
+   "color": "#FACC15",
+   "face": "😂"
+  },
+  "sarpanch": {
+   "name": "Sarpanch ji",
+   "role": "Pind de Sarpanch",
+   "color": "#A78BFA",
+   "face": "🧔🏽‍♂️"
+  },
+  "caller": {
+   "name": "Unknown · Chandigarh",
+   "role": "Phone call",
+   "color": "#22D3EE",
+   "face": "📞"
+  },
+  "producer": {
+   "name": "Producer",
+   "role": "Music company · Chandigarh",
+   "color": "#22D3EE",
+   "face": "🧑🏽‍💼"
+  }
+ },
+ "scenes": [
+  {
+   "mood": "hope",
+   "graphic": {
+    "kind": "video",
+    "song": "Pind Diyan Gallan",
+    "channel": "Guri Official",
+    "ago": "Campaign · Day 2",
+    "from": 312,
+    "to": 18000,
+    "badge": "DAY 2",
+    "countLine": 1
+   },
+   "lines": [
+    {
+     "who": "lucky",
+     "cap": "Oye! Guri da gaana taan *har phone* te chal riha!",
+     "start": 0.12,
+     "dur": 2.637
+    },
+    {
+     "who": "narrator",
+     "cap": "Day 2… *18,000* views!",
+     "start": 2.917,
+     "dur": 1.978
+    }
+   ],
+   "start": 0,
+   "end": 5.095
+  },
+  {
+   "mood": "warm",
+   "graphic": {
+    "kind": "ad",
+    "song": "Pind Diyan Gallan · Guri",
+    "cast": [
+     "simran",
+     "bunty"
+    ]
+   },
+   "lines": [
+    {
+     "who": "simran",
+     "cap": "Eh taan apne pind wala *Guri* aa!",
+     "start": 5.295,
+     "dur": 1.696
+    },
+    {
+     "who": "bunty",
+     "cap": "Main *skip* karan lagga si…",
+     "start": 7.151,
+     "dur": 1.282
+    },
+    {
+     "who": "bunty",
+     "cap": "par gaana ainna *vadhiya*, poora sun leya!",
+     "start": 8.593,
+     "dur": 2.295
+    }
+   ],
+   "start": 5.095,
+   "end": 11.088
+  },
+  {
+   "mood": "hope",
+   "graphic": {
+    "kind": "video",
+    "song": "Pind Diyan Gallan",
+    "channel": "Guri Official",
+    "ago": "Campaign · Day 5",
+    "from": 18000,
+    "to": 74000,
+    "badge": "DAY 5",
+    "countLine": 2,
+    "who": "sarpanch"
+   },
+   "lines": [
+    {
+     "who": "sarpanch",
+     "cap": "Kal *Ludhiane* gaya si…",
+     "start": 11.288,
+     "dur": 1.293
+    },
+    {
+     "who": "sarpanch",
+     "cap": "dhaabe te vi eho gaana chal riha si!",
+     "start": 12.741,
+     "dur": 2.272
+    },
+    {
+     "who": "narrator",
+     "cap": "Day 5… *74,000* views!",
+     "start": 15.173,
+     "dur": 1.973
+    }
+   ],
+   "start": 11.088,
+   "end": 17.346
+  },
+  {
+   "mood": "tense",
+   "graphic": {
+    "kind": "comments",
+    "bad": {
+     "user": "rival_singer_007",
+     "text": "Fake views aa, khareede hoye 😂"
+    },
+    "good": [
+     {
+      "user": "harman_ludhiana",
+      "text": "Veere awaaz ch jaan aa 🔥"
+     },
+     {
+      "user": "jot_bathinda",
+      "text": "Repeat te chal riha ❤️"
+     },
+     {
+      "user": "preet_amritsar",
+      "text": "Next gaana kad? 🙌"
+     }
+    ],
+    "goodLine": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "Par fir ik *comment* aaya…",
+     "start": 17.546,
+     "dur": 1.101
+    },
+    {
+     "who": "guri",
+     "cap": "Je *Bapu ji* ne eh padh leya taan?",
+     "start": 18.807,
+     "dur": 1.655
+    },
+    {
+     "who": "jassa",
+     "cap": "Fikar na kar! Google Ads de views *asli lokan* de hunde ne.",
+     "start": 20.621,
+     "dur": 3.727
+    },
+    {
+     "who": "jassa",
+     "cap": "Comments padh, sab *Punjab* ton ne!",
+     "start": 24.508,
+     "dur": 1.803
+    }
+   ],
+   "start": 17.346,
+   "end": 26.511
+  },
+  {
+   "mood": "night",
+   "graphic": {
+    "kind": "call",
+    "who": "Unknown Number",
+    "where": "Chandigarh",
+    "next": 3,
+    "cliffLine": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "Raat de *11 vaje*… phone vajjeya.",
+     "start": 26.711,
+     "dur": 2.115
+    },
+    {
+     "who": "caller",
+     "cap": "Hello, Guri? Asi tuhada gaana *suneya*…",
+     "start": 28.986,
+     "dur": 2.37
+    },
+    {
+     "who": "caller",
+     "cap": "kal *Chandigarh* aa sakde ho?",
+     "start": 31.516,
+     "dur": 1.319
+    },
+    {
+     "who": "narrator",
+     "cap": "Eh call kisdi si? Dekho *Part 3*!",
+     "start": 32.995,
+     "dur": 2.402
+    }
+   ],
+   "start": 26.511,
+   "end": 35.597
+  },
+  {
+   "mood": "promo",
+   "graphic": {
+    "kind": "promo",
+    "name": "Social Partner Digital",
+    "big": "1 Lakh Views",
+    "price": "₹4000",
+    "points": [
+     "Google Ads views · saste rate",
+     "Punjab display · State display",
+     "Skip ads · Punjab targeting",
+     "Real audience tak gaana"
+    ],
+    "phone": "6239389580",
+    "compact": true
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "Tuhada gaana vi *viral* karna?",
+     "start": 35.797,
+     "dur": 1.554
+    },
+    {
+     "who": "narrator",
+     "cap": "Message karo: *6239389580*",
+     "start": 37.51,
+     "dur": 4.357
+    }
+   ],
+   "start": 35.597,
+   "end": 43.868
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "id": "story-1",
+ "part": 1,
+ "title": "Aakhri Mauka",
+ "duration": 48.978,
+ "speakers": {
+  "narrator": {
+   "name": "",
+   "color": "#FFB020",
+   "face": ""
+  },
+  "guri": {
+   "name": "Guri",
+   "role": "Pind da gaayak",
+   "color": "#FFB020",
+   "face": "👳🏽‍♂️"
+  },
+  "bapu": {
+   "name": "Bapu ji",
+   "role": "Guri de Bapu",
+   "color": "#F87171",
+   "face": "👴🏽"
+  },
+  "bebe": {
+   "name": "Bebe",
+   "role": "Guri di Bebe",
+   "color": "#F0ABFC",
+   "face": "👵🏽"
+  },
+  "jassa": {
+   "name": "Jassa",
+   "role": "Editor · yaar",
+   "color": "#38BDF8",
+   "face": "🧑🏽‍💻"
+  },
+  "lucky": {
+   "name": "Lucky",
+   "role": "Farming vlogger",
+   "color": "#4ADE80",
+   "face": "🧑🏽‍🌾"
+  },
+  "simran": {
+   "name": "Simran",
+   "role": "Makeup vlogger",
+   "color": "#FB7185",
+   "face": "👩🏽"
+  },
+  "bunty": {
+   "name": "Bunty",
+   "role": "Comedy reels",
+   "color": "#FACC15",
+   "face": "😂"
+  },
+  "sarpanch": {
+   "name": "Sarpanch ji",
+   "role": "Pind de Sarpanch",
+   "color": "#A78BFA",
+   "face": "🧔🏽‍♂️"
+  },
+  "caller": {
+   "name": "Unknown · Chandigarh",
+   "role": "Phone call",
+   "color": "#22D3EE",
+   "face": "📞"
+  },
+  "producer": {
+   "name": "Producer",
+   "role": "Music company · Chandigarh",
+   "color": "#22D3EE",
+   "face": "🧑🏽‍💼"
+  }
+ },
+ "scenes": [
+  {
+   "mood": "tense",
+   "graphic": {
+    "kind": "hook",
+    "icon": "🛂",
+    "kicker": "PIND KOTLI KALAN · PUNJAB",
+    "big": "7 din…\nte ik *sapna*"
+   },
+   "lines": [
+    {
+     "who": "bapu",
+     "cap": "Bas Guri! *Bahut* gaa leya.",
+     "start": 0.12,
+     "dur": 1.727
+    },
+    {
+     "who": "bapu",
+     "cap": "Sunday tak kuch nahi hoya, taan *Canada* di ticket pakki!",
+     "start": 2.007,
+     "dur": 2.821
+    }
+   ],
+   "start": 0,
+   "end": 5.028
+  },
+  {
+   "mood": "night",
+   "graphic": {
+    "kind": "video",
+    "song": "Pind Diyan Gallan",
+    "channel": "Guri Official",
+    "ago": "3 mahine pehlan",
+    "from": 312,
+    "to": 312,
+    "bad": true
+   },
+   "lines": [
+    {
+     "who": "guri",
+     "cap": "Mera gaana *Pind Diyan Gallan*…",
+     "start": 5.228,
+     "dur": 1.826
+    },
+    {
+     "who": "guri",
+     "cap": "3 mahine ho gaye, views sirf *312*.",
+     "start": 7.214,
+     "dur": 2.827
+    },
+    {
+     "who": "guri",
+     "cap": "Pind de bande vi *nahi* sunde.",
+     "start": 10.201,
+     "dur": 1.526
+    }
+   ],
+   "start": 5.028,
+   "end": 11.927
+  },
+  {
+   "mood": "warm",
+   "graphic": {
+    "kind": "dialog",
+    "place": "📍 Chhat · raat 11 vaje",
+    "cast": [
+     "guri",
+     "bebe"
+    ]
+   },
+   "lines": [
+    {
+     "who": "bebe",
+     "cap": "Puttar, teri awaaz vich *jaan* aa…",
+     "start": 12.127,
+     "dur": 2.025
+    },
+    {
+     "who": "bebe",
+     "cap": "bas lokan tak *pahunchi* nahi.",
+     "start": 14.312,
+     "dur": 1.525
+    }
+   ],
+   "start": 11.927,
+   "end": 16.037
+  },
+  {
+   "mood": "hope",
+   "graphic": {
+    "kind": "dialog",
+    "place": "📍 Jassa bhajda aaya",
+    "cast": [
+     "guri",
+     "jassa"
+    ]
+   },
+   "lines": [
+    {
+     "who": "jassa",
+     "cap": "Oye Guri! *Lucky* ne dasseya…",
+     "start": 16.237,
+     "dur": 1.813
+    },
+    {
+     "who": "jassa",
+     "cap": "*Social Partner Digital*, gaana sidha Punjab de lokan tak!",
+     "start": 18.21,
+     "dur": 3.412
+    },
+    {
+     "who": "guri",
+     "cap": "Bahut *paise* lagde honge yaar…",
+     "start": 21.782,
+     "dur": 1.745
+    },
+    {
+     "who": "jassa",
+     "cap": "*1 lakh views* sirf ₹4000 vich!",
+     "start": 23.687,
+     "dur": 2.481
+    }
+   ],
+   "start": 16.037,
+   "end": 26.369
+  },
+  {
+   "mood": "promo",
+   "graphic": {
+    "kind": "promo",
+    "name": "Social Partner Digital",
+    "big": "1 Lakh Views",
+    "price": "₹4000",
+    "points": [
+     "Google Ads views · saste rate",
+     "Punjab display · State display",
+     "Skip ads · Punjab targeting",
+     "Real audience tak gaana"
+    ],
+    "phone": "6239389580"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "*Social Partner Digital* naal",
+     "start": 26.569,
+     "dur": 1.663
+    },
+    {
+     "who": "narrator",
+     "cap": "Google Ads views, bahut *saste rate* te.",
+     "start": 28.392,
+     "dur": 2.642
+    },
+    {
+     "who": "narrator",
+     "cap": "Punjab display, state display, *skip ads*.",
+     "start": 31.194,
+     "dur": 2.77
+    },
+    {
+     "who": "narrator",
+     "cap": "Hune message karo: *6239389580*",
+     "start": 34.124,
+     "dur": 4.673
+    }
+   ],
+   "start": 26.369,
+   "end": 38.997
+  },
+  {
+   "mood": "tense",
+   "graphic": {
+    "kind": "cliff",
+    "icon": "💰",
+    "kicker": "GURI DI GULLAK · ₹4000",
+    "next": 2
+   },
+   "lines": [
+    {
+     "who": "guri",
+     "cap": "Eh paise *Canada* di file layi si…",
+     "start": 39.197,
+     "dur": 1.793
+    },
+    {
+     "who": "guri",
+     "cap": "je eh vi gaye, taan sab *khatam*.",
+     "start": 41.149,
+     "dur": 2.328
+    },
+    {
+     "who": "narrator",
+     "cap": "Guri ne *risk* le leya… agge ki hoya?",
+     "start": 43.637,
+     "dur": 2.27
+    },
+    {
+     "who": "narrator",
+     "cap": "Dekho *Part 2*!",
+     "start": 46.067,
+     "dur": 0.911
+    }
+   ],
+   "start": 38.997,
+   "end": 48.978
+  }
+ ]
+}

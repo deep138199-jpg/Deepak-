@@ -1,0 +1,296 @@
+{
+ "id": "story-3",
+ "part": 3,
+ "title": "Sapna Sach Hoya",
+ "duration": 41.095,
+ "speakers": {
+  "narrator": {
+   "name": "",
+   "color": "#FFB020",
+   "face": ""
+  },
+  "guri": {
+   "name": "Guri",
+   "role": "Pind da gaayak",
+   "color": "#FFB020",
+   "face": "👳🏽‍♂️"
+  },
+  "bapu": {
+   "name": "Bapu ji",
+   "role": "Guri de Bapu",
+   "color": "#F87171",
+   "face": "👴🏽"
+  },
+  "bebe": {
+   "name": "Bebe",
+   "role": "Guri di Bebe",
+   "color": "#F0ABFC",
+   "face": "👵🏽"
+  },
+  "jassa": {
+   "name": "Jassa",
+   "role": "Editor · yaar",
+   "color": "#38BDF8",
+   "face": "🧑🏽‍💻"
+  },
+  "lucky": {
+   "name": "Lucky",
+   "role": "Farming vlogger",
+   "color": "#4ADE80",
+   "face": "🧑🏽‍🌾"
+  },
+  "simran": {
+   "name": "Simran",
+   "role": "Makeup vlogger",
+   "color": "#FB7185",
+   "face": "👩🏽"
+  },
+  "bunty": {
+   "name": "Bunty",
+   "role": "Comedy reels",
+   "color": "#FACC15",
+   "face": "😂"
+  },
+  "sarpanch": {
+   "name": "Sarpanch ji",
+   "role": "Pind de Sarpanch",
+   "color": "#A78BFA",
+   "face": "🧔🏽‍♂️"
+  },
+  "caller": {
+   "name": "Unknown · Chandigarh",
+   "role": "Phone call",
+   "color": "#22D3EE",
+   "face": "📞"
+  },
+  "producer": {
+   "name": "Producer",
+   "role": "Music company · Chandigarh",
+   "color": "#22D3EE",
+   "face": "🧑🏽‍💼"
+  }
+ },
+ "scenes": [
+  {
+   "mood": "warm",
+   "graphic": {
+    "kind": "hook",
+    "icon": "🚗",
+    "kicker": "FINAL PART · CHANDIGARH",
+    "big": "Bapu ji vi\n*naal* aaye"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "Chandigarh di sadak te…",
+     "start": 0.12,
+     "dur": 1.314
+    },
+    {
+     "who": "narrator",
+     "cap": "*Bapu ji* vi naal aaye.",
+     "start": 1.594,
+     "dur": 1.264
+    }
+   ],
+   "start": 0,
+   "end": 3.058
+  },
+  {
+   "mood": "hope",
+   "graphic": {
+    "kind": "analytics",
+    "total": "1,00,000+",
+    "cities": [
+     [
+      "Ludhiana",
+      92
+     ],
+     [
+      "Amritsar",
+      78
+     ],
+     [
+      "Bathinda",
+      64
+     ],
+     [
+      "Jalandhar",
+      55
+     ],
+     [
+      "Patiala",
+      47
+     ]
+    ],
+    "deal": "3 gaaneyan di deal 🤝",
+    "dealLine": 3
+   },
+   "lines": [
+    {
+     "who": "producer",
+     "cap": "Guri, tuhade *1 lakh* views vich",
+     "start": 3.258,
+     "dur": 2.187
+    },
+    {
+     "who": "producer",
+     "cap": "zyada lok *Punjab* ton ne.",
+     "start": 5.605,
+     "dur": 1.541
+    },
+    {
+     "who": "producer",
+     "cap": "Lokan ne *poora gaana* suneya.",
+     "start": 7.306,
+     "dur": 1.647
+    },
+    {
+     "who": "producer",
+     "cap": "Asi tuhade naal *3 gaane* karne aa!",
+     "start": 9.113,
+     "dur": 2.074
+    }
+   ],
+   "start": 3.058,
+   "end": 11.387
+  },
+  {
+   "mood": "warm",
+   "graphic": {
+    "kind": "dialog",
+    "place": "📍 Studio de bahar",
+    "cast": [
+     "bapu",
+     "guri"
+    ],
+    "stamp": "CANADA ✕"
+   },
+   "lines": [
+    {
+     "who": "bapu",
+     "cap": "Puttar… *Canada* nahi.",
+     "start": 11.587,
+     "dur": 1.421
+    },
+    {
+     "who": "bapu",
+     "cap": "Hun tu *Punjab* da naam roshan karega.",
+     "start": 13.168,
+     "dur": 2.045
+    }
+   ],
+   "start": 11.387,
+   "end": 15.413
+  },
+  {
+   "mood": "joy",
+   "graphic": {
+    "kind": "crowd",
+    "place": "📍 Pind Kotli Kalan · dhol vajje!",
+    "cast": [
+     "bebe",
+     "sarpanch",
+     "guri",
+     "jassa",
+     "lucky",
+     "simran",
+     "bunty"
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "Pind ch *dhol* vajje!",
+     "start": 15.613,
+     "dur": 1.086
+    },
+    {
+     "who": "lucky",
+     "cap": "Hun pind de saare creators *Social Partner Digital* naal!",
+     "start": 16.859,
+     "dur": 2.998
+    },
+    {
+     "who": "bunty",
+     "cap": "₹4000 ch *1 lakh views*, hor ki chahida!",
+     "start": 20.017,
+     "dur": 2.734
+    }
+   ],
+   "start": 15.413,
+   "end": 22.951
+  },
+  {
+   "mood": "night",
+   "graphic": {
+    "kind": "dialog",
+    "place": "📍 Guri · camera vall",
+    "cast": [
+     "guri"
+    ]
+   },
+   "lines": [
+    {
+     "who": "guri",
+     "cap": "Talent sab de kol hunda…",
+     "start": 23.151,
+     "dur": 1.352
+    },
+    {
+     "who": "guri",
+     "cap": "bas *sahi lokan* tak pahunchana painda.",
+     "start": 24.663,
+     "dur": 2.029
+    }
+   ],
+   "start": 22.951,
+   "end": 26.892
+  },
+  {
+   "mood": "promo",
+   "graphic": {
+    "kind": "promo",
+    "name": "Social Partner Digital",
+    "big": "1 Lakh Views",
+    "price": "₹4000",
+    "points": [
+     "Google Ads views · saste rate",
+     "Punjab display · State display",
+     "Skip ads · Punjab targeting",
+     "Real audience tak gaana"
+    ],
+    "phone": "6239389580",
+    "end": true
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "cap": "Singers, creators, vloggers, *sab layi*.",
+     "start": 27.092,
+     "dur": 2.704
+    },
+    {
+     "who": "narrator",
+     "cap": "*Social Partner Digital*",
+     "start": 29.957,
+     "dur": 1.502
+    },
+    {
+     "who": "narrator",
+     "cap": "*1 lakh views* sirf ₹4000 vich.",
+     "start": 31.618,
+     "dur": 2.666
+    },
+    {
+     "who": "narrator",
+     "cap": "Hune message karo: *6239389580*",
+     "start": 34.444,
+     "dur": 4.651
+    }
+   ],
+   "start": 26.892,
+   "end": 41.095
+  }
+ ]
+}

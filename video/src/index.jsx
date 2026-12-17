@@ -3,6 +3,8 @@ import { registerRoot, Composition } from 'remotion';
 import { DemoReel } from './DemoReel';
 import { Reel } from './Reel';
 import { REELS } from './generated';
+import { StoryReel } from './StoryReel';
+import { STORIES } from './generated/story';
 import { FPS, DURATION_FRAMES } from './script';
 
 const Root = () => (
@@ -15,6 +17,18 @@ const Root = () => (
         component={Reel}
         defaultProps={{ reel }}
         durationInFrames={Math.ceil(reel.duration * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+    ))}
+    {STORIES.map((story) => (
+      <Composition
+        key={story.id}
+        id={story.id}
+        component={StoryReel}
+        defaultProps={{ story }}
+        durationInFrames={Math.ceil(story.duration * FPS)}
         fps={FPS}
         width={1080}
         height={1920}
