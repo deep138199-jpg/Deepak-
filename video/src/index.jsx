@@ -7,6 +7,8 @@ import { StoryReel } from './StoryReel';
 import { STORIES } from './generated/story';
 import { StoryReel2 } from './StoryReel2';
 import { PARTS as SEASON2 } from './generated/season2';
+import { AdReel } from './AdReel';
+import { ADS } from './generated/ads';
 import { FPS, DURATION_FRAMES } from './script';
 
 const Root = () => (
@@ -43,6 +45,18 @@ const Root = () => (
         component={StoryReel2}
         defaultProps={{ story }}
         durationInFrames={Math.ceil(story.duration * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+    ))}
+    {ADS.map((ad) => (
+      <Composition
+        key={ad.id}
+        id={ad.id}
+        component={AdReel}
+        defaultProps={{ ad }}
+        durationInFrames={Math.ceil(ad.duration * FPS)}
         fps={FPS}
         width={1080}
         height={1920}
