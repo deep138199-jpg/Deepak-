@@ -5,6 +5,8 @@ import { Reel } from './Reel';
 import { REELS } from './generated';
 import { StoryReel } from './StoryReel';
 import { STORIES } from './generated/story';
+import { StoryReel2 } from './StoryReel2';
+import { PARTS as SEASON2 } from './generated/season2';
 import { FPS, DURATION_FRAMES } from './script';
 
 const Root = () => (
@@ -27,6 +29,18 @@ const Root = () => (
         key={story.id}
         id={story.id}
         component={StoryReel}
+        defaultProps={{ story }}
+        durationInFrames={Math.ceil(story.duration * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+    ))}
+    {SEASON2.map((story) => (
+      <Composition
+        key={story.id}
+        id={story.id}
+        component={StoryReel2}
         defaultProps={{ story }}
         durationInFrames={Math.ceil(story.duration * FPS)}
         fps={FPS}

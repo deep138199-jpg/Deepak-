@@ -15,14 +15,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from story import PARTS, SPEAKERS  # noqa: E402
 
-MODEL = sys.argv[1]
-ONLY = set(sys.argv[2:])
 TMP = ROOT / '.cache' / 'story'
 GEN = ROOT / 'src' / 'generated' / 'story'
 VOICE = ROOT / 'public' / 'voice'
 MUSIC = ROOT / 'public' / 'music'
-for d in (TMP, GEN, VOICE, MUSIC):
-    d.mkdir(parents=True, exist_ok=True)
 
 RATE = 22050
 LEAD = 0.12
@@ -160,11 +156,16 @@ def build(part):
     print(f'{pid}: {total:.1f}s')
 
 
-for p in PARTS:
-    if not ONLY or p['id'] in ONLY:
-        build(p)
+if __name__ == '__main__':
+    MODEL = sys.argv[1]
+    ONLY = set(sys.argv[2:])
+    for d in (TMP, GEN, VOICE, MUSIC):
+        d.mkdir(parents=True, exist_ok=True)
+    for p in PARTS:
+        if not ONLY or p['id'] in ONLY:
+            build(p)
 
-ids = [p['id'] for p in PARTS]
-idx = ''.join(f"import s{i} from './{pid}.json';\n" for i, pid in enumerate(ids))
-idx += '\nexport const STORIES = [' + ', '.join(f's{i}' for i in range(len(ids))) + '];\n'
-(GEN / 'index.js').write_text(idx)
+    ids = [p['id'] for p in PARTS]
+    idx = ''.join(f"import s{i} from './{pid}.json';\n" for i, pid in enumerate(ids))
+    idx += '\nexport const STORIES = [' + ', '.join(f's{i}' for i in range(len(ids))) + '];\n'
+    (GEN / 'index.js').write_text(idx)
