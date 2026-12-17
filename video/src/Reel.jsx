@@ -399,7 +399,7 @@ const Tools = ({ g, at }) => (
   </div>
 );
 
-const Cta = ({ g, at, lines }) => {
+const Cta = ({ g, at, lines, brand }) => {
   const { t } = useSec();
   const last = at(lines - 1, 0.1);
   const act = at(Math.max(0, lines - 2), 0.35);
@@ -418,6 +418,21 @@ const Cta = ({ g, at, lines }) => {
           </div>
           <div style={{ padding: '30px 34px', borderRadius: 24, background: done ? C.ok : C.ink, color: 'white', fontFamily: F.sans, fontWeight: 700, fontSize: 36 }}>{done ? 'Sent ✓' : 'Send'}</div>
         </div>
+      </Card>
+    );
+  } else if (g.mode === 'message') {
+    const n = Math.max(0, Math.min(g.word.length, Math.floor((t - act) / 0.08) + 1));
+    body = (
+      <Card style={{ padding: 40 }}>
+        <Mono>WHATSAPP / MESSAGE KARO</Mono>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 22, marginTop: 22 }}>
+          <div style={{ width: 90, height: 90, borderRadius: 90, background: '#25D366', flex: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 50 }}>💬</div>
+          <div style={{ flex: 1, border: `4px solid ${C.accent}`, borderRadius: 24, padding: '0 22px', height: 110, display: 'flex', alignItems: 'center', fontFamily: F.sans, fontWeight: 800, fontSize: 58, letterSpacing: 2, whiteSpace: 'nowrap' }}>
+            {t > act ? g.word.slice(0, n) : ''}
+            <span style={{ color: C.accent, fontWeight: 400, opacity: !done && Math.floor(t * 2.5) % 2 === 0 ? 1 : 0 }}>|</span>
+          </div>
+        </div>
+        <div style={{ marginTop: 26, padding: '26px 0', borderRadius: 24, textAlign: 'center', background: done ? C.ok : C.ink, color: 'white', fontFamily: F.sans, fontWeight: 700, fontSize: 40 }}>{done ? 'Message bheja ✓' : 'Message ➤'}</div>
       </Card>
     );
   } else if (g.mode === 'share') {
@@ -450,7 +465,7 @@ const Cta = ({ g, at, lines }) => {
       <Pop at={last}>
         <div style={{ display: 'flex', justifyContent: 'center', marginTop: 56 }}>
           <div style={{ background: C.accent, color: 'white', padding: '28px 54px', borderRadius: 70, fontFamily: F.sans, fontWeight: 800, fontSize: 52, boxShadow: `0 24px 50px -18px ${C.accent}` }}>
-            + Follow {BRAND.handle}
+            {g.pill || `+ Follow ${brand.handle}`}
           </div>
         </div>
       </Pop>
@@ -461,7 +476,7 @@ const Cta = ({ g, at, lines }) => {
 const KINDS = { title: Title, number: NumberG, table: Table, checklist: Checklist, phone: Phone, chat: Chat, cards: Cards, alert: Alert, compare: Compare, bars: Bars, tools: Tools, cta: Cta };
 
 // ---------- section + persistent layers ----------
-const SectionView = ({ sec }) => {
+const SectionView = ({ sec, brand }) => {
   const { t } = useSec();
   const len = sec.end - sec.start;
   const a = interpolate(t, [0, 0.22, len - 0.22, len], [0, 1, 1, 0], clamp);
@@ -474,24 +489,24 @@ const SectionView = ({ sec }) => {
   return (
     <AbsoluteFill style={{ opacity: a, filter: `blur(${(1 - a) * 14}px)` }}>
       <Stage>
-        <G g={sec.graphic} at={at} lines={sec.lines.length} />
+        <G g={sec.graphic} at={at} lines={sec.lines.length} brand={brand} />
       </Stage>
     </AbsoluteFill>
   );
 };
 
-const TopBar = ({ reel }) => {
+const TopBar = ({ reel, brand }) => {
   const { t } = useSec();
   const idx = Math.max(0, reel.sections.findIndex((s) => t >= s.start && t < s.end));
   return (
     <>
       <div style={{ position: 'absolute', top: 0, left: 0, height: 10, width: `${(t / reel.duration) * 100}%`, background: C.accent }} />
       <div style={{ position: 'absolute', top: 80, left: 60, right: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: C.ink, color: 'white', padding: '14px 26px', borderRadius: 40, fontFamily: F.sans, fontWeight: 800, fontSize: 30, letterSpacing: 2 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: C.ink, color: 'white', padding: '14px 26px', borderRadius: 40, fontFamily: F.sans, fontWeight: 800, fontSize: 30, letterSpacing: 2, whiteSpace: 'nowrap' }}>
           <div style={{ width: 16, height: 16, borderRadius: 16, background: C.accent }} />
-          {BRAND.name}
+          {brand.name}
         </div>
-        <Mono style={{ color: C.ink }}>// {reel.sections[idx].label}</Mono>
+        <Mono style={{ color: C.ink, whiteSpace: 'nowrap' }}>// {reel.sections[idx].label}</Mono>
         <div style={{ display: 'flex', gap: 8 }}>
           {reel.sections.map((_, i) => (
             <div key={i} style={{ height: 16, width: i === idx ? 48 : 16, borderRadius: 16, background: i <= idx ? C.accent : '#D4D4D0' }} />
@@ -552,18 +567,19 @@ const Captions = ({ lines }) => {
 export const Reel = ({ reel }) => {
   const { fps } = useVideoConfig();
   const lines = reel.sections.flatMap((s) => s.lines);
+  const brand = reel.brand || BRAND;
   return (
     <AbsoluteFill style={{ background: C.bg }}>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 75% 38% at 50% 36%, ${C.accentSoft}, rgba(246,245,241,0) 70%)` }} />
       {reel.sections.map((sec, i) => (
         <Sequence key={i} from={Math.round(sec.start * fps)} durationInFrames={Math.max(1, Math.round((sec.end - sec.start) * fps))}>
-          <SectionView sec={{ ...sec, start: 0, end: sec.end - sec.start, lines: sec.lines.map((l) => ({ ...l, start: l.start - sec.start })) }} />
+          <SectionView brand={brand} sec={{ ...sec, start: 0, end: sec.end - sec.start, lines: sec.lines.map((l) => ({ ...l, start: l.start - sec.start })) }} />
         </Sequence>
       ))}
-      <TopBar reel={reel} />
+      <TopBar reel={reel} brand={brand} />
       <Captions lines={lines} />
       <div style={{ position: 'absolute', top: 1570, left: 0, right: 0, textAlign: 'center' }}>
-        <Mono style={{ color: '#A6A6AD' }}>{BRAND.handle}</Mono>
+        <Mono style={{ color: '#A6A6AD' }}>{brand.handle}</Mono>
       </div>
       <Audio src={staticFile(`voice/${reel.id}.wav`)} />
     </AbsoluteFill>

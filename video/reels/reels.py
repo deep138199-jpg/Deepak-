@@ -373,4 +373,51 @@ REELS = [
              ]},
         ],
     },
+    # 11 ─────────────────────────────────────────────────────────────
+    {
+        'id': 'spd-yt-growth',
+        'title': 'Social Partner Digital · YouTube growth',
+        'brand': {'name': 'SOCIAL PARTNER DIGITAL', 'handle': 'Social Partner Digital'},
+        'sections': [
+            {'label': 'deadline', 'graphic': {'kind': 'number', 'label': 'WATCH HOURS · naye channels', 'from': '4,000', 'to': '8,000', 'badge': '1 FEB 2027', 'switchLine': 2},
+             'lines': [
+                 ('Monetization ka *target* double hone wala hai.', 'मॉनेटाइज़ेशन का टारगेट डबल होने वाला है।'),
+                 ('1 Feb 2027 se naye channels ko', 'एक फ़रवरी, दो हज़ार सत्ताईस से नए चैनल्स को'),
+                 ('4,000 nahi, *8,000* ghante chahiye.', 'चार हज़ार नहीं, आठ हज़ार घंटे चाहिए।'),
+             ]},
+            {'label': '01 · galti', 'graphic': {'kind': 'checklist', 'title': 'Fake watch time ka nateeja', 'items': [
+                {'text': 'Watch time hata diya jata hai', 'ok': False, 'line': 1},
+                {'text': 'Monetization reject', 'ok': False, 'line': 1},
+                {'text': 'Channel ban ka risk', 'ok': False, 'line': 2},
+            ]},
+             'lines': [
+                 ('Jaldi me log *fake watch time* khareedte hain.', 'जल्दी में लोग फ़ेक वॉच टाइम ख़रीदते हैं।'),
+                 ('YouTube use pakad ke *hata deta* hai,', 'यूट्यूब उसे पकड़ के हटा देता है,'),
+                 ('aur channel *ban* bhi ho sakta hai.', 'और चैनल बैन भी हो सकता है।'),
+             ]},
+            {'label': '02 · tareeka', 'graphic': {'kind': 'checklist', 'title': 'Social Partner Digital karega', 'items': [
+                {'text': 'SEO · title · thumbnail', 'ok': True, 'line': 2},
+                {'text': 'Content plan', 'ok': True, 'line': 3},
+                {'text': 'YouTube Ads promotion', 'ok': True, 'line': 3},
+                {'text': 'Asli viewers = asli watch time', 'ok': True, 'line': 4},
+            ]},
+             'lines': [
+                 ('Isliye *Social Partner Digital*', 'इसलिए सोशल पार्टनर डिजिटल'),
+                 ('channel *sahi tareeke* se badhata hai.', 'चैनल सही तरीक़े से बढ़ाता है।'),
+                 ('SEO, title aur *thumbnail*,', 'एसईओ, टाइटल और थंबनेल,'),
+                 ('*content plan* aur YouTube Ads,', 'कंटेंट प्लान और यूट्यूब ऐड्स,'),
+                 ('taaki *asli viewers* aayein.', 'ताकि असली व्यूअर्स आएँ।'),
+             ]},
+            {'label': 'abhi', 'graphic': {'kind': 'title', 'kicker': '1 FEB 2027 SE PEHLE', 'big': 'Deadline se\n*pehle* shuru', 'sub': 'Abhi 4,000 hours ka rule chal raha hai'},
+             'lines': [
+                 ('Deadline se *pehle* shuru karo.', 'डेडलाइन से पहले शुरू करो।'),
+             ]},
+            {'label': 'contact', 'graphic': {'kind': 'cta', 'mode': 'message', 'word': '6239389580', 'pill': 'Social Partner Digital'},
+             'lines': [
+                 ('Abhi *message* karo', 'अभी मैसेज करो'),
+                 ('*6239389580*', 'छह दो तीन नौ, तीन आठ नौ, पाँच आठ शून्य।'),
+                 ('Social Partner *Digital*.', 'सोशल पार्टनर डिजिटल।'),
+             ]},
+        ],
+    },
 ]

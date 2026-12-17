@@ -8,5 +8,6 @@ import r6 from './ig-trial-reels.json';
 import r7 from './ai-editor-tools.json';
 import r8 from './script-prompt.json';
 import r9 from './shorts-photos.json';
+import r10 from './spd-yt-growth.json';
 
-export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9];
+export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10];

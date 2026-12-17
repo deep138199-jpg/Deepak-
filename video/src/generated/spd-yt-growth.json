@@ -1,0 +1,188 @@
+{
+ "id": "spd-yt-growth",
+ "title": "Social Partner Digital · YouTube growth",
+ "duration": 33.611,
+ "sections": [
+  {
+   "label": "deadline",
+   "graphic": {
+    "kind": "number",
+    "label": "WATCH HOURS · naye channels",
+    "from": "4,000",
+    "to": "8,000",
+    "badge": "1 FEB 2027",
+    "switchLine": 2
+   },
+   "lines": [
+    {
+     "cap": "Monetization ka *target* double hone wala hai.",
+     "start": 0.12,
+     "dur": 2.388
+    },
+    {
+     "cap": "1 Feb 2027 se naye channels ko",
+     "start": 2.588,
+     "dur": 2.982
+    },
+    {
+     "cap": "4,000 nahi, *8,000* ghante chahiye.",
+     "start": 5.65,
+     "dur": 2.613
+    }
+   ],
+   "start": 0,
+   "end": 8.403
+  },
+  {
+   "label": "01 · galti",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Fake watch time ka nateeja",
+    "items": [
+     {
+      "text": "Watch time hata diya jata hai",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Monetization reject",
+      "ok": false,
+      "line": 1
+     },
+     {
+      "text": "Channel ban ka risk",
+      "ok": false,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Jaldi me log *fake watch time* khareedte hain.",
+     "start": 8.543,
+     "dur": 2.253
+    },
+    {
+     "cap": "YouTube use pakad ke *hata deta* hai,",
+     "start": 10.876,
+     "dur": 1.904
+    },
+    {
+     "cap": "aur channel *ban* bhi ho sakta hai.",
+     "start": 12.86,
+     "dur": 1.61
+    }
+   ],
+   "start": 8.403,
+   "end": 14.61
+  },
+  {
+   "label": "02 · tareeka",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Social Partner Digital karega",
+    "items": [
+     {
+      "text": "SEO · title · thumbnail",
+      "ok": true,
+      "line": 2
+     },
+     {
+      "text": "Content plan",
+      "ok": true,
+      "line": 3
+     },
+     {
+      "text": "YouTube Ads promotion",
+      "ok": true,
+      "line": 3
+     },
+     {
+      "text": "Asli viewers = asli watch time",
+      "ok": true,
+      "line": 4
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Isliye *Social Partner Digital*",
+     "start": 14.75,
+     "dur": 1.733
+    },
+    {
+     "cap": "channel *sahi tareeke* se badhata hai.",
+     "start": 16.563,
+     "dur": 1.785
+    },
+    {
+     "cap": "SEO, title aur *thumbnail*,",
+     "start": 18.428,
+     "dur": 1.996
+    },
+    {
+     "cap": "*content plan* aur YouTube Ads,",
+     "start": 20.504,
+     "dur": 1.815
+    },
+    {
+     "cap": "taaki *asli viewers* aayein.",
+     "start": 22.399,
+     "dur": 1.37
+    }
+   ],
+   "start": 14.61,
+   "end": 23.909
+  },
+  {
+   "label": "abhi",
+   "graphic": {
+    "kind": "title",
+    "kicker": "1 FEB 2027 SE PEHLE",
+    "big": "Deadline se\n*pehle* shuru",
+    "sub": "Abhi 4,000 hours ka rule chal raha hai"
+   },
+   "lines": [
+    {
+     "cap": "Deadline se *pehle* shuru karo.",
+     "start": 24.049,
+     "dur": 1.552
+    }
+   ],
+   "start": 23.909,
+   "end": 25.741
+  },
+  {
+   "label": "contact",
+   "graphic": {
+    "kind": "cta",
+    "mode": "message",
+    "word": "6239389580",
+    "pill": "Social Partner Digital"
+   },
+   "lines": [
+    {
+     "cap": "Abhi *message* karo",
+     "start": 25.881,
+     "dur": 1.016
+    },
+    {
+     "cap": "*6239389580*",
+     "start": 26.977,
+     "dur": 3.617
+    },
+    {
+     "cap": "Social Partner *Digital*.",
+     "start": 30.674,
+     "dur": 1.437
+    }
+   ],
+   "start": 25.741,
+   "end": 33.611
+  }
+ ],
+ "brand": {
+  "name": "SOCIAL PARTNER DIGITAL",
+  "handle": "Social Partner Digital"
+ }
+}

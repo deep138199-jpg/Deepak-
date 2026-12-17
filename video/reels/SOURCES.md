@@ -16,3 +16,4 @@ Zyada tar sources third-party blogs hain. **Post karne se pehle official page pe
 | 10 | shorts-photos | Image posts aur carousels Shorts feed me | [Analytics Insight](https://www.analyticsinsight.net/news/youtube-2026-update-ai-editing-ask-youtube-shopping-shorts-series-announced), [webwave](https://cdn.webwave.me/news/youtube-2026) | Rollout platform/device pe depend |
 
 Awaaz: AI voice (Piper, `hi_IN-pratham-medium`). Aapki apni awaaz nahi.
+| 11 | spd-yt-growth | Social Partner Digital promo: 1 Feb 2027 se 8,000 hours (reel 1 wale sources); fake/bought watch time YouTube ki fake engagement policy ke khilaf hai, hata diya jata hai aur channel pe action ho sakta hai | [YouTube fake engagement policy](https://support.google.com/youtube/answer/3399767) | Theek |

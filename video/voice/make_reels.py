@@ -83,6 +83,8 @@ def build(reel):
                     'highpass=f=80,loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', str(VOICE / f'{rid}.wav')], check=True)
 
     data = {'id': rid, 'title': reel['title'], 'duration': round(total, 3), 'sections': sections}
+    if reel.get('brand'):
+        data['brand'] = reel['brand']
     (GEN / f'{rid}.json').write_text(json.dumps(data, ensure_ascii=False, indent=1))
     print(f'{rid}: {total:.1f}s')
 
