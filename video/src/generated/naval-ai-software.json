@@ -1,0 +1,138 @@
+{
+ "id": "naval-ai-software",
+ "title": "Naval: AI aur software",
+ "duration": 19.561,
+ "sections": [
+  {
+   "label": "AI",
+   "graphic": {
+    "kind": "title",
+    "kicker": "NAVAL RAVIKANT · X · 2026",
+    "big": "Software ab\n*un-investable*?",
+    "sub": "AI ke baad startup game badla"
+   },
+   "lines": [
+    {
+     "cap": "Naval bole, sirf software",
+     "start": 0.12,
+     "dur": 1.883
+    },
+    {
+     "cap": "ab *invest* karne layak nahi raha.",
+     "start": 2.083,
+     "dur": 1.586
+    }
+   ],
+   "start": 0,
+   "end": 3.809
+  },
+  {
+   "label": "01 · kyun",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Pehle",
+     "value": "100 log ki team",
+     "ok": false
+    },
+    "right": {
+     "label": "AI ke saath",
+     "value": "Chhoti team",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Kyunki AI se *chhoti team* bhi",
+     "start": 3.949,
+     "dur": 1.618
+    },
+    {
+     "cap": "*badi company* se lad sakti hai.",
+     "start": 5.647,
+     "dur": 1.655
+    }
+   ],
+   "start": 3.809,
+   "end": 7.442
+  },
+  {
+   "label": "02 · sabak",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Founders ke liye",
+    "items": [
+     {
+      "text": "Naya reinvent nahi",
+      "ok": false,
+      "line": 0
+     },
+     {
+      "text": "Boring product behtar karo",
+      "ok": true,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Unki salah: sab kuch *naya* mat banao.",
+     "start": 7.582,
+     "dur": 2.308
+    },
+    {
+     "cap": "*Boring* product ko behtar karo.",
+     "start": 9.97,
+     "dur": 1.606
+    }
+   ],
+   "start": 7.442,
+   "end": 11.716
+  },
+  {
+   "label": "03 · aap",
+   "graphic": {
+    "kind": "chat",
+    "who": "Creator idea",
+    "text": "Ek boring kaam chuno. AI se usse 10x tez karo. Wahi aapka product.",
+    "note": "Akele bhi ho sakta hai"
+   },
+   "lines": [
+    {
+     "cap": "Creator ho? *Ek akela* bhi kaafi hai,",
+     "start": 11.856,
+     "dur": 2.198
+    },
+    {
+     "cap": "agar *AI* chalana aata hai.",
+     "start": 14.133,
+     "dur": 1.593
+    }
+   ],
+   "start": 11.716,
+   "end": 15.866
+  },
+  {
+   "label": "comment karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "AI"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *AI* likho,",
+     "start": 16.006,
+     "dur": 1.165
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 17.251,
+     "dur": 0.81
+    }
+   ],
+   "start": 15.866,
+   "end": 19.561
+  }
+ ]
+}

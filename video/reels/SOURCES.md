@@ -16,3 +16,15 @@ Zyada tar sources third-party blogs hain. **Post karne se pehle official page pe
 | 10 | shorts-photos | Image posts aur carousels Shorts feed me | [Analytics Insight](https://www.analyticsinsight.net/news/youtube-2026-update-ai-editing-ask-youtube-shopping-shorts-series-announced), [webwave](https://cdn.webwave.me/news/youtube-2026) | Rollout platform/device pe depend |
 
 Awaaz: AI voice (Piper, `hi_IN-pratham-medium`). Aapki apni awaaz nahi.
+
+# Naval Ravikant series (18 Dec 2026 ko check kiya)
+
+| # | Reel | Claim | Source | Status |
+|---|---|---|---|---|
+| 11 | naval-greed-envy | 4 Nov 2026 ki post "Greed can be satisfied. Envy, cannot." · 1 Cr+ views | [Startuppedia](https://startuppedia.in/trending/greed-can-be-satisfied-envy-cannot-naval-ravikant-posts-on-x-12788855) | Theek; "creators ke liye" wala hissa apni salah hai |
+| 12 | naval-long-term | Shortcut ke bajaye long term / compounding wali post · ~18 lakh views. Bar chart **example** hai | [Startup Pedia on X](https://x.com/startup__pedia/status/2105923237867848141), [X trending](https://x.com/i/trending/2105293492301742201?lang=en) | Theek; skills/rishte/paisa compounding Naval ki purani "How to Get Rich" soch se |
+| 13 | naval-calendar | Podcast clip: ek dost ki baat sunke calendar delete kiya; online bahas hui | [GeniusThinking on X](https://x.com/GeniusGTX/status/2052779662246629720) | **Verify**: dost ne exact kya kaha, reel me nahi bataya |
+| 14 | naval-ai-software | "Pure software un-investable"; AI se chhoti team badi company se lad sakti; boring product behtar karo | [X trending](https://x.com/i/trending/2028060281864335614?lang=en) | Theek (Mar 2026 post) |
+| 15 | naval-challenge-idea | 12 Sep 2026: "Challenge what they say, not who they are." | [Startuppedia](https://startuppedia.in/trending/challenge-what-they-say-not-who-they-are-naval-ravikant-on-x-12771283) | Theek |
+
+Note: December 2026 me Naval ka koi naya bada viral moment nahi mila; ye pichhle kuch mahino ke sabse viral posts hain. Naval ki photo/awaaz use nahi ki, sirf text quote.

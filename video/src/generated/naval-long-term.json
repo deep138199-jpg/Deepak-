@@ -1,0 +1,157 @@
+{
+ "id": "naval-long-term",
+ "title": "Naval: shortcut vs long term",
+ "duration": 17.623,
+ "sections": [
+  {
+   "label": "shortcut?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "NAVAL RAVIKANT · X",
+    "big": "Shortcut ya\n*long term*?",
+    "sub": "18 lakh+ views wali post"
+   },
+   "lines": [
+    {
+     "cap": "Shortcut dhoondh rahe ho?",
+     "start": 0.12,
+     "dur": 1.183
+    },
+    {
+     "cap": "Naval kehte hain, *mat dhoondho*.",
+     "start": 1.383,
+     "dur": 1.836
+    }
+   ],
+   "start": 0,
+   "end": 3.359
+  },
+  {
+   "label": "01 · compounding",
+   "graphic": {
+    "kind": "bars",
+    "title": "Roz 1% behtar (example)",
+    "values": [
+     100,
+     101,
+     103,
+     106,
+     112,
+     125,
+     150,
+     200
+    ],
+    "marker": 5,
+    "markerLabel": "yahan se tez"
+   },
+   "lines": [
+    {
+     "cap": "Lambi game me *compounding* hoti hai.",
+     "start": 3.499,
+     "dur": 1.906
+    },
+    {
+     "cap": "Shuru me *dheere*,",
+     "start": 5.485,
+     "dur": 0.792
+    },
+    {
+     "cap": "phir *ekdum tez*.",
+     "start": 6.356,
+     "dur": 0.789
+    }
+   ],
+   "start": 3.359,
+   "end": 7.285
+  },
+  {
+   "label": "02 · teen cheezein",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Kahan compound hota hai",
+    "items": [
+     {
+      "text": "Skills",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "Rishte · trust",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "Paisa",
+      "ok": true,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "*Skills*,",
+     "start": 7.425,
+     "dur": 0.556
+    },
+    {
+     "cap": "*rishte*,",
+     "start": 8.061,
+     "dur": 0.543
+    },
+    {
+     "cap": "aur *paisa*, teeno compound hote hain.",
+     "start": 8.684,
+     "dur": 2.143
+    }
+   ],
+   "start": 7.285,
+   "end": 10.967
+  },
+  {
+   "label": "03 · creators",
+   "graphic": {
+    "kind": "number",
+    "label": "REELS POSTED",
+    "from": "10",
+    "to": "365",
+    "badge": "1 SAAL",
+    "switchLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Das reel daal ke *chhodna* mat.",
+     "start": 11.107,
+     "dur": 1.622
+    },
+    {
+     "cap": "Ek saal *roz* daalo.",
+     "start": 12.81,
+     "dur": 1.158
+    }
+   ],
+   "start": 10.967,
+   "end": 14.108
+  },
+  {
+   "label": "save karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "save"
+   },
+   "lines": [
+    {
+     "cap": "Ye reel *save* karo,",
+     "start": 14.248,
+     "dur": 1.048
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 15.376,
+     "dur": 0.747
+    }
+   ],
+   "start": 14.108,
+   "end": 17.623
+  }
+ ]
+}

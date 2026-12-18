@@ -1,0 +1,136 @@
+{
+ "id": "naval-challenge-idea",
+ "title": "Naval: baat ko challenge karo",
+ "duration": 17.518,
+ "sections": [
+  {
+   "label": "rule",
+   "graphic": {
+    "kind": "title",
+    "kicker": "NAVAL RAVIKANT · X",
+    "big": "Baat pe bolo,\n*insaan* pe nahi",
+    "sub": "Comment section ka golden rule"
+   },
+   "lines": [
+    {
+     "cap": "Comment section me *ladai*?",
+     "start": 0.12,
+     "dur": 1.198
+    },
+    {
+     "cap": "Naval ka ek *simple rule*.",
+     "start": 1.398,
+     "dur": 1.611
+    }
+   ],
+   "start": 0,
+   "end": 3.148
+  },
+  {
+   "label": "01 · line",
+   "graphic": {
+    "kind": "chat",
+    "who": "@naval",
+    "text": "Challenge what they say, not who they are.",
+    "note": "Baat ko challenge karo, insaan ko nahi."
+   },
+   "lines": [
+    {
+     "cap": "*Baat* ko challenge karo,",
+     "start": 3.288,
+     "dur": 1.187
+    },
+    {
+     "cap": "*insaan* ko nahi.",
+     "start": 4.555,
+     "dur": 0.914
+    }
+   ],
+   "start": 3.148,
+   "end": 5.609
+  },
+  {
+   "label": "02 · kaise",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Galat",
+     "value": "Tu bewakoof hai",
+     "ok": false
+    },
+    "right": {
+     "label": "Sahi",
+     "value": "Ye data galat hai",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Ye mat bolo, *tum bewakoof* ho.",
+     "start": 5.749,
+     "dur": 2.13
+    },
+    {
+     "cap": "Bolo, ye *point* galat hai, kyunki...",
+     "start": 7.959,
+     "dur": 2.269
+    }
+   ],
+   "start": 5.609,
+   "end": 10.369
+  },
+  {
+   "label": "03 · fayda",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Fayda",
+    "items": [
+     {
+      "text": "Behas behtar",
+      "ok": true
+     },
+     {
+      "text": "Dushman kam",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Behas *behtar* hogi,",
+     "start": 10.509,
+     "dur": 1.137
+    },
+    {
+     "cap": "aur dushman *kam*.",
+     "start": 11.726,
+     "dur": 0.937
+    }
+   ],
+   "start": 10.369,
+   "end": 12.803
+  },
+  {
+   "label": "share karo",
+   "graphic": {
+    "kind": "cta",
+    "mode": "share",
+    "word": "Behas wala dost"
+   },
+   "lines": [
+    {
+     "cap": "Share karo us dost ko jo *behas* karta hai,",
+     "start": 12.943,
+     "dur": 2.151
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 15.174,
+     "dur": 0.844
+    }
+   ],
+   "start": 12.803,
+   "end": 17.518
+  }
+ ]
+}

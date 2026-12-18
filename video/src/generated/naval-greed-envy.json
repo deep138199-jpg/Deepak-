@@ -1,0 +1,145 @@
+{
+ "id": "naval-greed-envy",
+ "title": "Naval: greed vs envy",
+ "duration": 20.313,
+ "sections": [
+  {
+   "label": "viral",
+   "graphic": {
+    "kind": "number",
+    "label": "NAVAL KI X POST · VIEWS",
+    "from": "0",
+    "to": "1 Cr+",
+    "badge": "NOV 2026",
+    "switchLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Naval Ravikant ki *ek line*",
+     "start": 0.12,
+     "dur": 1.804
+    },
+    {
+     "cap": "*1 crore* se zyada log padh chuke.",
+     "start": 2.004,
+     "dur": 1.968
+    }
+   ],
+   "start": 0,
+   "end": 4.113
+  },
+  {
+   "label": "01 · line",
+   "graphic": {
+    "kind": "chat",
+    "who": "@naval",
+    "text": "Greed can be satisfied. Envy, cannot.",
+    "note": "Lalach bhar sakta hai. Jalan nahi."
+   },
+   "lines": [
+    {
+     "cap": "*Lalach* poora ho sakta hai.",
+     "start": 4.253,
+     "dur": 1.475
+    },
+    {
+     "cap": "*Jalan* kabhi nahi.",
+     "start": 5.808,
+     "dur": 1.02
+    }
+   ],
+   "start": 4.113,
+   "end": 6.967
+  },
+  {
+   "label": "02 · matlab",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Greed · lalach",
+     "value": "Finish line hai",
+     "ok": true
+    },
+    "right": {
+     "label": "Envy · jalan",
+     "value": "Finish line nahi",
+     "ok": false
+    }
+   },
+   "lines": [
+    {
+     "cap": "Lalach ki *finish line* hai,",
+     "start": 7.107,
+     "dur": 1.401
+    },
+    {
+     "cap": "paisa mila, bas.",
+     "start": 8.588,
+     "dur": 1.112
+    },
+    {
+     "cap": "Jalan me hamesha *koi aage* hoga.",
+     "start": 9.781,
+     "dur": 1.878
+    }
+   ],
+   "start": 6.967,
+   "end": 11.798
+  },
+  {
+   "label": "03 · creators",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Creators ke liye",
+    "items": [
+     {
+      "text": "Doosre ke views mat gino",
+      "ok": false,
+      "line": 0
+     },
+     {
+      "text": "Apna pichhla mahina harao",
+      "ok": true,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Doosre ke *views* ginna band karo.",
+     "start": 11.938,
+     "dur": 1.853
+    },
+    {
+     "cap": "Sirf apna *pichhla mahina* harao.",
+     "start": 13.872,
+     "dur": 1.974
+    }
+   ],
+   "start": 11.798,
+   "end": 15.985
+  },
+  {
+   "label": "aap?",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "SACH"
+   },
+   "lines": [
+    {
+     "cap": "Agree ho toh comment me *SACH* likho,",
+     "start": 16.125,
+     "dur": 1.786
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 17.991,
+     "dur": 0.822
+    }
+   ],
+   "start": 15.985,
+   "end": 20.313
+  }
+ ]
+}

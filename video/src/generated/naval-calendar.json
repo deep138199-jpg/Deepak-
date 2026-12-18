@@ -1,0 +1,143 @@
+{
+ "id": "naval-calendar",
+ "title": "Naval ne calendar delete kiya",
+ "duration": 20.036,
+ "sections": [
+  {
+   "label": "calendar",
+   "graphic": {
+    "kind": "title",
+    "kicker": "VIRAL PODCAST CLIP · 2026",
+    "big": "Calendar\n*delete*",
+    "sub": "Naval Ravikant ka tareeka"
+   },
+   "lines": [
+    {
+     "cap": "Arabpati investor",
+     "start": 0.12,
+     "dur": 1.319
+    },
+    {
+     "cap": "aur *calendar* hi nahi?",
+     "start": 1.519,
+     "dur": 1.081
+    }
+   ],
+   "start": 0,
+   "end": 2.74
+  },
+  {
+   "label": "01 · kya kiya",
+   "graphic": {
+    "kind": "phone",
+    "title": "Calendar · settings",
+    "rows": [
+     "Meetings",
+     "Reminders",
+     "Calendar app"
+    ],
+    "toggle": 2,
+    "toggleLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Ek dost ki baat sunke",
+     "start": 2.88,
+     "dur": 1.382
+    },
+    {
+     "cap": "Naval ne apna *calendar delete* kar diya.",
+     "start": 4.342,
+     "dur": 1.956
+    }
+   ],
+   "start": 2.74,
+   "end": 6.438
+  },
+  {
+   "label": "02 · kyun",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Unka logic",
+    "items": [
+     {
+      "text": "Pehle se fixed meetings nahi",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "Jo abhi zaroori, wahi karo",
+      "ok": true,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Pehle se *fixed* meetings nahi,",
+     "start": 6.578,
+     "dur": 1.487
+    },
+    {
+     "cap": "jo kaam *abhi* zaroori hai, wahi.",
+     "start": 8.145,
+     "dur": 2.299
+    }
+   ],
+   "start": 6.438,
+   "end": 10.584
+  },
+  {
+   "label": "03 · par",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "label": "Naval",
+     "value": "Calendar off",
+     "ok": true
+    },
+    "right": {
+     "label": "Aap?",
+     "value": "Ek free din",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Internet pe *bahut bahas* bhi hui.",
+     "start": 10.724,
+     "dur": 1.747
+    },
+    {
+     "cap": "Aap shuru karo, hafte me *ek din* khaali rakho.",
+     "start": 12.551,
+     "dur": 2.611
+    }
+   ],
+   "start": 10.584,
+   "end": 15.302
+  },
+  {
+   "label": "aap?",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "HAAN / NAA"
+   },
+   "lines": [
+    {
+     "cap": "Aap karoge? *Haan ya naa*, comment karo.",
+     "start": 15.442,
+     "dur": 2.18
+    },
+    {
+     "cap": "Aur *follow* karo!",
+     "start": 17.702,
+     "dur": 0.835
+    }
+   ],
+   "start": 15.302,
+   "end": 20.036
+  }
+ ]
+}

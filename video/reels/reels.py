@@ -373,4 +373,183 @@ REELS = [
              ]},
         ],
     },
+    # 11 ── NAVAL SERIES ─────────────────────────────────────────────
+    {
+        'id': 'naval-greed-envy',
+        'title': 'Naval: greed vs envy',
+        'sections': [
+            {'label': 'viral', 'graphic': {'kind': 'number', 'label': 'NAVAL KI X POST · VIEWS', 'from': '0', 'to': '1 Cr+', 'badge': 'NOV 2026', 'switchLine': 1},
+             'lines': [
+                 ('Naval Ravikant ki *ek line*', 'नवल रविकांत की एक लाइन'),
+                 ('*1 crore* se zyada log padh chuke.', 'एक करोड़ से ज़्यादा लोग पढ़ चुके।'),
+             ]},
+            {'label': '01 · line', 'graphic': {'kind': 'chat', 'who': '@naval', 'text': 'Greed can be satisfied. Envy, cannot.', 'note': 'Lalach bhar sakta hai. Jalan nahi.'},
+             'lines': [
+                 ('*Lalach* poora ho sakta hai.', 'लालच पूरा हो सकता है।'),
+                 ('*Jalan* kabhi nahi.', 'जलन कभी नहीं।'),
+             ]},
+            {'label': '02 · matlab', 'graphic': {'kind': 'compare', 'left': {'label': 'Greed · lalach', 'value': 'Finish line hai', 'ok': True}, 'right': {'label': 'Envy · jalan', 'value': 'Finish line nahi', 'ok': False}},
+             'lines': [
+                 ('Lalach ki *finish line* hai,', 'लालच की फ़िनिश लाइन है,'),
+                 ('paisa mila, bas.', 'पैसा मिला, बस।'),
+                 ('Jalan me hamesha *koi aage* hoga.', 'जलन में हमेशा कोई आगे होगा।'),
+             ]},
+            {'label': '03 · creators', 'graphic': {'kind': 'checklist', 'title': 'Creators ke liye', 'items': [
+                {'text': 'Doosre ke views mat gino', 'ok': False, 'line': 0},
+                {'text': 'Apna pichhla mahina harao', 'ok': True, 'line': 1},
+            ]},
+             'lines': [
+                 ('Doosre ke *views* ginna band karo.', 'दूसरे के व्यूज़ गिनना बंद करो।'),
+                 ('Sirf apna *pichhla mahina* harao.', 'सिर्फ़ अपना पिछला महीना हराओ।'),
+             ]},
+            {'label': 'aap?', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'SACH'},
+             'lines': [
+                 ('Agree ho toh comment me *SACH* likho,', 'एग्री हो तो कमेंट में सच लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 12 ────────────────────────────────────────────────────────────
+    {
+        'id': 'naval-long-term',
+        'title': 'Naval: shortcut vs long term',
+        'sections': [
+            {'label': 'shortcut?', 'graphic': {'kind': 'title', 'kicker': 'NAVAL RAVIKANT · X', 'big': 'Shortcut ya\n*long term*?', 'sub': '18 lakh+ views wali post'},
+             'lines': [
+                 ('Shortcut dhoondh rahe ho?', 'शॉर्टकट ढूँढ रहे हो?'),
+                 ('Naval kehte hain, *mat dhoondho*.', 'नवल कहते हैं, मत ढूँढो।'),
+             ]},
+            {'label': '01 · compounding', 'graphic': {'kind': 'bars', 'title': 'Roz 1% behtar (example)', 'values': [100, 101, 103, 106, 112, 125, 150, 200], 'marker': 5, 'markerLabel': 'yahan se tez'},
+             'lines': [
+                 ('Lambi game me *compounding* hoti hai.', 'लंबी गेम में कंपाउंडिंग होती है।'),
+                 ('Shuru me *dheere*,', 'शुरू में धीरे,'),
+                 ('phir *ekdum tez*.', 'फिर एकदम तेज़।'),
+             ]},
+            {'label': '02 · teen cheezein', 'graphic': {'kind': 'checklist', 'title': 'Kahan compound hota hai', 'items': [
+                {'text': 'Skills', 'ok': True, 'line': 0},
+                {'text': 'Rishte · trust', 'ok': True, 'line': 1},
+                {'text': 'Paisa', 'ok': True, 'line': 2},
+            ]},
+             'lines': [
+                 ('*Skills*,', 'स्किल्स,'),
+                 ('*rishte*,', 'रिश्ते,'),
+                 ('aur *paisa*, teeno compound hote hain.', 'और पैसा, तीनों कंपाउंड होते हैं।'),
+             ]},
+            {'label': '03 · creators', 'graphic': {'kind': 'number', 'label': 'REELS POSTED', 'from': '10', 'to': '365', 'badge': '1 SAAL', 'switchLine': 1},
+             'lines': [
+                 ('Das reel daal ke *chhodna* mat.', 'दस रील डाल के छोड़ना मत।'),
+                 ('Ek saal *roz* daalo.', 'एक साल रोज़ डालो।'),
+             ]},
+            {'label': 'save karo', 'graphic': {'kind': 'cta', 'mode': 'save'},
+             'lines': [
+                 ('Ye reel *save* karo,', 'ये रील सेव करो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 13 ────────────────────────────────────────────────────────────
+    {
+        'id': 'naval-calendar',
+        'title': 'Naval ne calendar delete kiya',
+        'sections': [
+            {'label': 'calendar', 'graphic': {'kind': 'title', 'kicker': 'VIRAL PODCAST CLIP · 2026', 'big': 'Calendar\n*delete*', 'sub': 'Naval Ravikant ka tareeka'},
+             'lines': [
+                 ('Arabpati investor', 'अरबपति इन्वेस्टर'),
+                 ('aur *calendar* hi nahi?', 'और कैलेंडर ही नहीं?'),
+             ]},
+            {'label': '01 · kya kiya', 'graphic': {'kind': 'phone', 'title': 'Calendar · settings', 'rows': ['Meetings', 'Reminders', 'Calendar app'], 'toggle': 2, 'toggleLine': 1},
+             'lines': [
+                 ('Ek dost ki baat sunke', 'एक दोस्त की बात सुन के'),
+                 ('Naval ne apna *calendar delete* kar diya.', 'नवल ने अपना कैलेंडर डिलीट कर दिया।'),
+             ]},
+            {'label': '02 · kyun', 'graphic': {'kind': 'checklist', 'title': 'Unka logic', 'items': [
+                {'text': 'Pehle se fixed meetings nahi', 'ok': True, 'line': 0},
+                {'text': 'Jo abhi zaroori, wahi karo', 'ok': True, 'line': 1},
+            ]},
+             'lines': [
+                 ('Pehle se *fixed* meetings nahi,', 'पहले से फ़िक्स्ड मीटिंग्स नहीं,'),
+                 ('jo kaam *abhi* zaroori hai, wahi.', 'जो काम अभी ज़रूरी है, वही।'),
+             ]},
+            {'label': '03 · par', 'graphic': {'kind': 'compare', 'left': {'label': 'Naval', 'value': 'Calendar off', 'ok': True}, 'right': {'label': 'Aap?', 'value': 'Ek free din', 'ok': True}},
+             'lines': [
+                 ('Internet pe *bahut bahas* bhi hui.', 'इंटरनेट पे बहुत बहस भी हुई।'),
+                 ('Aap shuru karo, hafte me *ek din* khaali rakho.', 'आप शुरू करो, हफ़्ते में एक दिन ख़ाली रखो।'),
+             ]},
+            {'label': 'aap?', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'HAAN / NAA'},
+             'lines': [
+                 ('Aap karoge? *Haan ya naa*, comment karo.', 'आप करोगे? हाँ या ना, कमेंट करो।'),
+                 ('Aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 14 ────────────────────────────────────────────────────────────
+    {
+        'id': 'naval-ai-software',
+        'title': 'Naval: AI aur software',
+        'sections': [
+            {'label': 'AI', 'graphic': {'kind': 'title', 'kicker': 'NAVAL RAVIKANT · X · 2026', 'big': 'Software ab\n*un-investable*?', 'sub': 'AI ke baad startup game badla'},
+             'lines': [
+                 ('Naval bole, sirf software', 'नवल बोले, सिर्फ़ सॉफ़्टवेयर'),
+                 ('ab *invest* karne layak nahi raha.', 'अब इन्वेस्ट करने लायक़ नहीं रहा।'),
+             ]},
+            {'label': '01 · kyun', 'graphic': {'kind': 'compare', 'left': {'label': 'Pehle', 'value': '100 log ki team', 'ok': False}, 'right': {'label': 'AI ke saath', 'value': 'Chhoti team', 'ok': True}},
+             'lines': [
+                 ('Kyunki AI se *chhoti team* bhi', 'क्योंकि एआई से छोटी टीम भी'),
+                 ('*badi company* se lad sakti hai.', 'बड़ी कंपनी से लड़ सकती है।'),
+             ]},
+            {'label': '02 · sabak', 'graphic': {'kind': 'checklist', 'title': 'Founders ke liye', 'items': [
+                {'text': 'Naya reinvent nahi', 'ok': False, 'line': 0},
+                {'text': 'Boring product behtar karo', 'ok': True, 'line': 1},
+            ]},
+             'lines': [
+                 ('Unki salah: sab kuch *naya* mat banao.', 'उनकी सलाह: सब कुछ नया मत बनाओ।'),
+                 ('*Boring* product ko behtar karo.', 'बोरिंग प्रोडक्ट को बेहतर करो।'),
+             ]},
+            {'label': '03 · aap', 'graphic': {'kind': 'chat', 'who': 'Creator idea', 'text': 'Ek boring kaam chuno. AI se usse 10x tez karo. Wahi aapka product.', 'note': 'Akele bhi ho sakta hai'},
+             'lines': [
+                 ('Creator ho? *Ek akela* bhi kaafi hai,', 'क्रिएटर हो? एक अकेला भी काफ़ी है,'),
+                 ('agar *AI* chalana aata hai.', 'अगर एआई चलाना आता है।'),
+             ]},
+            {'label': 'comment karo', 'graphic': {'kind': 'cta', 'mode': 'comment', 'word': 'AI'},
+             'lines': [
+                 ('Comment me *AI* likho,', 'कमेंट में एआई लिखो,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
+    # 15 ────────────────────────────────────────────────────────────
+    {
+        'id': 'naval-challenge-idea',
+        'title': 'Naval: baat ko challenge karo',
+        'sections': [
+            {'label': 'rule', 'graphic': {'kind': 'title', 'kicker': 'NAVAL RAVIKANT · X', 'big': 'Baat pe bolo,\n*insaan* pe nahi', 'sub': 'Comment section ka golden rule'},
+             'lines': [
+                 ('Comment section me *ladai*?', 'कमेंट सेक्शन में लड़ाई?'),
+                 ('Naval ka ek *simple rule*.', 'नवल का एक सिंपल रूल।'),
+             ]},
+            {'label': '01 · line', 'graphic': {'kind': 'chat', 'who': '@naval', 'text': 'Challenge what they say, not who they are.', 'note': 'Baat ko challenge karo, insaan ko nahi.'},
+             'lines': [
+                 ('*Baat* ko challenge karo,', 'बात को चैलेंज करो,'),
+                 ('*insaan* ko nahi.', 'इंसान को नहीं।'),
+             ]},
+            {'label': '02 · kaise', 'graphic': {'kind': 'compare', 'left': {'label': 'Galat', 'value': 'Tu bewakoof hai', 'ok': False}, 'right': {'label': 'Sahi', 'value': 'Ye data galat hai', 'ok': True}},
+             'lines': [
+                 ('Ye mat bolo, *tum bewakoof* ho.', 'ये मत बोलो, तुम बेवक़ूफ़ हो।'),
+                 ('Bolo, ye *point* galat hai, kyunki...', 'बोलो, ये पॉइंट ग़लत है, क्योंकि...'),
+             ]},
+            {'label': '03 · fayda', 'graphic': {'kind': 'checklist', 'title': 'Fayda', 'items': [
+                {'text': 'Behas behtar', 'ok': True},
+                {'text': 'Dushman kam', 'ok': True},
+            ]},
+             'lines': [
+                 ('Behas *behtar* hogi,', 'बहस बेहतर होगी,'),
+                 ('aur dushman *kam*.', 'और दुश्मन कम।'),
+             ]},
+            {'label': 'share karo', 'graphic': {'kind': 'cta', 'mode': 'share', 'word': 'Behas wala dost'},
+             'lines': [
+                 ('Share karo us dost ko jo *behas* karta hai,', 'शेयर करो उस दोस्त को जो बहस करता है,'),
+                 ('aur *follow* karo!', 'और फ़ॉलो करो!'),
+             ]},
+        ],
+    },
 ]
