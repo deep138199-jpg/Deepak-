@@ -35,7 +35,7 @@ if ENGINE == 'elevenlabs' and not ELEVEN_VOICE:
 def speak(text, out, opt):
     if ENGINE == 'elevenlabs':
         # ElevenLabs paces itself; slow the phone number a little through its speed setting instead of length-scale
-        speed = 0.9 if opt.get('ls', LS) > LS else 1.0
+        speed = 0.9 if opt.get('ls', LS) > LS else float(os.environ.get('ELEVEN_SPEED', '1.08'))
         return synth_eleven(text, ELEVEN_VOICE, out, ELEVEN_MODEL, {'speed': speed})
     return synth(text, MODEL, opt.get('ls', LS), PITCH, out)
 
@@ -87,7 +87,7 @@ def section_sfx(sec):
 
 
 def build(ad):
-    aid = ad['id']
+    aid = ad['id'] + ('-el' if ENGINE == 'elevenlabs' else '')  # ElevenLabs builds sit next to the Piper ones
     t = LEAD
     pieces, sections, report = [], [], []
     for si, sec in enumerate(ad['sections']):
@@ -155,6 +155,7 @@ for ad in ADS:
     if not ONLY or ad['id'] in ONLY:
         build(ad)
 
-idx = ''.join(f"import a{i} from './{ad['id']}.json';\n" for i, ad in enumerate(ADS))
-idx += '\nexport const ADS = [' + ', '.join(f'a{i}' for i in range(len(ADS))) + '];\n'
+ids = sorted(p.stem for p in GEN.glob('*.json'))
+idx = ''.join(f"import a{i} from './{i_d}.json';\n" for i, i_d in enumerate(ids))
+idx += '\nexport const ADS = [' + ', '.join(f'a{i}' for i in range(len(ids))) + '];\n'
 (GEN / 'index.js').write_text(idx)
