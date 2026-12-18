@@ -365,7 +365,7 @@ TRENDS += [
                  ('Village vlog हो, *food* vlog हो,', 'विलेज व्लॉग हो, फ़ूड व्लॉग हो,'),
                  ('या _comedy_ channel,', 'या कॉमेडी चैनल,'),
              ]},
-            {'label': 'सवाल', 'graphic': {'kind': 'think', 'icon': '🎯', 'text': 'आपकी audience *कहाँ* है?'},
+            {'label': 'सवाल', 'graphic': {'kind': 'think', 'icon': '🎯', 'text': 'Audience *कहाँ* है?'},
              'lines': [
                  ('आपकी *Punjabi* audience कहाँ है?', 'आपकी पंजाबी ऑडियंस कहाँ है?'),
                  ('_Punjab_ में!', 'पंजाब में!'),
@@ -399,8 +399,8 @@ TRENDS += [
              ]},
             {'label': 'नुकसान', 'graphic': {'kind': 'yt', 'title': 'मेरा नया video', 'views': '12', 'subs': '1.2K', 'warn': '1200 subscribers, 12 views?', 'warnLine': 1},
              'lines': [
-                 ('Fake subscribers आपके *videos* नहीं देखते।', 'फ़ेक सब्सक्राइबर्स, आपके वीडियोज़ नहीं देखते।'),
-                 ('1200 subscribers, और views _सिर्फ़ 12_।', 'बारह सौ सब्सक्राइबर्स, और व्यूज़, सिर्फ़ बारह।'),
+                 ('*नकली* subscribers, आपके videos नहीं देखते।', 'नकली सब्सक्राइबर्स, आपके वीडियोज़ नहीं देखते।'),
+                 ('Subscribers 1200… और views? _सिर्फ़ 12_।', 'सब्सक्राइबर्स, बारह सौ। और व्यूज़? सिर्फ़ बारह।'),
                  ('और YouTube इन्हें *हटा* भी सकता है।', 'और यूट्यूब, इन्हें हटा भी सकता है।'),
              ]},
             {'label': 'फ़र्क', 'graphic': {'kind': 'compare',

@@ -59,3 +59,49 @@ YouTube channel monetize करना है? 4000 घंटे watch time च�
 
 #YouTubeMonetization #YouTubeGrowth #SmallYouTuber #GoogleAds #YouTubePromotion #SocialPartnerDigital
 ```
+
+## yt-new-video: नया video, पर views नहीं
+```
+पूरे हफ़्ते की मेहनत से video बनाया… और 2 दिन में सिर्फ़ 43 views? 😩
+दिक्कत video में नहीं, दिक्कत ये है कि video लोगों तक पहुँचा ही नहीं 🤔
+
+✅ Video upload करो → link हमें भेजो → audience चुनो → उसी दिन campaign live
+Google Ads से आपका video YouTube पे ad बनकर चलता है, जिसे पसंद आए वो पूरा देखता है 🎬
+
+💰 1 लाख views सिर्फ़ ₹4000
+📞 WhatsApp: 62393 89580
+
+* Google Ads paid promotion. नतीजे content और settings पे depend करते हैं।
+
+#YouTuber #SmallYouTuber #YouTubeGrowth #VideoPromotion #GoogleAds #SocialPartnerDigital
+```
+
+## yt-vlogger-local: Punjab के vloggers के लिए
+```
+Village vlog 🚜 food vlog 🍲 travel ✈️ या comedy 😂
+आपकी Punjabi audience कहाँ है? Punjab में! 🎯
+
+📍 Punjab display: video सिर्फ़ Punjab के लोगों को
+🗺️ State display: आपकी चुनी हुई state में
+सही लोग देखेंगे, तो comments भी आएँगे और बनेंगे असली subscribers 🔔
+
+💰 1 लाख views सिर्फ़ ₹4000
+📞 WhatsApp: 62393 89580
+
+#PunjabiVlogger #VillageVlog #FoodVlog #PunjabiYouTuber #YouTubeGrowth #SocialPartnerDigital
+```
+
+## yt-fake-subs: Fake subscribers का नुकसान
+```
+"1000 subscribers सिर्फ़ ₹500" ⚠️ रुको! ये सस्ता सौदा बहुत महँगा पड़ेगा
+नकली subscribers videos नहीं देखते: 1200 subscribers और views सिर्फ़ 12 😬
+और YouTube इन्हें हटा भी सकता है
+
+✅ Google Ads में असली लोग आपका video देखते हैं, पसंद आया तो खुद subscribe करते हैं
+📍 Punjab display · 🗺️ State display · ⏭️ Skip ads
+
+💰 1 लाख views सिर्फ़ ₹4000
+📞 WhatsApp: 62393 89580
+
+#FakeSubscribers #YouTubeTips #YouTubeGrowth #RealSubscribers #GoogleAds #SocialPartnerDigital
+```
