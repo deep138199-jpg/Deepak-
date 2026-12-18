@@ -271,3 +271,52 @@ TRENDS += [
         ],
     },
 ]
+
+# ── Monetization reel (honest version: no bought watch time, no guarantee) ──
+TRENDS += [
+    {
+        'id': 'ad-monetization',
+        'title': 'Monetization ka sach: 4000 ghante',
+        'sections': [
+            {'label': 'Monetization', 'graphic': {'kind': 'progress', 'title': '⏳ Watch time', 'from': '200 घंटे', 'to': '4000 घंटे', 'left': 'अभी', 'right': 'Monetization के लिए', 'line': 1, 'stop': 0.08, 'tags': ['😟 बहुत दूर है']},
+             'lines': [
+                 ('YouTube channel *monetize* करना है?', 'यूट्यूब चैनल मॉनेटाइज़ करना है?'),
+                 ('_4000 घंटे_ watch time चाहिए…', 'चार हज़ार घंटे वॉच टाइम चाहिए…'),
+                 ('और आपके हैं सिर्फ़ *200*?', 'और आपके हैं सिर्फ़ दो सौ?'),
+             ]},
+            {'label': 'दिक्कत', 'graphic': {'kind': 'yt', 'title': 'मेरा नया video', 'views': '87', 'subs': '310', 'warn': 'कोई देख ही नहीं रहा', 'warnLine': 0},
+             'lines': [
+                 ('Video डालते हो, पर कोई *देखता* ही नहीं।', 'वीडियो डालते हो, पर कोई देखता ही नहीं।'),
+                 ('क्योंकि video _नए लोगों_ तक पहुँचता ही नहीं।', 'क्योंकि वीडियो, नए लोगों तक पहुँचता ही नहीं।'),
+             ]},
+            {'label': 'सावधान', 'graphic': {'kind': 'compare',
+                                            'left': {'label': 'Fake watch time', 'items': ['YouTube पकड़ लेता है', 'Monetization reject', 'Channel खतरे में'], 'ok': False},
+                                            'right': {'label': 'Google Ads', 'items': ['असली लोग', 'Policy के अंदर', 'असली subscribers'], 'ok': True}},
+             'lines': [
+                 ('और *instant watch time* वाले fake package?', 'और इंस्टेंट वॉच टाइम वाले फ़ेक पैकेज?'),
+                 ('YouTube पकड़ लेता है, _monetization reject_,', 'यूट्यूब पकड़ लेता है, मॉनेटाइज़ेशन रिजेक्ट,'),
+                 ('और channel भी *खतरे* में!', 'और चैनल भी ख़तरे में!'),
+             ]},
+            {'label': 'सही तरीका', 'graphic': {'kind': 'map', 'title': 'Target location', 'region': 'Punjab', 'cities': CITIES},
+             'lines': [
+                 ('*Social Partner Digital* से, Google Ads पर,', 'सोशल पार्टनर डिजिटल से, गूगल ऐड्स पर,'),
+                 ('अपना video _सही audience_ तक पहुँचाओ।', 'अपना वीडियो, सही ऑडियंस तक पहुँचाओ।'),
+             ]},
+            {'label': 'नतीजा', 'graphic': {'kind': 'tips', 'step': 'फ़ायदा', 'items': [
+                {'icon': '👀', 'title': 'असली लोग देखेंगे', 'sub': 'Google Ads से, सही audience'},
+                {'icon': '🔔', 'title': 'पसंद आया तो subscribe', 'sub': 'नए fans'},
+                {'icon': '📈', 'title': 'Channel असली तरीके से बढ़े', 'sub': 'बाकी videos भी देखें'},
+            ]},
+             'lines': [
+                 ('असली लोग आपका *video* देखेंगे।', 'असली लोग आपका वीडियो देखेंगे।'),
+                 ('पसंद आया तो _subscribe_ करेंगे,', 'पसंद आया, तो सब्सक्राइब करेंगे,'),
+                 ('और channel *असली* तरीके से बढ़ेगा।', 'और चैनल, असली तरीके से बढ़ेगा।'),
+             ]},
+            {'label': 'कीमत', 'graphic': PRICE,
+             'lines': [('_1 लाख views_ सिर्फ़ ₹4000 में।', 'एक लाख व्यूज़, सिर्फ़ चार हज़ार रुपये में।')]},
+            {**CTA, 'graphic': {**CTA['graphic'], 'top': '📈 Channel को असली तरीके से बढ़ाओ',
+                                'note': '* Google Ads paid promotion · Monetization की गारंटी नहीं, फ़ैसला YouTube का होता है', 'whose': 'आपके channel का'},
+             'lines': CTA['lines'][:2] + [('_Social Partner Digital_, आपके channel का *growth partner*।', 'सोशल पार्टनर डिजिटल, आपके चैनल का ग्रोथ पार्टनर।')]},
+        ],
+    },
+]

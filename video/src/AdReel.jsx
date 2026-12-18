@@ -197,7 +197,7 @@ const Tips = ({ g, at, lines }) => {
             <div style={{ display: 'flex', alignItems: 'center', gap: 26, background: A.card, borderRadius: 26, padding: '26px 30px', marginTop: 20, border: `3px solid ${active ? A.red : 'transparent'}`, boxShadow: active ? '0 24px 50px -24px rgba(229,35,46,0.45)' : '0 20px 40px -26px rgba(17,17,20,0.3)', transform: `scale(${active ? 1.03 : 1})` }}>
               <div style={{ width: 90, height: 90, flex: 'none', borderRadius: 22, background: '#F3F1EC', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 50 }}>{it.icon}</div>
               <div>
-                <Small style={{ color: A.red, fontWeight: 700 }}>तरीका {i + 1}</Small>
+                <Small style={{ color: A.red, fontWeight: 700 }}>{g.step ?? 'तरीका'} {i + 1}</Small>
                 <H size={44}>{it.title}</H>
                 <Small style={{ fontSize: 28 }}>{it.sub}</Small>
               </div>
@@ -382,7 +382,7 @@ const Bill = ({ g, at }) => {
 const Progress = ({ g, at }) => {
   const { t } = useSec();
   const a = at(g.line ?? 0, 0.2);
-  const k = easeOut(interpolate(t, [a, a + 1.2], [0, 1], clamp));
+  const k = (g.stop ?? 1) * easeOut(interpolate(t, [a, a + 1.2], [0, 1], clamp));
   return (
     <Pop at={0.1}>
       <Card style={{ padding: '50px 44px' }}>
@@ -449,9 +449,9 @@ const Cta = ({ g, at }) => {
         <div style={{ marginTop: 50 }}>
           <Brand size={68} />
           <H size={40} w={500} style={{ marginTop: 10 }}>
-            आपके गाने का <span style={{ fontFamily: F.serif, fontStyle: 'italic', color: A.red, fontWeight: 400, fontSize: 48 }}>growth partner</span>
+            {g.whose ?? 'आपके गाने का'} <span style={{ fontFamily: F.serif, fontStyle: 'italic', color: A.red, fontWeight: 400, fontSize: 48 }}>growth partner</span>
           </H>
-          <Small style={{ fontSize: 22, marginTop: 16 }}>* Paid Google Ads promotion · views campaign settings पे depend करते हैं</Small>
+          <Small style={{ fontSize: 22, marginTop: 16 }}>{g.note ?? '* Paid Google Ads promotion · views campaign settings पे depend करते हैं'}</Small>
         </div>
       </Pop>
     </div>
