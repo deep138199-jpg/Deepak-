@@ -302,7 +302,7 @@ const Compare = ({ g, at }) => {
     <Pop at={a} from={60} style={{ flex: 1 }}>
       <Card style={{ padding: '34px 28px', border: `4px solid ${s.ok ? A.red : 'transparent'}`, opacity: s.ok ? 1 : 0.85, height: 560 }}>
         <div style={{ textAlign: 'center' }}>
-          <div style={{ fontFamily: F.serif, fontStyle: 'italic', fontSize: 52, color: s.ok ? A.red : A.muted }}>{s.label}</div>
+          <div style={isLatin(s.label) ? { fontFamily: F.serif, fontStyle: 'italic', fontSize: 52, color: s.ok ? A.red : A.muted } : { fontFamily: F.hind, fontWeight: 700, fontSize: 44, color: s.ok ? A.red : A.muted }}>{s.label}</div>
         </div>
         <div style={{ marginTop: 26 }}>
           {s.items.map((it, i) => (
@@ -457,7 +457,108 @@ const Cta = ({ g, at }) => {
   );
 };
 
-const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, checklist: Checklist, who: Who, alert: Alert, compare: Compare, ad: AdMock, bill: Bill, progress: Progress, cta: Cta };
+const News = ({ g, at }) => {
+  const { t } = useSec();
+  const st = at(g.stampLine ?? 1, 0.2);
+  return (
+    <div style={{ position: 'relative' }}>
+      <Pop at={0.1}>
+        <Card style={{ padding: '44px 44px 50px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <div style={{ width: 16, height: 16, borderRadius: 16, background: A.red, opacity: 0.5 + 0.5 * Math.sin(t * 6) }} />
+              <H size={30} color={A.red}>NEWS · {g.source}</H>
+            </div>
+            <Small style={{ fontSize: 28 }}>{g.date}</Small>
+          </div>
+          <div style={{ height: 2, background: A.line, margin: '26px 0 30px' }} />
+          <div style={{ fontFamily: F.hind, fontWeight: 700, fontSize: 86, lineHeight: 1.2, whiteSpace: 'pre-line' }}>
+            {g.headline.split('\n').map((ln, i) => (
+              <Pop key={i} at={0.3 + i * 0.25} from={20}>
+                <div>
+                  <Rich text={ln} size={86} />
+                </div>
+              </Pop>
+            ))}
+          </div>
+          {g.sub && <Small style={{ fontSize: 32, marginTop: 24 }}>{g.sub}</Small>}
+          <div style={{ display: 'flex', gap: 14, marginTop: 30 }}>
+            {[70, 45, 60].map((w, i) => (
+              <div key={i} style={{ height: 16, width: `${w}%`, maxWidth: 300, borderRadius: 10, background: '#EFEDE8' }} />
+            ))}
+          </div>
+        </Card>
+      </Pop>
+      {g.stamp && (
+        <div style={{ position: 'absolute', top: -30, right: -6 }}>
+          <Pop at={st} from={-30}>
+            <div style={{ transform: 'rotate(5deg)', background: A.red, color: 'white', fontFamily: F.hind, fontWeight: 700, fontSize: 36, padding: '12px 26px', borderRadius: 16, boxShadow: '0 20px 40px -16px rgba(229,35,46,0.6)' }}>{g.stamp}</div>
+          </Pop>
+        </div>
+      )}
+    </div>
+  );
+};
+
+const TV = ({ g, at }) => {
+  const { t } = useSec();
+  const shift = (t * 70) % 230;
+  const badge = at(g.badgeLine ?? 1, 0.2);
+  return (
+    <div style={{ textAlign: 'center' }}>
+      <Pop at={0.1}>
+        <div style={{ width: 820, margin: '0 auto', background: '#17171C', borderRadius: 30, padding: 22, boxShadow: '0 40px 80px -30px rgba(17,17,20,0.5)' }}>
+          <div style={{ height: 440, borderRadius: 14, overflow: 'hidden', background: 'linear-gradient(135deg,#833AB4,#E1306C 55%,#F77737)', position: 'relative' }}>
+            <div style={{ position: 'absolute', top: 18, left: 24, fontFamily: F.sans, fontWeight: 800, fontSize: 30, color: 'white' }}>{g.app}</div>
+            <div style={{ position: 'absolute', top: 80, left: -shift, display: 'flex', gap: 20 }}>
+              {Array.from({ length: 7 }, (_, i) => (
+                <div key={i} style={{ width: 210, height: 330, borderRadius: 18, background: 'rgba(255,255,255,0.18)', border: '3px solid rgba(255,255,255,0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 70 }}>{['🎤', '🎵', '💃', '🎧', '🎤', '🎵', '💃'][i]}</div>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div style={{ width: 200, height: 26, margin: '0 auto', background: '#17171C', borderRadius: '0 0 16px 16px' }} />
+        <div style={{ width: 340, height: 14, margin: '0 auto', background: '#2A2A31', borderRadius: 10 }} />
+      </Pop>
+      <div style={{ display: 'flex', justifyContent: 'center', gap: 14, marginTop: 34 }}>
+        {g.sub.map((s, i) => (
+          <Pop key={s} at={0.5 + i * 0.2} from={20}>
+            <Tag color={A.ink} bg="white" style={{ fontSize: 30, padding: '10px 22px', boxShadow: '0 10px 24px -14px rgba(17,17,20,0.35)' }}>{s}</Tag>
+          </Pop>
+        ))}
+      </div>
+      <Pop at={badge}>
+        <div style={{ marginTop: 26 }}>
+          <Tag style={{ fontSize: 36, padding: '12px 30px' }}>{g.badge}</Tag>
+        </div>
+      </Pop>
+    </div>
+  );
+};
+
+const Calendar = ({ g, at }) => {
+  const { t } = useSec();
+  const b = at(g.badgeLine ?? 1, 0.2);
+  const flip = interpolate(t, [0.2, 0.6], [90, 0], clamp);
+  return (
+    <div style={{ display: 'flex', justifyContent: 'center', position: 'relative' }}>
+      <Pop at={0.1}>
+        <div style={{ width: 420, borderRadius: 30, overflow: 'hidden', background: 'white', boxShadow: '0 30px 70px -30px rgba(17,17,20,0.35)', textAlign: 'center' }}>
+          <div style={{ background: A.red, color: 'white', fontFamily: F.sans, fontWeight: 800, fontSize: 52, letterSpacing: 4, padding: '20px 0' }}>{g.month}</div>
+          <div style={{ fontFamily: F.sans, fontWeight: 800, fontSize: 230, lineHeight: 1.1, transform: `perspective(600px) rotateX(${flip}deg)`, transformOrigin: 'top' }}>{g.day}</div>
+          <div style={{ fontFamily: F.sans, fontWeight: 600, fontSize: 44, color: A.muted, paddingBottom: 30 }}>{g.year}</div>
+        </div>
+      </Pop>
+      <div style={{ position: 'absolute', top: -24, right: 120 }}>
+        <Pop at={b} from={-30}>
+          <div style={{ transform: 'rotate(6deg)', background: A.red, color: 'white', fontFamily: F.hind, fontWeight: 700, fontSize: 36, padding: '12px 26px', borderRadius: 16 }}>⏰ {g.badge}</div>
+        </Pop>
+      </div>
+    </div>
+  );
+};
+
+const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, checklist: Checklist, who: Who, alert: Alert, compare: Compare, ad: AdMock, bill: Bill, progress: Progress, cta: Cta, news: News, tv: TV, calendar: Calendar };
 
 // ---------- captions ----------
 // *x* = red accent (Latin -> italic serif), _x_ = red + hand-drawn underline. Future words stay light grey.

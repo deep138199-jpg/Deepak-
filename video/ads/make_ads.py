@@ -18,6 +18,9 @@ import os  # noqa: E402
 from audio import CLARITY, FPS, RATE, SR, envelope, sfx_sound, synth, synth_eleven, words_and_check, write_wav  # noqa: E402
 from make_story import music  # noqa: E402
 from ads import ADS  # noqa: E402
+from trends import TRENDS  # noqa: E402
+
+ADS = ADS + TRENDS
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])
