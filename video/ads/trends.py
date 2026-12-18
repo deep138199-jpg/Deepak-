@@ -320,3 +320,99 @@ TRENDS += [
         ],
     },
 ]
+
+# ── YouTuber series (honest: real viewers via Google Ads, no guarantees) ──
+YT_CTA = {**CTA, 'graphic': {**CTA['graphic'], 'top': '📈 आज ही अपना video promote करो',
+                             'note': '* Google Ads paid promotion · नतीजे content और settings पे depend करते हैं', 'whose': 'आपके channel का'},
+          'lines': CTA['lines'][:2] + [('_Social Partner Digital_, आपके channel का *growth partner*।', 'सोशल पार्टनर डिजिटल, आपके चैनल का ग्रोथ पार्टनर।')]}
+
+TRENDS += [
+    {
+        'id': 'yt-new-video',
+        'title': 'Naya video, views nahi',
+        'sections': [
+            {'label': 'नया video', 'graphic': {'kind': 'yt', 'title': 'मेरा नया vlog 🎬', 'views': '43', 'subs': '520', 'warn': '2 दिन, सिर्फ़ 43 views', 'warnLine': 1},
+             'lines': [
+                 ('पूरे हफ़्ते की *मेहनत* से video बनाया,', 'पूरे हफ़्ते की मेहनत से वीडियो बनाया,'),
+                 ('और दो दिन में सिर्फ़ _43 views_?', 'और दो दिन में, सिर्फ़ तैंतालीस व्यूज़?'),
+             ]},
+            {'label': 'वजह', 'graphic': {'kind': 'think', 'icon': '🤔', 'text': 'Video *दिखा* ही नहीं'},
+             'lines': [
+                 ('दिक्कत video में नहीं,', 'दिक्कत वीडियो में नहीं,'),
+                 ('दिक्कत ये है कि video _लोगों तक_ पहुँचा ही नहीं।', 'दिक्कत ये है, कि वीडियो लोगों तक पहुँचा ही नहीं।'),
+             ]},
+            {'label': 'हल', 'graphic': {'kind': 'ad', 'title': 'मेरा नया vlog 🎬', 'skipLine': 1},
+             'lines': [
+                 ('Google Ads से आपका video, YouTube पे *ad* बनकर चलता है।', 'गूगल ऐड्स से आपका वीडियो, यूट्यूब पे ऐड बनकर चलता है।'),
+                 ('जिसे पसंद आया, वो _पूरा_ देखता है।', 'जिसे पसंद आया, वो पूरा देखता है।'),
+             ]},
+            {'label': 'कब', 'graphic': {'kind': 'checklist', 'title': 'Launch plan', 'tag': 'हर नया video', 'items': ['Video upload करो', 'Link हमें भेजो', 'Audience चुनो', 'Campaign live'], 'button': 'Upload वाले दिन ही promotion'},
+             'lines': [
+                 ('Video upload करो,', 'वीडियो अपलोड करो,'),
+                 ('हमें *link* भेजो,', 'हमें लिंक भेजो,'),
+                 ('और उसी दिन _campaign_ live।', 'और उसी दिन कैंपेन लाइव।'),
+             ]},
+            {'label': 'कीमत', 'graphic': PRICE, 'lines': PRICE_LINES},
+            YT_CTA,
+        ],
+    },
+    {
+        'id': 'yt-vlogger-local',
+        'title': 'Punjab vloggers local audience',
+        'sections': [
+            {'label': 'Vloggers', 'graphic': {'kind': 'who', 'items': [['🚜', 'Village vlogs'], ['🍲', 'Food vlogs'], ['✈️', 'Travel vlogs'], ['😂', 'Comedy']]},
+             'lines': [
+                 ('Village vlog हो, *food* vlog हो,', 'विलेज व्लॉग हो, फ़ूड व्लॉग हो,'),
+                 ('या _comedy_ channel,', 'या कॉमेडी चैनल,'),
+             ]},
+            {'label': 'सवाल', 'graphic': {'kind': 'think', 'icon': '🎯', 'text': 'आपकी audience *कहाँ* है?'},
+             'lines': [
+                 ('आपकी *Punjabi* audience कहाँ है?', 'आपकी पंजाबी ऑडियंस कहाँ है?'),
+                 ('_Punjab_ में!', 'पंजाब में!'),
+             ]},
+            {'label': 'Targeting', 'graphic': {'kind': 'map', 'title': 'Target location', 'region': 'Punjab', 'cities': CITIES},
+             'lines': [
+                 ('*Punjab display* से, आपका video सिर्फ़ Punjab के लोगों को।', 'पंजाब डिस्प्ले से, आपका वीडियो, सिर्फ़ पंजाब के लोगों को।'),
+                 ('_State display_ से, आपकी चुनी हुई state में।', 'स्टेट डिस्प्ले से, आपकी चुनी हुई स्टेट में।'),
+             ]},
+            {'label': 'फ़ायदा', 'graphic': {'kind': 'tips', 'step': 'फ़ायदा', 'items': [
+                {'icon': '🗣️', 'title': 'आपकी भाषा वाले लोग', 'sub': 'जो content समझें'},
+                {'icon': '💬', 'title': 'ज़्यादा comments', 'sub': 'अपनापन लगता है'},
+                {'icon': '🔔', 'title': 'असली subscribers', 'sub': 'जो दोबारा आएँ'},
+            ]},
+             'lines': [
+                 ('सही लोग देखेंगे, तो *comments* भी आएँगे,', 'सही लोग देखेंगे, तो कमेंट्स भी आएँगे,'),
+                 ('और बनेंगे _असली subscribers_।', 'और बनेंगे, असली सब्सक्राइबर्स।'),
+             ]},
+            {'label': 'कीमत', 'graphic': PRICE, 'lines': PRICE_LINES},
+            YT_CTA,
+        ],
+    },
+    {
+        'id': 'yt-fake-subs',
+        'title': 'Fake subscribers ka nuksan',
+        'sections': [
+            {'label': 'Offer', 'graphic': {'kind': 'alert', 'icon': '⚠️', 'title': '"1000 subscribers ₹500"', 'text': 'सस्ता… पर महँगा पड़ेगा', 'line': 1},
+             'lines': [
+                 ('*1000 subscribers*, सिर्फ़ ₹500?', 'एक हज़ार सब्सक्राइबर्स, सिर्फ़ पाँच सौ रुपये?'),
+                 ('रुको! ये _सस्ता_ सौदा बहुत महँगा पड़ेगा।', 'रुको! ये सस्ता सौदा, बहुत महँगा पड़ेगा।'),
+             ]},
+            {'label': 'नुकसान', 'graphic': {'kind': 'yt', 'title': 'मेरा नया video', 'views': '12', 'subs': '1.2K', 'warn': '1200 subscribers, 12 views?', 'warnLine': 1},
+             'lines': [
+                 ('Fake subscribers आपके *videos* नहीं देखते।', 'फ़ेक सब्सक्राइबर्स, आपके वीडियोज़ नहीं देखते।'),
+                 ('1200 subscribers, और views _सिर्फ़ 12_।', 'बारह सौ सब्सक्राइबर्स, और व्यूज़, सिर्फ़ बारह।'),
+                 ('और YouTube इन्हें *हटा* भी सकता है।', 'और यूट्यूब, इन्हें हटा भी सकता है।'),
+             ]},
+            {'label': 'फ़र्क', 'graphic': {'kind': 'compare',
+                                          'left': {'label': 'Fake subscribers', 'items': ['Videos नहीं देखते', 'YouTube हटा सकता है', 'Channel खतरे में'], 'ok': False},
+                                          'right': {'label': 'Google Ads', 'items': ['असली लोग देखते हैं', 'Policy के अंदर', 'असली fans'], 'ok': True}},
+             'lines': [
+                 ('Google Ads में, *असली लोग* आपका video देखते हैं।', 'गूगल ऐड्स में, असली लोग आपका वीडियो देखते हैं।'),
+                 ('पसंद आया, तो खुद _subscribe_ करते हैं।', 'पसंद आया, तो ख़ुद सब्सक्राइब करते हैं।'),
+             ]},
+            TYPES,
+            {'label': 'कीमत', 'graphic': PRICE, 'lines': PRICE_LINES},
+            YT_CTA,
+        ],
+    },
+]
