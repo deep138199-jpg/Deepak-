@@ -1,0 +1,115 @@
+{
+ "id": "pod-setup",
+ "title": "SCALE 1/4: Setup",
+ "duration": 15.024,
+ "sections": [
+  {
+   "label": "S · setup",
+   "graphic": {
+    "kind": "title",
+    "kicker": "SCALE · STAGE 1",
+    "big": "*S* = Setup",
+    "sub": "Pehle ghar theek karo"
+   },
+   "lines": [
+    {
+     "cap": "SCALE ka pehla stage, *Setup*.",
+     "start": 0.12,
+     "dur": 1.899
+    }
+   ],
+   "start": 0,
+   "end": 2.159
+  },
+  {
+   "label": "01 · kya",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Setup checklist (meri list)",
+    "items": [
+     {
+      "text": "Ek AI chat tool · paid ya free",
+      "ok": true
+     },
+     {
+      "text": "Apne notes · ek jagah",
+      "ok": true
+     },
+     {
+      "text": "Ek automation tool",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Mere hisaab se teen cheezein:",
+     "start": 2.299,
+     "dur": 1.603
+    },
+    {
+     "cap": "ek *AI tool*,",
+     "start": 3.982,
+     "dur": 0.982
+    },
+    {
+     "cap": "apne notes *ek jagah*,",
+     "start": 5.044,
+     "dur": 1.357
+    },
+    {
+     "cap": "aur ek *automation* tool.",
+     "start": 6.481,
+     "dur": 1.321
+    }
+   ],
+   "start": 2.159,
+   "end": 7.942
+  },
+  {
+   "label": "02 · paisa",
+   "graphic": {
+    "kind": "chat",
+    "who": "Service idea",
+    "text": "Chhote business ka AI setup karke do. Ek baar ka kaam, fixed fee.",
+    "note": "Example · apna price khud set karo"
+   },
+   "lines": [
+    {
+     "cap": "Business idea?",
+     "start": 8.082,
+     "dur": 0.775
+    },
+    {
+     "cap": "Doosron ka *AI setup* karke do.",
+     "start": 8.937,
+     "dur": 1.992
+    }
+   ],
+   "start": 7.942,
+   "end": 11.069
+  },
+  {
+   "label": "follow",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "SETUP"
+   },
+   "lines": [
+    {
+     "cap": "Agla stage, *Creation*.",
+     "start": 11.209,
+     "dur": 1.537
+    },
+    {
+     "cap": "*Follow* karo!",
+     "start": 12.826,
+     "dur": 0.698
+    }
+   ],
+   "start": 11.069,
+   "end": 15.024
+  }
+ ]
+}

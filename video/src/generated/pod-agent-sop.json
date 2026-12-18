@@ -1,0 +1,118 @@
+{
+ "id": "pod-agent-sop",
+ "title": "Agent ko SOP do",
+ "duration": 16.366,
+ "sections": [
+  {
+   "label": "galti",
+   "graphic": {
+    "kind": "title",
+    "kicker": "AI AGENTS",
+    "big": "Agent *galat*\nkaam karta hai?",
+    "sub": "Galti agent ki nahi"
+   },
+   "lines": [
+    {
+     "cap": "Aapka AI agent *galat* kaam karta hai?",
+     "start": 0.12,
+     "dur": 2.062
+    },
+    {
+     "cap": "Galti uski *nahi* hai.",
+     "start": 2.262,
+     "dur": 1.208
+    }
+   ],
+   "start": 0,
+   "end": 3.61
+  },
+  {
+   "label": "01 · kyun",
+   "graphic": {
+    "kind": "title",
+    "kicker": "SOCHO",
+    "big": "Naya employee,\n*bina SOP*",
+    "sub": "Woh bhi galti karega"
+   },
+   "lines": [
+    {
+     "cap": "Agent ek naye *employee* jaisa hai.",
+     "start": 3.75,
+     "dur": 2.025
+    },
+    {
+     "cap": "Bina instructions ke woh *andaaza* lagata hai.",
+     "start": 5.855,
+     "dur": 2.234
+    }
+   ],
+   "start": 3.61,
+   "end": 8.229
+  },
+  {
+   "label": "02 · SOP",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Achha SOP",
+    "items": [
+     {
+      "text": "Goal · ek line",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "Steps · number me",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "Kab rukna hai · aapse poochhe",
+      "ok": true,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Ek line ka *goal*,",
+     "start": 8.369,
+     "dur": 1.067
+    },
+    {
+     "cap": "numbered *steps*,",
+     "start": 9.516,
+     "dur": 0.894
+    },
+    {
+     "cap": "aur kab *rukkar poochhe*.",
+     "start": 10.49,
+     "dur": 1.232
+    }
+   ],
+   "start": 8.229,
+   "end": 11.862
+  },
+  {
+   "label": "comment",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "SOP"
+   },
+   "lines": [
+    {
+     "cap": "Template chahiye? *SOP* likho,",
+     "start": 12.002,
+     "dur": 1.999
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 14.081,
+     "dur": 0.785
+    }
+   ],
+   "start": 11.862,
+   "end": 16.366
+  }
+ ]
+}

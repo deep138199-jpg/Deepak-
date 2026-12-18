@@ -1,0 +1,120 @@
+{
+ "id": "pod-creation",
+ "title": "SCALE 2/4: Creation",
+ "duration": 13.585,
+ "sections": [
+  {
+   "label": "C · creation",
+   "graphic": {
+    "kind": "title",
+    "kicker": "SCALE · STAGE 2",
+    "big": "*C* = Creation",
+    "sub": "AI se banao"
+   },
+   "lines": [
+    {
+     "cap": "Doosra stage, *Creation*.",
+     "start": 0.12,
+     "dur": 1.732
+    }
+   ],
+   "start": 0,
+   "end": 1.992
+  },
+  {
+   "label": "01 · kya",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "SCRIPT",
+      "title": "Likhna"
+     },
+     {
+      "top": "IMAGE",
+      "title": "Design"
+     },
+     {
+      "top": "VOICE",
+      "title": "Awaaz"
+     }
+    ],
+    "nextLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Script, design, awaaz,",
+     "start": 2.132,
+     "dur": 1.841
+    },
+    {
+     "cap": "sab *AI* ke saath.",
+     "start": 4.052,
+     "dur": 1.105
+    },
+    {
+     "cap": "Ye short bhi *aise hi* bana hai.",
+     "start": 5.238,
+     "dur": 1.485
+    }
+   ],
+   "start": 1.992,
+   "end": 6.862
+  },
+  {
+   "label": "02 · rule",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Mera rule",
+    "items": [
+     {
+      "text": "AI draft banaye",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "Final check · insaan",
+      "ok": true,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "AI *draft* banaye,",
+     "start": 7.002,
+     "dur": 1.067
+    },
+    {
+     "cap": "par *final check* aap karo.",
+     "start": 8.149,
+     "dur": 1.264
+    }
+   ],
+   "start": 6.862,
+   "end": 9.554
+  },
+  {
+   "label": "follow",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "CREATE"
+   },
+   "lines": [
+    {
+     "cap": "Agla stage, *Automation*.",
+     "start": 9.694,
+     "dur": 1.598
+    },
+    {
+     "cap": "*Follow* karo!",
+     "start": 11.371,
+     "dur": 0.714
+    }
+   ],
+   "start": 9.554,
+   "end": 13.585
+  }
+ ]
+}

@@ -8,5 +8,15 @@ import r6 from './ig-trial-reels.json';
 import r7 from './ai-editor-tools.json';
 import r8 from './script-prompt.json';
 import r9 from './shorts-photos.json';
+import r10 from './pod-orchestration.json';
+import r11 from './pod-scale.json';
+import r12 from './pod-setup.json';
+import r13 from './pod-creation.json';
+import r14 from './pod-automation.json';
+import r15 from './pod-launch-earning.json';
+import r16 from './pod-user-vs-builder.json';
+import r17 from './pod-agent-uses.json';
+import r18 from './pod-agent-sop.json';
+import r19 from './pod-first-agent.json';
 
-export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9];
+export const REELS = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19];

@@ -1,0 +1,130 @@
+{
+ "id": "pod-agent-uses",
+ "title": "4 kaam jo AI agent kar sakta hai",
+ "duration": 15.467,
+ "sections": [
+  {
+   "label": "4 kaam",
+   "graphic": {
+    "kind": "title",
+    "kicker": "PODCAST · VAIBHAV SISINTY × RAJ SHAMANI",
+    "big": "*4 kaam*\nAI agent ke",
+    "sub": "Podcast me demo hue"
+   },
+   "lines": [
+    {
+     "cap": "Podcast me *4 agents* ke demo dikhe.",
+     "start": 0.12,
+     "dur": 2.217
+    }
+   ],
+   "start": 0,
+   "end": 2.477
+  },
+  {
+   "label": "01 · list",
+   "graphic": {
+    "kind": "tools",
+    "items": [
+     {
+      "abbr": "Ad",
+      "name": "Ads",
+      "what": "campaigns"
+     },
+     {
+      "abbr": "Em",
+      "name": "Email",
+      "what": "inbox"
+     },
+     {
+      "abbr": "He",
+      "name": "Health",
+      "what": "data"
+     },
+     {
+      "abbr": "Re",
+      "name": "Reports",
+      "what": "business"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "*Ads* sambhalna,",
+     "start": 2.617,
+     "dur": 0.91
+    },
+    {
+     "cap": "*email* ka kaam,",
+     "start": 3.608,
+     "dur": 0.908
+    },
+    {
+     "cap": "*health data* samajhna,",
+     "start": 4.595,
+     "dur": 1.28
+    },
+    {
+     "cap": "aur business ki *report*.",
+     "start": 5.955,
+     "dur": 1.137
+    }
+   ],
+   "start": 2.477,
+   "end": 7.232
+  },
+  {
+   "label": "02 · aapke liye",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Aapke liye kaunsa?",
+    "items": [
+     {
+      "text": "Creator · email + reports",
+      "ok": true
+     },
+     {
+      "text": "Shop · ads + reports",
+      "ok": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Creator ho, toh *email* aur *report* se shuru.",
+     "start": 7.372,
+     "dur": 2.41
+    },
+    {
+     "cap": "Dukaan ho, toh *ads*.",
+     "start": 9.862,
+     "dur": 1.338
+    }
+   ],
+   "start": 7.232,
+   "end": 11.34
+  },
+  {
+   "label": "comment",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "DEMO"
+   },
+   "lines": [
+    {
+     "cap": "Kaunsa chahiye? Comment karo,",
+     "start": 11.48,
+     "dur": 1.609
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 13.169,
+     "dur": 0.798
+    }
+   ],
+   "start": 11.34,
+   "end": 15.467
+  }
+ ]
+}

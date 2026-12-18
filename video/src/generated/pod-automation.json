@@ -1,0 +1,114 @@
+{
+ "id": "pod-automation",
+ "title": "SCALE 3/4: Automation",
+ "duration": 15.656,
+ "sections": [
+  {
+   "label": "A · automation",
+   "graphic": {
+    "kind": "title",
+    "kicker": "SCALE · STAGE 3",
+    "big": "*A* = Automation",
+    "sub": "Roz ka kaam, bina aapke"
+   },
+   "lines": [
+    {
+     "cap": "Teesra stage, *Automation*.",
+     "start": 0.12,
+     "dur": 1.637
+    }
+   ],
+   "start": 0,
+   "end": 1.897
+  },
+  {
+   "label": "01 · test",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Automate kab karo (mera test)",
+    "items": [
+     {
+      "text": "Kaam har hafte aata hai",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "Steps har baar same",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "Galti ho toh bada nuksaan",
+      "ok": false,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Jo kaam *har hafte* aata hai,",
+     "start": 2.037,
+     "dur": 1.501
+    },
+    {
+     "cap": "aur steps *same* hain, automate karo.",
+     "start": 3.619,
+     "dur": 1.897
+    },
+    {
+     "cap": "Jahan galti mehngi, wahan *insaan* rakho.",
+     "start": 5.596,
+     "dur": 2.462
+    }
+   ],
+   "start": 1.897,
+   "end": 8.198
+  },
+  {
+   "label": "02 · example",
+   "graphic": {
+    "kind": "alert",
+    "app": "Automation · example",
+    "title": "Naya lead aaya",
+    "text": "Sheet me add kiya, welcome email bhej diya.",
+    "line": 1
+   },
+   "lines": [
+    {
+     "cap": "Jaise naya lead aaya,",
+     "start": 8.338,
+     "dur": 1.291
+    },
+    {
+     "cap": "sheet me add, aur *email* chala gaya.",
+     "start": 9.708,
+     "dur": 1.797
+    }
+   ],
+   "start": 8.198,
+   "end": 11.646
+  },
+  {
+   "label": "follow",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "AUTO"
+   },
+   "lines": [
+    {
+     "cap": "Agla, *Launch* aur *Earning*.",
+     "start": 11.786,
+     "dur": 1.646
+    },
+    {
+     "cap": "*Follow* karo!",
+     "start": 13.512,
+     "dur": 0.644
+    }
+   ],
+   "start": 11.646,
+   "end": 15.656
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-"""Voice + timeline for every reel in reels/reels.py.
+"""Voice + timeline for every reel in reels/reels.py and reels/podcast_shorts.py.
 
 Usage: python3 voice/make_reels.py /path/to/hi_IN-pratham-medium.onnx [reel-id ...]
 Writes public/voice/<id>.wav, src/generated/<id>.json and src/generated/index.js
@@ -11,7 +11,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'reels'))
-from reels import REELS  # noqa: E402
+from reels import REELS as _REELS  # noqa: E402
+from podcast_shorts import SHORTS  # noqa: E402
+
+REELS = _REELS + SHORTS
 
 MODEL = sys.argv[1]
 ONLY = set(sys.argv[2:])

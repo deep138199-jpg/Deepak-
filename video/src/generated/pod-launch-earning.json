@@ -1,0 +1,114 @@
+{
+ "id": "pod-launch-earning",
+ "title": "SCALE 4/4: Launch + Earning",
+ "duration": 14.935,
+ "sections": [
+  {
+   "label": "L + E",
+   "graphic": {
+    "kind": "title",
+    "kicker": "SCALE · STAGE 4 + 5",
+    "big": "*L* aur *E*",
+    "sub": "Launch · Earning"
+   },
+   "lines": [
+    {
+     "cap": "Aakhri do stage, *Launch* aur *Earning*.",
+     "start": 0.12,
+     "dur": 2.234
+    }
+   ],
+   "start": 0,
+   "end": 2.494
+  },
+  {
+   "label": "01 · launch",
+   "graphic": {
+    "kind": "checklist",
+    "title": "Launch (meri tip)",
+    "items": [
+     {
+      "text": "Chhota version · jaldi",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "10 logon se feedback",
+      "ok": true,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Perfect ka wait mat karo.",
+     "start": 2.634,
+     "dur": 1.337
+    },
+    {
+     "cap": "Chhota version, *10 logon* ko dikhao.",
+     "start": 4.051,
+     "dur": 2.305
+    }
+   ],
+   "start": 2.494,
+   "end": 6.496
+  },
+  {
+   "label": "02 · earning",
+   "graphic": {
+    "kind": "compare",
+    "right": {
+     "label": "Ek baar ka kaam",
+     "value": "Setup fee",
+     "ok": true
+    },
+    "left": {
+     "label": "Har mahine",
+     "value": "Retainer",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Earning ke do raaste,",
+     "start": 6.636,
+     "dur": 1.12
+    },
+    {
+     "cap": "ek baar ki *setup fee*,",
+     "start": 7.836,
+     "dur": 1.294
+    },
+    {
+     "cap": "ya har mahine ka *retainer*.",
+     "start": 9.21,
+     "dur": 1.417
+    }
+   ],
+   "start": 6.496,
+   "end": 10.766
+  },
+  {
+   "label": "save",
+   "graphic": {
+    "kind": "cta",
+    "mode": "save"
+   },
+   "lines": [
+    {
+     "cap": "Poori SCALE series *save* karo,",
+     "start": 10.906,
+     "dur": 1.643
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 12.629,
+     "dur": 0.806
+    }
+   ],
+   "start": 10.766,
+   "end": 14.935
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "pod-user-vs-builder",
+ "title": "Chatbot user vs agent builder",
+ "duration": 16.916,
+ "sections": [
+  {
+   "label": "kaun?",
+   "graphic": {
+    "kind": "title",
+    "kicker": "PODCAST · VAIBHAV SISINTY × RAJ SHAMANI",
+    "big": "User ya\n*builder*?",
+    "sub": "Paisa kiske paas jayega"
+   },
+   "lines": [
+    {
+     "cap": "AI ka paisa kiske paas jayega?",
+     "start": 0.12,
+     "dur": 1.477
+    }
+   ],
+   "start": 0,
+   "end": 1.737
+  },
+  {
+   "label": "01 · farak",
+   "graphic": {
+    "kind": "compare",
+    "right": {
+     "label": "Sirf chatbot",
+     "value": "Sawaal · jawab",
+     "ok": false
+    },
+    "left": {
+     "label": "Agent builder",
+     "value": "Kaam poora",
+     "ok": true
+    }
+   },
+   "lines": [
+    {
+     "cap": "Sirf *chatbot* use karne wale ke paas nahi.",
+     "start": 1.877,
+     "dur": 2.343
+    },
+    {
+     "cap": "Jo *agents* jodkar kaam poora karwata hai,",
+     "start": 4.3,
+     "dur": 2.207
+    },
+    {
+     "cap": "uske paas. Podcast ka *main point* yahi.",
+     "start": 6.587,
+     "dur": 2.378
+    }
+   ],
+   "start": 1.737,
+   "end": 9.105
+  },
+  {
+   "label": "02 · shuru",
+   "graphic": {
+    "kind": "chat",
+    "who": "Pehla step (meri tip)",
+    "text": "Apna ek kaam chuno jo har hafte 1 ghanta khata hai. Usko agent ko do.",
+    "note": "Ek kaam se shuru"
+   },
+   "lines": [
+    {
+     "cap": "Shuru kaise karo?",
+     "start": 9.245,
+     "dur": 0.91
+    },
+    {
+     "cap": "Apna *ek* weekly kaam agent ko do.",
+     "start": 10.234,
+     "dur": 2.27
+    }
+   ],
+   "start": 9.105,
+   "end": 12.644
+  },
+  {
+   "label": "comment",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "BUILDER"
+   },
+   "lines": [
+    {
+     "cap": "Aap kaun ho? *BUILDER* likho,",
+     "start": 12.784,
+     "dur": 1.757
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 14.621,
+     "dur": 0.795
+    }
+   ],
+   "start": 12.644,
+   "end": 16.916
+  }
+ ]
+}

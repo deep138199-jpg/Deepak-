@@ -1,0 +1,100 @@
+{
+ "id": "pod-first-agent",
+ "title": "Pehla agent: weekly report",
+ "duration": 15.183,
+ "sections": [
+  {
+   "label": "pehla agent",
+   "graphic": {
+    "kind": "title",
+    "kicker": "AI AGENTS",
+    "big": "Pehla agent,\n*aaj hi*",
+    "sub": "Weekly report agent"
+   },
+   "lines": [
+    {
+     "cap": "Pehla AI agent *aaj hi* banao.",
+     "start": 0.12,
+     "dur": 1.687
+    }
+   ],
+   "start": 0,
+   "end": 1.947
+  },
+  {
+   "label": "01 · prompt",
+   "graphic": {
+    "kind": "chat",
+    "who": "Agent ko prompt",
+    "text": "Har Monday: pichhle hafte ke views, sales aur leads padho. 5 line ki report do, aur 1 cheez batao jo is hafte badalni hai.",
+    "note": "Apna data source jodo"
+   },
+   "lines": [
+    {
+     "cap": "Har *Monday*, pichhle hafte ka data padhe,",
+     "start": 2.087,
+     "dur": 2.486
+    },
+    {
+     "cap": "*5 line* ki report de,",
+     "start": 4.654,
+     "dur": 1.309
+    },
+    {
+     "cap": "aur *ek* cheez bataye jo badalni hai.",
+     "start": 6.043,
+     "dur": 1.647
+    }
+   ],
+   "start": 1.947,
+   "end": 7.829
+  },
+  {
+   "label": "02 · kyun",
+   "graphic": {
+    "kind": "number",
+    "label": "REPORT KA TIME · example",
+    "from": "60 min",
+    "to": "5 min",
+    "badge": "HAR HAFTE",
+    "switchLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Ghante bhar ka kaam,",
+     "start": 7.969,
+     "dur": 1.039
+    },
+    {
+     "cap": "*paanch minute* me padh lo.",
+     "start": 9.088,
+     "dur": 1.229
+    }
+   ],
+   "start": 7.829,
+   "end": 10.457
+  },
+  {
+   "label": "share",
+   "graphic": {
+    "kind": "cta",
+    "mode": "share",
+    "word": "Business wala dost"
+   },
+   "lines": [
+    {
+     "cap": "Share karo us dost ko jiska *business* hai,",
+     "start": 10.597,
+     "dur": 2.203
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 12.881,
+     "dur": 0.802
+    }
+   ],
+   "start": 10.457,
+   "end": 15.183
+  }
+ ]
+}

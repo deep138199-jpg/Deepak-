@@ -1,0 +1,138 @@
+{
+ "id": "pod-scale",
+ "title": "SCALE framework",
+ "duration": 15.601,
+ "sections": [
+  {
+   "label": "framework",
+   "graphic": {
+    "kind": "title",
+    "kicker": "PODCAST · VAIBHAV SISINTY × RAJ SHAMANI",
+    "big": "*SCALE*\nframework",
+    "sub": "AI business ke 5 stage"
+   },
+   "lines": [
+    {
+     "cap": "AI business ke *5 stage*.",
+     "start": 0.12,
+     "dur": 1.516
+    },
+    {
+     "cap": "Naam hai *SCALE*.",
+     "start": 1.716,
+     "dur": 0.942
+    }
+   ],
+   "start": 0,
+   "end": 2.798
+  },
+  {
+   "label": "01 · stages",
+   "graphic": {
+    "kind": "checklist",
+    "title": "S · C · A · L · E",
+    "items": [
+     {
+      "text": "S · Setup",
+      "ok": true,
+      "line": 0
+     },
+     {
+      "text": "C · Creation",
+      "ok": true,
+      "line": 1
+     },
+     {
+      "text": "A · Automation",
+      "ok": true,
+      "line": 2
+     },
+     {
+      "text": "L · Launch",
+      "ok": true,
+      "line": 3
+     },
+     {
+      "text": "E · Earning",
+      "ok": true,
+      "line": 4
+     }
+    ]
+   },
+   "lines": [
+    {
+     "cap": "*S*, Setup.",
+     "start": 2.938,
+     "dur": 0.894
+    },
+    {
+     "cap": "*C*, Creation.",
+     "start": 3.912,
+     "dur": 1.035
+    },
+    {
+     "cap": "*A*, Automation.",
+     "start": 5.028,
+     "dur": 1.08
+    },
+    {
+     "cap": "*L*, Launch.",
+     "start": 6.187,
+     "dur": 1.077
+    },
+    {
+     "cap": "*E*, Earning.",
+     "start": 7.344,
+     "dur": 0.962
+    }
+   ],
+   "start": 2.798,
+   "end": 8.446
+  },
+  {
+   "label": "02 · point",
+   "graphic": {
+    "kind": "title",
+    "kicker": "POINT",
+    "big": "Har stage =\n*ek mauka*",
+    "sub": "Har stage pe service bik sakti hai"
+   },
+   "lines": [
+    {
+     "cap": "Har stage pe ek *gap* hai,",
+     "start": 8.586,
+     "dur": 1.455
+    },
+    {
+     "cap": "aur har gap ek *business*.",
+     "start": 10.121,
+     "dur": 1.286
+    }
+   ],
+   "start": 8.446,
+   "end": 11.548
+  },
+  {
+   "label": "series",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "SCALE"
+   },
+   "lines": [
+    {
+     "cap": "Har stage pe *alag short* aa raha hai.",
+     "start": 11.688,
+     "dur": 1.745
+    },
+    {
+     "cap": "*Follow* karo!",
+     "start": 13.512,
+     "dur": 0.589
+    }
+   ],
+   "start": 11.548,
+   "end": 15.601
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "pod-orchestration",
+ "title": "AI ka asli skill: orchestration",
+ "duration": 19.29,
+ "sections": [
+  {
+   "label": "sawaal",
+   "graphic": {
+    "kind": "title",
+    "kicker": "PODCAST · VAIBHAV SISINTY × RAJ SHAMANI",
+    "big": "Coding nahi,\n*orchestration*",
+    "sub": "AI ka asli skill"
+   },
+   "lines": [
+    {
+     "cap": "AI se paisa banane ke liye *coding* chahiye?",
+     "start": 0.12,
+     "dur": 2.11
+    },
+    {
+     "cap": "Vaibhav Sisinty kehte hain, *nahi*.",
+     "start": 2.31,
+     "dur": 2.14
+    }
+   ],
+   "start": 0,
+   "end": 4.59
+  },
+  {
+   "label": "01 · matlab",
+   "graphic": {
+    "kind": "cards",
+    "cards": [
+     {
+      "top": "AGENT 1",
+      "title": "Research"
+     },
+     {
+      "top": "AGENT 2",
+      "title": "Likhna"
+     },
+     {
+      "top": "AGENT 3",
+      "title": "Bhejna"
+     }
+    ],
+    "nextLine": 1
+   },
+   "lines": [
+    {
+     "cap": "Asli skill hai *orchestration*.",
+     "start": 4.73,
+     "dur": 1.65
+    },
+    {
+     "cap": "Alag alag *agents* ko ek kaam pe lagana,",
+     "start": 6.46,
+     "dur": 2.383
+    },
+    {
+     "cap": "shuru se *end* tak.",
+     "start": 8.923,
+     "dur": 1.0
+    }
+   ],
+   "start": 4.59,
+   "end": 10.063
+  },
+  {
+   "label": "02 · jaise",
+   "graphic": {
+    "kind": "title",
+    "kicker": "MISAAL",
+    "big": "Aap *conductor*,\nAI orchestra",
+    "sub": "Har agent ek instrument"
+   },
+   "lines": [
+    {
+     "cap": "Jaise orchestra ka *conductor*.",
+     "start": 10.203,
+     "dur": 1.683
+    },
+    {
+     "cap": "Khud koi instrument nahi bajata,",
+     "start": 11.966,
+     "dur": 1.899
+    },
+    {
+     "cap": "par *gaana* wahi banata hai.",
+     "start": 13.944,
+     "dur": 1.342
+    }
+   ],
+   "start": 10.063,
+   "end": 15.426
+  },
+  {
+   "label": "follow",
+   "graphic": {
+    "kind": "cta",
+    "mode": "comment",
+    "word": "AGENT"
+   },
+   "lines": [
+    {
+     "cap": "Comment me *AGENT* likho,",
+     "start": 15.566,
+     "dur": 1.318
+    },
+    {
+     "cap": "aur *follow* karo!",
+     "start": 16.964,
+     "dur": 0.826
+    }
+   ],
+   "start": 15.426,
+   "end": 19.29
+  }
+ ]
+}
