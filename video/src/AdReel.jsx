@@ -386,7 +386,7 @@ const Progress = ({ g, at }) => {
   return (
     <Pop at={0.1}>
       <Card style={{ padding: '50px 44px' }}>
-        <H size={44}>🚀 Views का सफ़र</H>
+        <H size={44}>{g.title ?? '🚀 Views का सफ़र'}</H>
         <div style={{ position: 'relative', height: 120, marginTop: 60 }}>
           <div style={{ position: 'absolute', top: 50, left: 20, right: 20, height: 10, borderRadius: 10, background: A.line }} />
           <div style={{ position: 'absolute', top: 50, left: 20, width: `calc(${k} * (100% - 40px))`, height: 10, borderRadius: 10, background: A.green }} />
@@ -405,8 +405,9 @@ const Progress = ({ g, at }) => {
           </div>
         </div>
         <div style={{ display: 'flex', gap: 16, marginTop: 30 }}>
-          <Tag color={A.green} bg={A.greenSoft} style={{ fontSize: 30, padding: '10px 22px' }}>✓ Google Ads</Tag>
-          <Tag color={A.green} bg={A.greenSoft} style={{ fontSize: 30, padding: '10px 22px' }}>✓ असली viewers</Tag>
+          {(g.tags ?? ['✓ Google Ads', '✓ असली viewers']).map((tg) => (
+            <Tag key={tg} color={A.green} bg={A.greenSoft} style={{ fontSize: 30, padding: '10px 22px' }}>{tg}</Tag>
+          ))}
         </div>
       </Card>
     </Pop>
@@ -558,7 +559,46 @@ const Calendar = ({ g, at }) => {
   );
 };
 
-const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, checklist: Checklist, who: Who, alert: Alert, compare: Compare, ad: AdMock, bill: Bill, progress: Progress, cta: Cta, news: News, tv: TV, calendar: Calendar };
+const Chart = ({ g, at }) => {
+  const { t } = useSec();
+  const hi = at(g.hiLine ?? 1, 0.2);
+  return (
+    <div style={{ position: 'relative' }}>
+      <Pop at={0.1}>
+        <Card style={{ padding: '44px 40px' }}>
+          <H size={40}>📊 {g.title}</H>
+          <Small style={{ fontSize: 28, marginTop: 6 }}>{g.sub}</Small>
+          <div style={{ marginTop: 24 }}>
+            {g.rows.map(([rank, name, meta, val], i) => {
+              const on = i === g.highlight && t > hi;
+              return (
+                <Pop key={i} at={0.4 + i * 0.3} from={24}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 22, padding: '24px 22px', marginTop: 14, borderRadius: 22, background: on ? A.redSoft : '#F6F5F1', border: `3px solid ${on ? A.red : 'transparent'}`, transform: `scale(${on ? 1.03 : 1})` }}>
+                    <div style={{ width: 84, height: 84, flex: 'none', borderRadius: 20, background: on ? A.red : A.ink, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.sans, fontWeight: 800, fontSize: 32 }}>{rank}</div>
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div style={isLatin(name) ? { fontFamily: F.serif, fontStyle: 'italic', fontSize: 62, color: on ? A.red : A.ink, lineHeight: 1.1 } : { fontFamily: F.hind, fontWeight: 700, fontSize: 50, color: on ? A.red : A.ink }}>{name}</div>
+                      <Small style={{ fontSize: 28 }}>{meta}</Small>
+                    </div>
+                    <H size={38} style={{ whiteSpace: 'nowrap' }}>{val}</H>
+                  </div>
+                </Pop>
+              );
+            })}
+          </div>
+        </Card>
+      </Pop>
+      {g.badge && (
+        <div style={{ position: 'absolute', top: -30, right: -6 }}>
+          <Pop at={hi + 0.2} from={-30}>
+            <div style={{ transform: 'rotate(5deg)', background: A.red, color: 'white', fontFamily: F.hind, fontWeight: 700, fontSize: 36, padding: '12px 26px', borderRadius: 16, boxShadow: '0 20px 40px -16px rgba(229,35,46,0.6)' }}>{g.badge}</div>
+          </Pop>
+        </div>
+      )}
+    </div>
+  );
+};
+
+const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, checklist: Checklist, who: Who, alert: Alert, compare: Compare, ad: AdMock, bill: Bill, progress: Progress, cta: Cta, news: News, tv: TV, calendar: Calendar, chart: Chart };
 
 // ---------- captions ----------
 // *x* = red accent (Latin -> italic serif), _x_ = red + hand-drawn underline. Future words stay light grey.

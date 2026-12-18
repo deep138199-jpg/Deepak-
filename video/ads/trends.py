@@ -161,3 +161,113 @@ TRENDS = [
         ],
     },
 ]
+
+# ── Batch 2 (researched 18 Dec 2026) ──────────────────────────────
+# - Spotify Wrapped 2026 India, 'Bairan' (Haryanvi) at No. 1: https://www.businesstoday.in/trending/entertainment/story/spotify-wrapped-2026-arijit-singh-retains-no-1-spot-bairan-tops-indias-most-streamed-songs-571392-2026-12-04
+#   and https://www.campaignindia.in/article/spotify-wrapped-2026-shows-how-regional-rhythms-independent-creators-upended-india-s-streaming-charts/4y9zzq8eshy7d7e0465kg51swv
+# - 'Lehanga' ~1.89B views (tracker, 16 Nov 2026): https://trendingpunjabi.com/most-viewed-punjabi-songs-2026
+# - Karan Aujla most-streamed Punjabi artist on Spotify India, 3rd year (single source): https://punjabimania.com/post/karan-aujla-emerges-as-most-streamed-punjabi-artist-on-spotify-india-for-third-consecutive-year
+MAP_PB_HR = {'kind': 'map', 'title': 'Target location', 'region': 'Punjab · Haryana',
+             'cities': ['Ludhiana', 'Amritsar', 'Jalandhar', 'Patiala', 'Rohtak', 'Hisar', 'Karnal', 'Panipat']}
+
+TRENDS += [
+    {
+        'id': 'trend-bairan',
+        'title': 'Spotify Wrapped 2026 regional win',
+        'sections': [
+            {'label': 'Wrapped 2026', 'graphic': {'kind': 'chart', 'title': 'Spotify Wrapped 2026 · India', 'sub': 'सबसे ज़्यादा streamed गाना', 'rows': [['#1', 'Bairan', 'Banjaare · Haryanvi', '🏆']], 'highlight': 0, 'hiLine': 1, 'badge': 'पहली बार Haryanvi #1'},
+             'lines': [
+                 ('Spotify Wrapped 2026 में *बड़ा उलटफेर*!', 'स्पॉटिफ़ाई रैप्ड दो हज़ार छब्बीस में बड़ा उलटफेर!'),
+                 ('India का नंबर 1 गाना, Haryanvi _Bairan_!', 'इंडिया का नंबर वन गाना, हरियाणवी बैरन!'),
+             ]},
+            {'label': 'मतलब', 'graphic': {'kind': 'think', 'icon': '🌾', 'text': 'Regional गाना *जीत* गया'},
+             'lines': [
+                 ('पहली बार किसी *Haryanvi* गाने ने Bollywood को पीछे छोड़ा।', 'पहली बार किसी हरियाणवी गाने ने बॉलीवुड को पीछे छोड़ा।'),
+                 ('यानी _regional_ और independent artists का ज़माना है।', 'यानी रीजनल और इंडिपेंडेंट आर्टिस्ट्स का ज़माना है।'),
+             ]},
+            {'label': 'State targeting', 'graphic': MAP_PB_HR,
+             'lines': [
+                 ('आपका गाना Punjabi हो या *Haryanvi*,', 'आपका गाना पंजाबी हो या हरियाणवी,'),
+                 ('*State display* ads से, गाना पहुँचे _उसी state_ के लोगों तक।', 'स्टेट डिस्प्ले ऐड्स से, गाना पहुँचे, उसी स्टेट के लोगों तक।'),
+             ]},
+            {'label': 'हल', 'graphic': PRICE, 'lines': PRICE_LINES},
+            CTA,
+        ],
+    },
+    {
+        'id': 'trend-lehanga',
+        'title': 'Biggest Punjabi song started at zero',
+        'sections': [
+            {'label': 'सबसे बड़ा', 'graphic': {'kind': 'chart', 'title': 'सबसे ज़्यादा देखा गया Punjabi गाना', 'sub': 'YouTube · all time · एक tracker के मुताबिक', 'rows': [['#1', 'Lehanga', 'Jass Manak', '189 करोड़+']], 'highlight': 0, 'hiLine': 1, 'badge': '🔥 All time #1'},
+             'lines': [
+                 ('YouTube का *सबसे बड़ा* Punjabi गाना?', 'यूट्यूब का सबसे बड़ा पंजाबी गाना?'),
+                 ('_Lehanga_, करीब 189 करोड़ views!', 'लहंगा, करीब एक सौ नवासी करोड़ व्यूज़!'),
+             ]},
+            {'label': 'सच', 'graphic': {'kind': 'progress', 'title': '🚀 हर गाने का सफ़र', 'from': '0', 'to': '189 करोड़', 'left': 'Day 1', 'right': 'आज', 'line': 0, 'tags': []},
+             'lines': [
+                 ('पर हर बड़ा गाना, *zero* से शुरू होता है।', 'पर हर बड़ा गाना, ज़ीरो से शुरू होता है।'),
+                 ('पहले _सही लोगों_ तक पहुँचना ज़रूरी है।', 'पहले सही लोगों तक पहुँचना ज़रूरी है।'),
+             ]},
+            {'label': 'पहला कदम', 'graphic': PRICE, 'lines': PRICE_LINES},
+            TYPES,
+            CTA,
+        ],
+    },
+    {
+        'id': 'trend-lohri',
+        'title': 'Lohri and wedding season release',
+        'sections': [
+            {'label': 'लोहड़ी', 'graphic': {'kind': 'think', 'icon': '🔥', 'text': 'लोहड़ी *2027*'},
+             'lines': [
+                 ('*लोहड़ी* आने वाली है!', 'लोहड़ी आने वाली है!'),
+                 ('और साथ में _शादियों_ का season।', 'और साथ में शादियों का सीज़न।'),
+             ]},
+            {'label': 'मौका', 'graphic': {'kind': 'tips', 'items': [
+                {'icon': '🔥', 'title': 'लोहड़ी के गाने', 'sub': 'हर घर में music'},
+                {'icon': '💃', 'title': 'शादी के गाने', 'sub': 'DJ की नई playlist'},
+                {'icon': '🎶', 'title': 'नए साल का mood', 'sub': 'लोग नए गाने ढूंढ रहे'},
+            ]},
+             'lines': [
+                 ('हर कोई नए *गाने* सुनना चाहता है,', 'हर कोई, नए गाने सुनना चाहता है,'),
+                 ('DJ नई _playlist_ बना रहे हैं,', 'डीजे नई प्लेलिस्ट बना रहे हैं,'),
+                 ('यही है गाना release करने का *सही समय*।', 'यही है गाना रिलीज़ करने का सही समय।'),
+             ]},
+            {'label': 'Plan', 'graphic': {'kind': 'checklist', 'title': 'लोहड़ी plan', 'tag': 'त्योहार से पहले', 'items': ['गाना release करो', 'Link हमें भेजो', 'Punjab targeting', 'Campaign live'], 'button': 'त्योहार से पहले views'},
+             'lines': [
+                 ('त्योहार से *पहले* गाना release करो,', 'त्योहार से पहले गाना रिलीज़ करो,'),
+                 ('हमें *link* भेजो,', 'हमें लिंक भेजो,'),
+                 ('और _Punjab_ में campaign live।', 'और पंजाब में कैंपेन लाइव।'),
+             ]},
+            {'label': 'कीमत', 'graphic': PRICE, 'lines': PRICE_LINES},
+            {**CTA, 'graphic': {**CTA['graphic'], 'top': '🔥 लोहड़ी से पहले campaign शुरू करो'}},
+        ],
+    },
+    {
+        'id': 'trend-aujla',
+        'title': 'Karan Aujla third year on top',
+        'sections': [
+            {'label': 'Spotify India', 'graphic': {'kind': 'chart', 'title': 'Spotify India 2026', 'sub': 'रिपोर्ट्स के मुताबिक', 'rows': [['#1', 'Karan Aujla', 'सबसे ज़्यादा streamed Punjabi artist', '3rd साल']], 'highlight': 0, 'hiLine': 1, 'badge': '👑 लगातार 3 साल'},
+             'lines': [
+                 ('रिपोर्ट्स के मुताबिक, *Karan Aujla* लगातार तीसरे साल,', 'रिपोर्ट्स के मुताबिक, करण औजला लगातार तीसरे साल,'),
+                 ('Spotify India पे सबसे ज़्यादा सुने गए _Punjabi artist_।', 'स्पॉटिफ़ाई इंडिया पे, सबसे ज़्यादा सुने गए पंजाबी आर्टिस्ट।'),
+             ]},
+            {'label': 'सीख', 'graphic': {'kind': 'tips', 'items': [
+                {'icon': '🎵', 'title': 'लगातार गाने', 'sub': 'Audience को याद रहो'},
+                {'icon': '🎯', 'title': 'सही audience', 'sub': 'जो आपका genre सुनते हैं'},
+                {'icon': '📣', 'title': 'दमदार promotion', 'sub': 'हर release के साथ'},
+            ]},
+             'lines': [
+                 ('सीख? लगातार *गाने*,', 'सीख? लगातार गाने,'),
+                 ('सही *लोगों* तक पहुँच,', 'सही लोगों तक पहुँच,'),
+                 ('और दमदार _promotion_।', 'और दमदार प्रमोशन।'),
+             ]},
+            {'label': 'आपकी बारी', 'graphic': {'kind': 'think', 'icon': '🎤', 'text': 'आपकी *बारी*'},
+             'lines': [
+                 ('बड़े label का *budget* नहीं?', 'बड़े लेबल का बजट नहीं?'),
+                 ('कोई बात नहीं, _promotion_ अब सस्ता है।', 'कोई बात नहीं, प्रमोशन अब सस्ता है।'),
+             ]},
+            {'label': 'कीमत', 'graphic': PRICE, 'lines': PRICE_LINES},
+            CTA,
+        ],
+    },
+]
