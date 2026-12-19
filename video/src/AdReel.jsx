@@ -237,7 +237,7 @@ const Checklist = ({ g, at, lines }) => {
     <Pop at={0.1}>
       <Card>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-          <Brand size={36} />
+          {g.heading ? <H size={44}>{g.heading}</H> : <Brand size={36} />}
           <Tag>{g.title}</Tag>
         </div>
         <Small style={{ marginTop: 10 }}>{g.tag}</Small>
@@ -598,7 +598,20 @@ const Chart = ({ g, at }) => {
   );
 };
 
-const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, checklist: Checklist, who: Who, alert: Alert, compare: Compare, ad: AdMock, bill: Bill, progress: Progress, cta: Cta, news: News, tv: TV, calendar: Calendar, chart: Chart };
+const LogoG = ({ g }) => {
+  const { t } = useSec();
+  const k = easeOut(interpolate(t, [0.1, 0.9], [0, 1], clamp));
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: 150 }}>
+      <div style={{ opacity: k, transform: `scale(${0.85 + 0.15 * k})` }}>
+        <Brand size={86} />
+      </div>
+      <div style={{ width: `${70 * k}%`, height: 8, borderRadius: 8, background: A.red, marginTop: 34 }} />
+    </div>
+  );
+};
+
+const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, checklist: Checklist, who: Who, alert: Alert, compare: Compare, ad: AdMock, bill: Bill, progress: Progress, cta: Cta, news: News, tv: TV, calendar: Calendar, chart: Chart, logo: LogoG };
 
 // ---------- captions ----------
 // *x* = red accent (Latin -> italic serif), _x_ = red + hand-drawn underline. Future words stay light grey.
@@ -751,15 +764,15 @@ const Timeline = ({ ad }) => {
   );
 };
 
-const Header = () => {
+const Header = ({ plain }) => {
   const { t } = useSec();
   return (
     <div style={{ position: 'absolute', top: 70, left: 56, right: 56, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
       <Brand size={42} />
-      <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: A.ink, color: 'white', padding: '14px 26px', borderRadius: 40, fontFamily: F.sans, fontWeight: 700, fontSize: 28 }}>
+      {!plain && <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: A.ink, color: 'white', padding: '14px 26px', borderRadius: 40, fontFamily: F.sans, fontWeight: 700, fontSize: 28 }}>
         <div style={{ width: 14, height: 14, borderRadius: 14, background: '#25D366', opacity: 0.6 + 0.4 * Math.sin(t * 4) }} />
         {A.phone}
-      </div>
+      </div>}
     </div>
   );
 };
@@ -776,7 +789,7 @@ export const AdReel = ({ ad }) => {
           <SectionView sec={{ ...sec, start: 0, end: sec.end - sec.start, lines: sec.lines.map((l) => ({ ...l, start: l.start - sec.start })) }} />
         </Sequence>
       ))}
-      <Header />
+      <Header plain={ad.plain} />
       <Caption lines={lines} />
       <StepPill ad={ad} />
       <Timeline ad={ad} />

@@ -416,3 +416,104 @@ TRENDS += [
         ],
     },
 ]
+
+# ── News series (researched 19 Dec 2026) ──────────────────────────────
+# Plain news reels: only the logo, no price, phone or offer.
+# - Instagram AI label rule from 2 Dec 2026 (secondary): https://postd.ai/blog/news/instagram-new-features-december-2026
+# - YouTube $20 payment threshold test, USA/India/Indonesia (secondary): https://socialbee.com/blog/youtube-updates/
+# - YouTube video channel banners, 15 Dec 2026: https://www.storyboard18.com/advertising/youtube-rolls-out-looping-video-banners-for-channel-pages-ws-l-116866.htm
+#   and https://www.buzzincontent.com/news/youtube-upgrades-channel-banners-with-looping-videos-on-mobile-and-desktop-12913445
+OUTRO = {'label': 'Follow', 'graphic': {'kind': 'logo'},
+         'lines': [('ऐसी ही *updates* के लिए, _follow_ करो।', 'ऐसी ही अपडेट्स के लिए, फ़ॉलो करो।')]}
+
+NEWS = [
+    {
+        'id': 'news-ai-label',
+        'plain': True,
+        'title': 'Instagram AI label rule',
+        'sections': [
+            {'label': 'नया rule', 'graphic': {'kind': 'news', 'source': 'Instagram', 'date': '2 Dec 2026', 'headline': 'AI content पे\n*label ज़रूरी*', 'sub': 'रिपोर्ट्स के मुताबिक', 'stamp': '🔥 NEWS', 'stampLine': 1},
+             'lines': [
+                 ('Instagram पे *नया rule*!', 'इंस्टाग्राम पे नया रूल!'),
+                 ('असली जैसा दिखने वाला _AI content_, अब label के साथ।', 'असली जैसा दिखने वाला, ए आई कंटेंट, अब लेबल के साथ।'),
+             ]},
+            {'label': 'किस पे', 'graphic': {'kind': 'checklist', 'heading': '🏷️ किस पे label?', 'title': 'Instagram', 'tag': 'उदाहरण', 'items': ['असली जैसी AI photo', 'असली जैसा AI video', 'AI से बदली आवाज़ या चेहरा'], 'button': 'जो असली लगे, उस पे label'},
+             'lines': [
+                 ('जैसे, असली जैसी दिखने वाली *AI photo*,', 'जैसे, असली जैसी दिखने वाली, ए आई फ़ोटो,'),
+                 ('AI से बना _realistic video_,', 'ए आई से बना, रियलिस्टिक वीडियो,'),
+                 ('या AI से बदली *आवाज़* या चेहरा।', 'या ए आई से बदली आवाज़, या चेहरा।'),
+             ]},
+            {'label': 'असर', 'graphic': {'kind': 'compare',
+                                        'left': {'label': 'Label नहीं', 'items': ['नए लोगों को नहीं दिखेगा', 'Reach कम', 'सिर्फ़ followers तक'], 'ok': False},
+                                        'right': {'label': 'Label लगाया', 'items': ['Rule के अंदर', 'Reach सुरक्षित', 'भरोसा बना रहे'], 'ok': True}},
+             'lines': [
+                 ('रिपोर्ट्स के मुताबिक, label नहीं लगाया, तो *नए लोगों* को recommend नहीं होगा।', 'रिपोर्ट्स के मुताबिक, लेबल नहीं लगाया, तो नए लोगों को रिकमेंड नहीं होगा।'),
+                 ('यानी reach, _सिर्फ़ followers_ तक।', 'यानी रीच, सिर्फ़ फ़ॉलोअर्स तक।'),
+             ]},
+            {'label': 'क्या करें', 'graphic': {'kind': 'think', 'icon': '🏷️', 'text': '*Label* ज़रूरी'},
+             'lines': [
+                 ('तो AI से बना content डालो, तो *label* ज़रूर लगाओ।', 'तो ए आई से बना कंटेंट डालो, तो लेबल ज़रूर लगाओ।'),
+                 ('Label लगाओ, _reach बचाओ_।', 'लेबल लगाओ, रीच बचाओ।'),
+             ]},
+            OUTRO,
+        ],
+    },
+    {
+        'id': 'news-yt-payout',
+        'plain': True,
+        'title': 'YouTube 20 dollar payout test',
+        'sections': [
+            {'label': 'खबर', 'graphic': {'kind': 'news', 'source': 'YouTube', 'date': 'Dec 2026', 'headline': 'Payment सीमा\n*$100 → $20*', 'sub': 'Test · कुछ creators · रिपोर्ट्स के मुताबिक', 'stamp': '💰 NEWS', 'stampLine': 1},
+             'lines': [
+                 ('YouTube creators के लिए *अच्छी खबर*!', 'यूट्यूब क्रिएटर्स के लिए, अच्छी ख़बर!'),
+                 ('रिपोर्ट्स के मुताबिक, India में कुछ creators के लिए,', 'रिपोर्ट्स के मुताबिक, इंडिया में कुछ क्रिएटर्स के लिए,'),
+                 ('payment की सीमा, _100 डॉलर से 20 डॉलर_ करने का test चल रहा है।', 'पेमेंट की सीमा, सौ डॉलर से बीस डॉलर करने का टेस्ट चल रहा है।'),
+             ]},
+            {'label': 'फ़र्क', 'graphic': {'kind': 'compare',
+                                          'left': {'label': 'पहले', 'items': ['$100 पूरे होने तक रुको', 'छोटे channels को महीनों लगते', 'कमाई अटकी रहती'], 'ok': False},
+                                          'right': {'label': 'Test में', 'items': ['सिर्फ़ $20 पे payment', 'कमाई जल्दी हाथ में', 'छोटे creators को फ़ायदा'], 'ok': True}},
+             'lines': [
+                 ('पहले, सौ डॉलर पूरे होने तक *इंतज़ार*।', 'पहले, सौ डॉलर पूरे होने तक इंतज़ार।'),
+                 ('छोटे channels को इसमें _महीनों_ लग जाते थे।', 'छोटे चैनल्स को इसमें, महीनों लग जाते थे।'),
+                 ('अब test में, बीस डॉलर पे ही *payment*।', 'अब टेस्ट में, बीस डॉलर पे ही पेमेंट।'),
+             ]},
+            {'label': 'ध्यान दें', 'graphic': {'kind': 'think', 'icon': '🧪', 'text': 'अभी सिर्फ़ *test*'},
+             'lines': [
+                 ('पर ध्यान रहे, ये अभी *test* है,', 'पर ध्यान रहे, ये अभी टेस्ट है,'),
+                 ('_सबके लिए_ नहीं।', 'सबके लिए नहीं।'),
+                 ('अपना YouTube Studio *check* करते रहो।', 'अपना यूट्यूब स्टूडियो, चेक करते रहो।'),
+             ]},
+            OUTRO,
+        ],
+    },
+    {
+        'id': 'news-yt-banner',
+        'plain': True,
+        'title': 'YouTube video channel banners',
+        'sections': [
+            {'label': 'नया feature', 'graphic': {'kind': 'news', 'source': 'YouTube', 'date': '15 Dec 2026', 'headline': 'Channel banner अब\n*video* में', 'sub': 'Mobile और desktop पे rollout', 'stamp': '🎬 NEW', 'stampLine': 1},
+             'lines': [
+                 ('YouTube channel का banner, अब *video* बन सकता है!', 'यूट्यूब चैनल का बैनर, अब वीडियो बन सकता है!'),
+                 ('YouTube के CEO _Neal Mohan_ ने इसका ऐलान किया।', 'यूट्यूब के सी ई ओ, नील मोहन ने इसका ऐलान किया।'),
+             ]},
+            {'label': 'कैसे', 'graphic': {'kind': 'checklist', 'heading': '🎬 Video banner', 'title': 'YouTube', 'tag': 'कैसे काम करता है', 'items': ['Horizontal video से clip', 'बिना आवाज़ के', 'Loop में चलता है', 'Mobile और desktop'], 'button': 'धीरे-धीरे सबके लिए'},
+             'lines': [
+                 ('आपकी किसी *horizontal video* से एक clip,', 'आपकी किसी हॉरिज़ॉन्टल वीडियो से, एक क्लिप,'),
+                 ('बिना आवाज़ के, _loop_ में चलेगी,', 'बिना आवाज़ के, लूप में चलेगी,'),
+                 ('*mobile* और desktop, दोनों पे।', 'मोबाइल और डेस्कटॉप, दोनों पे।'),
+             ]},
+            {'label': 'Tips', 'graphic': {'kind': 'tips', 'step': 'Tip', 'items': [
+                {'icon': '⭐', 'title': 'सबसे अच्छा moment', 'sub': 'जो सबसे ज़्यादा पसंद आया'},
+                {'icon': '🪪', 'title': 'Channel की पहचान', 'sub': 'देखते ही समझ आए'},
+                {'icon': '✂️', 'title': 'छोटी, साफ़ clip', 'sub': 'बिना text के भी समझ आए'},
+            ]},
+             'lines': [
+                 ('Tip: अपने *सबसे अच्छे* moment की clip लगाओ,', 'टिप: अपने सबसे अच्छे मोमेंट की क्लिप लगाओ,'),
+                 ('ताकि नया visitor, _पहली नज़र_ में समझ जाए,', 'ताकि नया विज़िटर, पहली नज़र में समझ जाए,'),
+                 ('कि आपका channel *किस बारे* में है।', 'कि आपका चैनल, किस बारे में है।'),
+             ]},
+            OUTRO,
+        ],
+    },
+]
+TRENDS += NEWS

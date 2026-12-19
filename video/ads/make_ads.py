@@ -146,7 +146,7 @@ def build(ad):
                 bed[i0:i0 + len(seg)] += seg * 0.2
     write_wav(MUSIC / f'{aid}-bed.wav', (np.clip(bed, -0.98, 0.98) * 32767).astype(np.int16), SR)
 
-    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections}
+    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain'))}
     (GEN / f'{aid}.json').write_text(json.dumps(data, ensure_ascii=False))
     avg = sum(r[0] for r in report) / len(report)
     print(f'{aid}: {total:.1f}s · avg Whisper CER {avg * 100:.0f}%')
