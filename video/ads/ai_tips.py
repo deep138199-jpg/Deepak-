@@ -119,3 +119,96 @@ AI_TIPS = [
         ],
     },
 ]
+
+AI_TIPS += [
+    {
+        'id': 'ai-thumbnail',
+        'style': 'dark', 'theme': 'light', 'plain': True,
+        'title': 'AI thumbnail tips',
+        'sections': [
+            {'label': 'Hook', 'graphic': {'kind': 'hook', 'icon': '🖼️', 'big': 'Thumbnail पे\n*click* नहीं आते?', 'sub': 'AI से 3 tips', 'subLine': 1},
+             'lines': [
+                 ('Thumbnail पे *click* नहीं आते?', 'थंबनेल पे क्लिक नहीं आते?'),
+                 ('AI से ये _3 tips_ आज़माओ।', 'ए आई से ये तीन टिप्स आज़माओ।'),
+             ]},
+            {'label': 'Tip 1', 'graphic': {'kind': 'prompt', 'label': 'TIP 01 · AI से ideas', 'text': 'मेरी video का title है: "पहली बार गाँव में shoot"। इसके लिए 5 thumbnail ideas दो, 4 शब्द से कम text के साथ।', 'typeLine': 0, 'typeEnd': 1, 'reply': '✅ 5 thumbnail ideas ready', 'replyLine': 2},
+             'lines': [
+                 ('पहला: AI से *5 thumbnail ideas* लो,', 'पहला: ए आई से पाँच थंबनेल आइडियाज़ लो,'),
+                 ('बोलो, _चार शब्द_ से कम text के साथ।', 'बोलो, चार शब्द से कम टेक्स्ट के साथ।'),
+                 ('फिर जो सबसे अलग लगे, *वो चुनो*।', 'फिर जो सबसे अलग लगे, वो चुनो।'),
+             ]},
+            {'label': 'Tip 2', 'graphic': {'kind': 'tip', 'n': 2, 'icon': '😮', 'title': 'बड़ा *चेहरा*, कम text', 'sub': 'Phone पे thumbnail छोटा दिखता है: 3-4 शब्द काफ़ी', 'subLine': 1},
+             'lines': [
+                 ('दूसरा: बड़ा *चेहरा*, और कम text।', 'दूसरा: बड़ा चेहरा, और कम टेक्स्ट।'),
+                 ('क्योंकि लोग _phone_ पे देखते हैं, जहाँ thumbnail छोटा दिखता है।', 'क्योंकि लोग फ़ोन पे देखते हैं, जहाँ थंबनेल छोटा दिखता है।'),
+             ]},
+            {'label': 'Tip 3', 'graphic': {'kind': 'flow', 'center': ['🎬', '1 Video'], 'items': [['1️⃣', 'Version 1'], ['2️⃣', 'Version 2'], ['3️⃣', 'Version 3']], 'itemLines': [0, 0, 1]},
+             'lines': [
+                 ('तीसरा: YouTube पे, एक video के *3 thumbnails* test करो,', 'तीसरा: यूट्यूब पे, एक वीडियो के तीन थंबनेल्स टेस्ट करो,'),
+                 ('और देखो, कौन सा _ज़्यादा_ चलता है।', 'और देखो, कौन सा ज़्यादा चलता है।'),
+             ]},
+            OUTRO,
+        ],
+    },
+    {
+        'id': 'ai-hooks',
+        'style': 'dark', 'theme': 'light', 'plain': True,
+        'title': 'AI se reel hooks',
+        'sections': [
+            {'label': 'Hook', 'graphic': {'kind': 'hook', 'icon': '⏱️', 'big': 'पहले *3 सेकंड*\nमें पकड़ो', 'sub': 'Hook = पहली line', 'subLine': 1},
+             'lines': [
+                 ('Reel के पहले *3 सेकंड*, सबसे ज़रूरी।', 'रील के पहले तीन सेकंड, सबसे ज़रूरी।'),
+                 ('यहीं लोग _scroll_ करते हैं, या रुकते हैं।', 'यहीं लोग स्क्रॉल करते हैं, या रुकते हैं।'),
+             ]},
+            {'label': 'Prompt', 'graphic': {'kind': 'prompt', 'label': 'AI से hooks लो', 'text': 'मेरी reel का topic है: गाँव का देसी खाना। इसके लिए 10 hooks दो, हर hook 8 शब्द से छोटा।', 'typeLine': 0, 'typeEnd': 1, 'reply': '✅ 10 hooks ready', 'replyLine': 2},
+             'lines': [
+                 ('AI को topic बताओ, और *10 hooks* माँगो,', 'ए आई को टॉपिक बताओ, और दस हुक्स माँगो,'),
+                 ('हर hook, _आठ शब्द_ से छोटा।', 'हर हुक, आठ शब्द से छोटा।'),
+                 ('बस मिनटों में, *10 hooks* तैयार!', 'बस मिनटों में, दस हुक्स तैयार!'),
+             ]},
+            {'label': '4 तरह', 'graphic': {'kind': 'formula', 'title': '4 तरह के *hooks*', 'items': [['सवाल', '“क्या आप जानते हो…?”'], ['Shock', 'चौंकाने वाली बात'], ['वादा', '“अंत तक देखो…”'], ['Story', '“कल मेरे साथ…”']], 'itemLines': [0, 1, 2, 3]},
+             'lines': [
+                 ('चार तरह के hooks: *सवाल*,', 'चार तरह के हुक्स: सवाल,'),
+                 ('चौंकाने वाली _बात_,', 'चौंकाने वाली बात,'),
+                 ('कोई *वादा*,', 'कोई वादा,'),
+                 ('या छोटी सी _story_।', 'या छोटी सी स्टोरी।'),
+             ]},
+            {'label': 'Pro tip', 'graphic': {'kind': 'tip', 'n': 9, 'big': '★', 'tag': 'PRO TIP', 'icon': '🎯', 'title': 'Hook *सच्चा* रखो', 'sub': 'जो वादा करो, वो reel में दिखाओ', 'subLine': 1},
+             'lines': [
+                 ('Pro tip: hook *सच्चा* रखो,', 'प्रो टिप: हुक सच्चा रखो,'),
+                 ('जो वादा करो, वो _reel_ में दिखाओ।', 'जो वादा करो, वो रील में दिखाओ।'),
+             ]},
+            OUTRO,
+        ],
+    },
+    {
+        'id': 'ai-mistakes',
+        'style': 'dark', 'theme': 'light', 'plain': True,
+        'title': 'AI use karte 3 galtiyan',
+        'sections': [
+            {'label': 'Hook', 'graphic': {'kind': 'hook', 'icon': '🚫', 'big': 'AI use करते वक्त\n*3 गलतियाँ*'},
+             'lines': [('AI use करते वक्त, ये *3 गलतियाँ* मत करना!', 'ए आई यूज़ करते वक़्त, ये तीन ग़लतियाँ मत करना!')]},
+            {'label': 'गलती 1', 'graphic': {'kind': 'tip', 'n': 1, 'tag': 'गलती 01', 'icon': '📋', 'title': 'सीधा *copy-paste*', 'sub': 'AI का लिखा, अपने अंदाज़ में बदलो', 'subLine': 1},
+             'lines': [
+                 ('पहली गलती: सीधा *copy-paste*।', 'पहली ग़लती: सीधा कॉपी पेस्ट।'),
+                 ('सबका content एक जैसा लगेगा, _अपना अंदाज़_ डालो।', 'सबका कंटेंट एक जैसा लगेगा, अपना अंदाज़ डालो।'),
+             ]},
+            {'label': 'गलती 2', 'graphic': {'kind': 'tip', 'n': 2, 'tag': 'गलती 02', 'icon': '🔍', 'title': 'Facts *check* नहीं करना', 'sub': 'AI कभी-कभी गलत जानकारी भी दे देता है', 'subLine': 1},
+             'lines': [
+                 ('दूसरी गलती: facts *check* नहीं करना।', 'दूसरी ग़लती: फ़ैक्ट्स चेक नहीं करना।'),
+                 ('AI कभी-कभी, _गलत_ जानकारी भी दे देता है।', 'ए आई कभी-कभी, ग़लत जानकारी भी दे देता है।'),
+             ]},
+            {'label': 'गलती 3', 'graphic': {'kind': 'warn', 'title': '*Private* जानकारी डालना', 'text': 'Password, OTP, bank details: कभी नहीं', 'textLine': 1, 'line': 0},
+             'lines': [
+                 ('तीसरी और सबसे बड़ी गलती: *private* जानकारी डालना।', 'तीसरी और सबसे बड़ी ग़लती: प्राइवेट जानकारी डालना।'),
+                 ('Password, _OTP_, bank details, कभी भी नहीं!', 'पासवर्ड, ओ टी पी, बैंक डिटेल्स, कभी भी नहीं!'),
+             ]},
+            {'label': 'याद रखो', 'graphic': {'kind': 'list', 'title': 'याद *रखो*', 'items': [['✍️', 'अपना अंदाज़'], ['🔍', 'Facts check'], ['🔒', 'Private बातें private']], 'itemLines': [0, 0, 1]},
+             'lines': [
+                 ('तो याद रखो: अपना *अंदाज़*, facts _check_,', 'तो याद रखो: अपना अंदाज़, फ़ैक्ट्स चेक,'),
+                 ('और private बातें, *private*।', 'और प्राइवेट बातें, प्राइवेट।'),
+             ]},
+            OUTRO,
+        ],
+    },
+]

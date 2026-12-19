@@ -49,3 +49,49 @@ STEP 2: AI को दो और लिखो: "इससे 5 short ideas, 3 cap
 
 #AITricks #ContentRepurposing #YouTubeShorts #AITips #CreatorTips #SocialPartnerDigital
 ```
+
+## ai-thumbnail: Thumbnail पे click नहीं आते? AI से 3 tips
+```
+Thumbnail पे click नहीं आते? 🖼️ AI से ये 3 tips आज़माओ 👇
+
+1️⃣ AI से 5 thumbnail ideas लो (4 शब्द से कम text के साथ), जो सबसे अलग लगे वो चुनो
+2️⃣ बड़ा चेहरा, कम text: phone पे thumbnail छोटा दिखता है 😮
+3️⃣ YouTube Studio में एक video के 3 thumbnails test करो, देखो कौन सा ज़्यादा चलता है 📊
+
+📌 Save करो! ऐसी ही AI tips के लिए follow करो 🔔
+
+#YouTubeThumbnail #AITips #YouTubeTips #ThumbnailDesign #ContentCreator #SocialPartnerDigital
+```
+
+## ai-hooks: पहले 3 सेकंड में पकड़ो
+```
+Reel के पहले 3 सेकंड सबसे ज़रूरी ⏱️ यहीं लोग scroll करते हैं या रुकते हैं!
+
+🤖 AI को topic बताओ और 10 hooks माँगो, हर hook 8 शब्द से छोटा
+बस मिनटों में 10 hooks तैयार ✅
+
+4 तरह के hooks 👇
+❓ सवाल: "क्या आप जानते हो…?"
+😱 Shock: चौंकाने वाली बात
+🤝 वादा: "अंत तक देखो…"
+📖 Story: "कल मेरे साथ…"
+
+🎯 Pro tip: hook सच्चा रखो, जो वादा करो वो reel में दिखाओ।
+ऐसी ही AI tips के लिए follow करो 🔔
+
+#ReelHooks #AITips #InstagramReels #ContentTips #ViralReels #SocialPartnerDigital
+```
+
+## ai-mistakes: AI use करते वक्त 3 गलतियाँ
+```
+AI use करते वक्त ये 3 गलतियाँ मत करना 🚫
+
+❌ 1. सीधा copy-paste: सबका content एक जैसा लगेगा, अपना अंदाज़ डालो
+❌ 2. Facts check नहीं करना: AI कभी-कभी गलत जानकारी भी दे देता है
+⚠️ 3. Private जानकारी डालना: Password, OTP, bank details कभी नहीं!
+
+याद रखो ✅ अपना अंदाज़ · 🔍 Facts check · 🔒 Private बातें private
+ऐसी ही AI tips के लिए follow करो 🔔
+
+#AITips #AISafety #ChatGPTTips #OnlineSafety #CreatorTips #SocialPartnerDigital
+```

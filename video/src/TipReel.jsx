@@ -328,7 +328,7 @@ const Formula = ({ g, at }) => {
               <div style={{ height: 250, borderRadius: 36, padding: 36, background: on ? (D.light ? `linear-gradient(150deg, ${c}22, #FFFFFF)` : `linear-gradient(150deg, ${c}33, rgba(10,10,20,0.9))`) : D.glass, border: `3px solid ${on ? c : D.edge}`, boxShadow: on ? `0 30px 80px -30px ${c}` : 'none', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', transform: `scale(${pulse})` }}>
                 <div style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 32, color: c, letterSpacing: 3 }}>{String(i + 1).padStart(2, '0')}</div>
                 <div>
-                  <div style={{ fontFamily: F.sans, fontWeight: 800, fontSize: 62, color: D.ink }}>{en}</div>
+                  <div style={{ fontFamily: F.hind, fontWeight: 700, fontSize: 62, color: D.ink, lineHeight: 1.15 }}>{en}</div>
                   <Txt size={34} w={500} color={D.muted}>{hi}</Txt>
                 </div>
               </div>
