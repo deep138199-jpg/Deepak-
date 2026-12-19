@@ -19,8 +19,9 @@ from audio import CLARITY, FPS, RATE, SR, envelope, sfx_sound, synth, synth_elev
 from make_story import music  # noqa: E402
 from ads import ADS  # noqa: E402
 from trends import TRENDS  # noqa: E402
+from ai_tips import AI_TIPS  # noqa: E402
 
-ADS = ADS + TRENDS
+ADS = ADS + TRENDS + AI_TIPS
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])
@@ -71,6 +72,15 @@ def section_sfx(sec):
         out.append((at(1, 0.3), 'ding'))
     elif k == 'alert':
         out.append((at(g.get('line', 1), 0.2), 'boom'))
+    elif k == 'tool':
+        out.append((sec['start'] + 0.15, 'ping'))
+    elif k == 'tools':
+        out += [(sec['start'] + 0.2 + i * 0.12, 'pop') for i in range(len(g['items']))]
+    elif k in ('list', 'formula', 'flow'):
+        n = len(g['items'])
+        out += [(at(i, 0.1), 'pop') for i in (g.get('itemLines') or range(n))]
+    elif k == 'warn':
+        out.append((at(g.get('line', 0), 0.1), 'boom'))
     elif k in ('tips', 'checklist', 'who'):
         n = len(g['items'])
         ts = [at(i, 0.1) for i in range(n)] if k == 'tips' else item_times(at, n, len(L))
@@ -146,7 +156,7 @@ def build(ad):
                 bed[i0:i0 + len(seg)] += seg * 0.2
     write_wav(MUSIC / f'{aid}-bed.wav', (np.clip(bed, -0.98, 0.98) * 32767).astype(np.int16), SR)
 
-    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain'))}
+    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain')), 'style': ad.get('style', 'light'), 'theme': ad.get('theme', 'dark')}
     (GEN / f'{aid}.json').write_text(json.dumps(data, ensure_ascii=False))
     avg = sum(r[0] for r in report) / len(report)
     print(f'{aid}: {total:.1f}s · avg Whisper CER {avg * 100:.0f}%')

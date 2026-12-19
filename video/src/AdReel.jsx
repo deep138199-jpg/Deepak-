@@ -615,7 +615,7 @@ const KINDS = { yt: YT, think: Think, price: Price, map: MapG, tips: Tips, check
 
 // ---------- captions ----------
 // *x* = red accent (Latin -> italic serif), _x_ = red + hand-drawn underline. Future words stay light grey.
-const parseCap = (cap) => {
+export const parseCap = (cap) => {
   const out = [];
   let star = false;
   let under = false;
@@ -633,7 +633,7 @@ const parseCap = (cap) => {
   return out;
 };
 
-const wordTimes = (line, n) => {
+export const wordTimes = (line, n) => {
   const ws = (line.words || []).filter((w) => w >= line.start - 0.05 && w <= line.start + line.dur);
   if (ws.length >= 2 && n > 1) {
     const out = [];
