@@ -48,9 +48,59 @@ YouTube Recap 2026 आ गया! 🎁 पूरे साल का हिस�
 #YouTubeRecap #Recap2026 #YouTubeMusic #TopFan #CreatorTips #SocialPartnerDigital
 ```
 
+## news-ai-whatsapp: WhatsApp पे AI bots पे रोक? (AI News)
+```
+WhatsApp पे AI chatbots को लेकर बड़ा बदलाव! 💬🤖
+
+📅 रिपोर्ट्स के मुताबिक, 14 दिसंबर से general-purpose AI assistants, WhatsApp Business API use नहीं कर सकते।
+
+Business वालों के लिए मतलब 👇
+🤖 WhatsApp पे AI bot चलाते हो?
+📞 अपने provider से confirm करो
+📋 Backup plan तैयार रखो
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#AINews #WhatsAppBusiness #ChatbotNews #DigitalMarketing #BusinessTips #SocialPartnerDigital
+```
+
+## news-google-dec: Google में December के 3 बदलाव (Digital Marketing News)
+```
+Digital marketing वालों, Google में December के 3 बदलाव 🔎
+
+1️⃣ Spam update: 8-9 दिसंबर को पूरा हुआ, पूरी दुनिया में। अपनी website का traffic check करो 🧹
+2️⃣ December core update: Google ने पहली बार पहले से announce किया, शुरू होने की date अभी साफ़ नहीं 📢
+3️⃣ Performance Max: नई campaigns में image extraction अब default on (4 Dec से)। Settings check करो 🖼️
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#GoogleAds #SEO #GoogleUpdate #PerformanceMax #DigitalMarketing #SocialPartnerDigital
+```
+
+## news-social-2027: 2027 की social media strategy (Marketing Reports)
+```
+2027 में social media पे क्या चलेगा? 📈 Reports ने बता दिया!
+
+📊 71% marketers: human-first content (असली इंसानों वाला content) ही 2027 को shape करेगा (Brandwatch)
+📊 55% marketers Instagram पे investment बढ़ाएँगे (Emplifi survey, 405 marketers)
+
+2027 के लिए करो ये 👇
+🙋 चेहरा दिखाओ, असली बनो
+📸 Instagram पे focus
+🔎 Captions search के हिसाब से लिखो
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#SocialMediaMarketing #MarketingTrends2027 #InstagramMarketing #ContentStrategy #DigitalMarketing #SocialPartnerDigital
+```
+
 ## Sources
 - Instagram content protection (secondary): [Gain blog](https://blog.gainapp.com/social-media-updates/)
 - YouTube Studio AI on mobile (secondary): [SocialBee](https://socialbee.com/blog/youtube-updates-news-features/)
 - YouTube Recap 2026: [The Brief](https://www.thebrief.news/en/standard/article/49045/youtube-launches-2026-video-and-music-recaps-adding-trivia-and-fan-badges), [Rolling Out](https://rollingout.com/2026/12/01/youtube-launches-recap-for-videos-music/)
+- WhatsApp Business API & AI assistants (roundup citing CNET): [GoRemy](https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17)
+- Google spam/core update, PMax image extraction: [Business Daduk](https://businessdaduk.com/2026/12/14/seo-ppc-digital-marketing-news-4-december-to-13-december-2026/), [CME Media](https://cmemedia.com/digital-marketing-changes-december-2026/)
+- Brandwatch 71%: [Yahoo Finance](https://finance.yahoo.com/media-advertising/articles/human-first-content-tops-brandwatchs-150000512.html)
+- Emplifi 55%: [Emplifi](https://emplifi.io/resources/blog/social-media-marketing-trends-2027/)
 
 Post karne se pehle official Instagram/YouTube pages pe ek baar confirm kar lena.

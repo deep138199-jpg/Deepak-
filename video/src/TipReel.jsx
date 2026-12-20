@@ -429,7 +429,38 @@ const Outro = () => {
   );
 };
 
-const KINDS = { hook: Hook, tip: Tip, tool: Tool, tools: Tools, prompt: Prompt, list: List, formula: Formula, flow: Flow, warn: Warn, logo: Outro };
+// Big number that counts up inside a ring that fills
+const Stat = ({ g, at }) => {
+  const { t } = useSec();
+  const a = at(g.line ?? 0, 0.3);
+  const k = easeOut(interpolate(t, [a, a + 1.4], [0, 1], clamp));
+  const R = 230;
+  const C = 2 * Math.PI * R;
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
+      <Pop at={0.05}>
+        <div style={{ position: 'relative', width: 540, height: 540 }}>
+          <svg width={540} height={540} style={{ position: 'absolute', inset: 0, transform: 'rotate(-90deg)' }}>
+            <circle cx={270} cy={270} r={R} fill="none" stroke={D.light ? 'rgba(17,17,20,0.08)' : 'rgba(255,255,255,0.1)'} strokeWidth={34} />
+            <circle cx={270} cy={270} r={R} fill="none" stroke={D.violet} strokeWidth={34} strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - (k * g.value) / 100)} style={{ filter: `drop-shadow(0 0 16px ${D.violet}88)` }} />
+          </svg>
+          <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <span style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 190, color: D.ink, letterSpacing: -6 }}>{Math.round(k * g.value)}</span>
+            <span style={{ fontFamily: F.sans, fontWeight: 900, fontSize: 100, color: D.violet, marginTop: 40 }}>{g.suffix ?? '%'}</span>
+          </div>
+        </div>
+      </Pop>
+      <Enter3D at={at(g.labelLine ?? 1, 0)} style={{ marginTop: 40, width: '100%' }} from={50}>
+        <Glass at={at(g.labelLine ?? 1, 0)} style={{ padding: 40 }}>
+          <Txt size={48}><Rich text={g.label} /></Txt>
+          {g.source && <Txt size={28} w={500} color={D.muted} style={{ marginTop: 16 }}>{g.source}</Txt>}
+        </Glass>
+      </Enter3D>
+    </div>
+  );
+};
+
+const KINDS = { hook: Hook, tip: Tip, tool: Tool, tools: Tools, prompt: Prompt, list: List, formula: Formula, flow: Flow, warn: Warn, stat: Stat, logo: Outro };
 
 // ── frame pieces ─────────────────────────────────────────────────────
 const Backdrop = () => {

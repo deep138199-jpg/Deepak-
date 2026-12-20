@@ -4,6 +4,7 @@ Usage: HF_HUB_DISABLE_XET=1 python3 ads/make_ads.py /dir/with/piper/voices [ad-i
 Voice: hi_IN-pratham-medium at speed 0.86, the closest match to the reference reel's voice.
 """
 import json
+import os
 import subprocess
 import sys
 import wave
@@ -14,7 +15,6 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'story'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import os  # noqa: E402
 from audio import CLARITY, FPS, RATE, SR, envelope, sfx_sound, synth, synth_eleven, words_and_check, write_wav  # noqa: E402
 from make_story import music  # noqa: E402
 from ads import ADS  # noqa: E402
@@ -27,7 +27,7 @@ ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])
-MODEL = VOICES / 'hi_IN-pratham-medium.onnx'
+MODEL = VOICES / f"hi_IN-{os.environ.get('PIPER_VOICE', 'pratham')}-medium.onnx"
 LS, PITCH = 0.86, 1.0
 
 # TTS_ENGINE=elevenlabs ELEVEN_VOICE_ID=<id> switches the voice to ElevenLabs (key from ELEVENLABS_API_KEY / .env).
@@ -74,6 +74,8 @@ def section_sfx(sec):
         out.append((at(1, 0.3), 'ding'))
     elif k == 'alert':
         out.append((at(g.get('line', 1), 0.2), 'boom'))
+    elif k == 'stat':
+        out.append((at(g.get('line', 0), 0.3) + 1.4, 'ding'))
     elif k == 'tool':
         out.append((sec['start'] + 0.15, 'ping'))
     elif k == 'tools':

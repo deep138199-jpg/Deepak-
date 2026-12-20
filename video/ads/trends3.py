@@ -87,3 +87,72 @@ TRENDS3 = [
          ]},
     ]),
 ]
+
+# ── AI / digital marketing / social media news (researched 20 Dec 2026) ──
+# - WhatsApp Business API & general-purpose AI assistants from 14 Dec (via roundup citing CNET): https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17
+# - Google spam update 8-9 Dec, core update preannounced, PMax image extraction default from 4 Dec:
+#   https://businessdaduk.com/2026/12/14/seo-ppc-digital-marketing-news-4-december-to-13-december-2026/ , https://cmemedia.com/digital-marketing-changes-december-2026/
+# - Brandwatch 71% human-first: https://finance.yahoo.com/media-advertising/articles/human-first-content-tops-brandwatchs-150000512.html
+# - Emplifi 55% increase Instagram investment: https://emplifi.io/resources/blog/social-media-marketing-trends-2027/
+TRENDS3 += [
+    reel('news-ai-whatsapp', 'WhatsApp AI assistants rule', [
+        {'label': 'AI News', 'graphic': {'kind': 'hook', 'icon': '💬', 'big': 'WhatsApp पे\n*AI bots* पे रोक?', 'sub': 'AI News', 'subLine': 1},
+         'lines': [
+             ('WhatsApp पे *AI chatbots* को लेकर, बड़ा बदलाव!', 'व्हाट्सऐप पे, ए आई चैटबॉट्स को लेकर, बड़ा बदलाव!'),
+             ('ये है आज की _AI news_।', 'ये है आज की, ए आई न्यूज़।'),
+         ]},
+        {'label': 'नियम', 'graphic': {'kind': 'tip', 'n': 9, 'big': '!', 'tag': 'NEWS', 'icon': '📅', 'title': '14 दिसंबर से *नया नियम*', 'sub': 'General-purpose AI assistants, WhatsApp Business API use नहीं कर सकते (रिपोर्ट्स के मुताबिक)', 'subLine': 1},
+         'lines': [
+             ('रिपोर्ट्स के मुताबिक, *14 दिसंबर* से,', 'रिपोर्ट्स के मुताबिक, चौदह दिसंबर से,'),
+             ('general-purpose _AI assistants_, WhatsApp Business API use नहीं कर सकते।', 'जनरल पर्पज़ ए आई असिस्टेंट्स, व्हाट्सऐप बिज़नेस ए पी आई, यूज़ नहीं कर सकते।'),
+         ]},
+        {'label': 'Business', 'graphic': {'kind': 'list', 'title': 'Business वालों के लिए *मतलब*', 'items': [['🤖', 'WhatsApp पे AI bot है?'], ['📞', 'Provider से confirm करो'], ['📋', 'Backup plan तैयार रखो']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('अगर आपके business में, WhatsApp पे *AI bot* है,', 'अगर आपके बिज़नेस में, व्हाट्सऐप पे ए आई बॉट है,'),
+             ('तो अपने _provider_ से confirm करो,', 'तो अपने प्रोवाइडर से कन्फ़र्म करो,'),
+             ('और *backup plan* तैयार रखो।', 'और बैकअप प्लान तैयार रखो।'),
+         ]},
+    ]),
+    reel('news-google-dec', 'Google December changes', [
+        {'label': 'Marketing News', 'graphic': {'kind': 'hook', 'icon': '🔎', 'big': 'Google में\n*December के बदलाव*', 'sub': 'Digital Marketing News', 'subLine': 0},
+         'lines': [('Digital marketing वालों, Google में *December के 3 बदलाव*!', 'डिजिटल मार्केटिंग वालों, गूगल में, दिसंबर के तीन बदलाव!')]},
+        {'label': 'Spam', 'graphic': {'kind': 'tip', 'n': 1, 'icon': '🧹', 'title': '*Spam update* पूरा', 'sub': '8 से 9 दिसंबर, पूरी दुनिया में', 'subLine': 0},
+         'lines': [
+             ('पहला: Google का *spam update*, 8 और 9 दिसंबर को पूरा हुआ।', 'पहला: गूगल का स्पैम अपडेट, आठ और नौ दिसंबर को पूरा हुआ।'),
+             ('अपनी website का _traffic_ check करो।', 'अपनी वेबसाइट का ट्रैफ़िक चेक करो।'),
+         ]},
+        {'label': 'Core', 'graphic': {'kind': 'tip', 'n': 2, 'icon': '📢', 'title': '*Core update* की पहले से खबर', 'sub': 'पहली बार पहले से announce, date अभी पक्की नहीं', 'subLine': 1},
+         'lines': [
+             ('दूसरा: December *core update*, Google ने पहली बार पहले से announce किया।', 'दूसरा: दिसंबर कोर अपडेट, गूगल ने पहली बार, पहले से अनाउंस किया।'),
+             ('रिपोर्ट्स के मुताबिक, शुरू होने की _date_ अभी साफ़ नहीं।', 'रिपोर्ट्स के मुताबिक, शुरू होने की डेट, अभी साफ़ नहीं।'),
+         ]},
+        {'label': 'PMax', 'graphic': {'kind': 'tip', 'n': 3, 'icon': '🖼️', 'title': 'PMax में *image extraction* on', 'sub': 'नई Performance Max campaigns में default (4 Dec से)', 'subLine': 1},
+         'lines': [
+             ('तीसरा: नई *Performance Max* campaigns में,', 'तीसरा: नई परफ़ॉर्मेंस मैक्स कैंपेन्स में,'),
+             ('image extraction अब _default on_ है। Settings check करो।', 'इमेज एक्सट्रैक्शन, अब डिफ़ॉल्ट ऑन है। सेटिंग्स चेक करो।'),
+         ]},
+    ]),
+    reel('news-social-2027', 'Social media marketing 2027', [
+        {'label': 'Reports', 'graphic': {'kind': 'hook', 'icon': '📈', 'big': '2027 की\n*social media* strategy', 'sub': 'Marketing Reports', 'subLine': 1},
+         'lines': [
+             ('2027 में social media पे *क्या चलेगा*?', 'दो हज़ार सत्ताईस में, सोशल मीडिया पे, क्या चलेगा?'),
+             ('Reports ने _बता_ दिया।', 'रिपोर्ट्स ने बता दिया।'),
+         ]},
+        {'label': 'Human-first', 'graphic': {'kind': 'stat', 'value': 71, 'suffix': '%', 'label': 'Marketers: *human-first* content ही 2027 को shape करेगा', 'source': 'Brandwatch Digital Marketing Trends 2027', 'line': 0, 'labelLine': 1},
+         'lines': [
+             ('Brandwatch की report: *71% marketers* कहते हैं,', 'ब्रांडवॉच की रिपोर्ट: इकहत्तर प्रतिशत मार्केटर्स कहते हैं,'),
+             ('2027 में _human-first_ content, यानी असली इंसानों वाला content चलेगा।', 'दो हज़ार सत्ताईस में, ह्यूमन फ़र्स्ट कंटेंट, यानी असली इंसानों वाला कंटेंट चलेगा।'),
+         ]},
+        {'label': 'Instagram', 'graphic': {'kind': 'stat', 'value': 55, 'suffix': '%', 'label': 'Marketers *Instagram* पे investment बढ़ाएँगे', 'source': 'Emplifi survey · 405 marketers', 'line': 0, 'labelLine': 1},
+         'lines': [
+             ('Emplifi के survey में, *55% marketers*,', 'एम्प्लिफ़ाई के सर्वे में, पचपन प्रतिशत मार्केटर्स,'),
+             ('_Instagram_ पे investment बढ़ाने वाले हैं।', 'इंस्टाग्राम पे, इन्वेस्टमेंट बढ़ाने वाले हैं।'),
+         ]},
+        {'label': 'Action', 'graphic': {'kind': 'list', 'title': '2027 के लिए *करो ये*', 'items': [['🙋', 'चेहरा दिखाओ, असली बनो'], ['📸', 'Instagram पे focus'], ['🔎', 'Search के हिसाब से captions']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('तो: *चेहरा* दिखाओ, असली बनो,', 'तो: चेहरा दिखाओ, असली बनो,'),
+             ('Instagram पे _focus_ करो,', 'इंस्टाग्राम पे फ़ोकस करो,'),
+             ('और captions, *search* के हिसाब से लिखो।', 'और कैप्शन्स, सर्च के हिसाब से लिखो।'),
+         ]},
+    ]),
+]
