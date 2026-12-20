@@ -94,6 +94,56 @@ Digital marketing वालों, Google में December के 3 बदल�
 #SocialMediaMarketing #MarketingTrends2027 #InstagramMarketing #ContentStrategy #DigitalMarketing #SocialPartnerDigital
 ```
 
+## trend-ig-microdrama: Story आप तय करोगे! (Instagram microdrama)
+```
+एक series, जिसकी story आपके comments तय करेंगे! 🎬
+
+Instagram ने India में नई real-time microdrama शुरू की है: "Museum of Ordinary Things" 📺
+✅ 8 episodes
+✅ Creators खुद का role करते हैं
+✅ एक collab post पे आए comments आगे की story की दिशा तय करते हैं
+
+⚠️ ध्यान दें: ये poll या voting नहीं है। Comments बस दिशा देते हैं (रिपोर्ट्स के मुताबिक)।
+
+💡 Creators, अपनी reels में try करो: Part 1 डालो और पूछो "आगे क्या हो?" 👇
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#Instagram #Microdrama #InstagramIndia #ReelsTrend #CreatorTips #SocialPartnerDigital
+```
+
+## trend-canva-shorts: Canva से सीधा YouTube Shorts (Creator News)
+```
+अब Canva से YouTube Shorts सीधा publish करो! 🎨🚀
+
+Canva और YouTube की नई partnership:
+📐 Shorts के लिए 20,000+ नए templates (रिपोर्ट्स के मुताबिक)
+✂️ Canva में ही edit करो
+🚀 वहीं से सीधा publish
+
+⚠️ Music लगाने से पहले Canva की license terms ज़रूर check करो, ताकि copyright claim न आए।
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#Canva #YouTubeShorts #CreatorNews #ContentCreator #VideoEditing #SocialPartnerDigital
+```
+
+## trend-ig-2026: 2026 के Instagram trends (Year in Review)
+```
+2026 में India ने Instagram पे क्या देखा? 🔥
+
+1️⃣ "2026 is the new 2016": 10 साल पुरानी photos वापस 📷
+2️⃣ Microdramas: reels पे episodes में कहानियाँ 🎞️
+3️⃣ AI photos: 80s वाला vintage look और desi Batman 🤖
+⭐ और जो पूरे साल चला: "A day in my life" 🙋
+
+Lesson: trends आते जाते हैं, पर असली content हमेशा चलता है। 💯
+
+आपका favourite trend कौन सा था? Comment करो 👇
+
+#InstagramTrends #YearInReview2026 #ReelsIndia #Trending2026 #ContentCreator #SocialPartnerDigital
+```
+
 ## Sources
 - Instagram content protection (secondary): [Gain blog](https://blog.gainapp.com/social-media-updates/)
 - YouTube Studio AI on mobile (secondary): [SocialBee](https://socialbee.com/blog/youtube-updates-news-features/)
@@ -102,5 +152,8 @@ Digital marketing वालों, Google में December के 3 बदल�
 - Google spam/core update, PMax image extraction: [Business Daduk](https://businessdaduk.com/2026/12/14/seo-ppc-digital-marketing-news-4-december-to-13-december-2026/), [CME Media](https://cmemedia.com/digital-marketing-changes-december-2026/)
 - Brandwatch 71%: [Yahoo Finance](https://finance.yahoo.com/media-advertising/articles/human-first-content-tops-brandwatchs-150000512.html)
 - Emplifi 55%: [Emplifi](https://emplifi.io/resources/blog/social-media-marketing-trends-2027/)
+- Instagram "Museum of Ordinary Things": [Meta Newsroom](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/), [PPC Land](https://ppc.land/instagrams-eight-episode-series-in-india-lets-commenters-steer-the-plot/)
+- Canva x YouTube Shorts: [Social Samosa](https://www.socialsamosa.com/news-2/canva-partners-with-youtube-enable-direct-editing-publishing-of-shorts-12913637), [Manila Bulletin](https://mb.com.ph/2026/12/17/canva-and-youtube-shorts-team-up-to-help-creators-grow-their-channels)
+- Instagram trends India 2026: [BuzzInContent](https://www.buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134)
 
 Post karne se pehle official Instagram/YouTube pages pe ek baar confirm kar lena.

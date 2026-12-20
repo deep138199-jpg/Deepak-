@@ -1,0 +1,224 @@
+{
+ "id": "trend-canva-shorts",
+ "title": "Canva x YouTube Shorts",
+ "duration": 26.817,
+ "sections": [
+  {
+   "label": "Creator News",
+   "graphic": {
+    "kind": "hook",
+    "icon": "🎨",
+    "big": "Canva से सीधा\n*YouTube Shorts*",
+    "sub": "Creator News",
+    "subLine": 1
+   },
+   "lines": [
+    {
+     "cap": "अब *Canva* से, Shorts सीधा _publish_ करो!",
+     "start": 0.1,
+     "dur": 2.792,
+     "words": [
+      0.1,
+      0.32,
+      0.7,
+      1.16,
+      1.82,
+      2.2,
+      2.56
+     ]
+    },
+    {
+     "cap": "Canva और YouTube की _नई partnership_।",
+     "start": 2.992,
+     "dur": 2.878,
+     "words": [
+      2.992,
+      3.532,
+      3.912,
+      4.432,
+      4.632,
+      5.172
+     ]
+    }
+   ],
+   "start": 0,
+   "end": 6.03
+  },
+  {
+   "label": "Templates",
+   "graphic": {
+    "kind": "stat",
+    "value": 20,
+    "suffix": "K+",
+    "label": "Shorts के लिए *नए templates*",
+    "source": "Canva · 16 Dec 2026",
+    "line": 0,
+    "labelLine": 1
+   },
+   "lines": [
+    {
+     "cap": "रिपोर्ट्स के मुताबिक, *बीस हज़ार* से ज़्यादा नए templates,",
+     "start": 6.19,
+     "dur": 3.822,
+     "words": [
+      6.19,
+      6.69,
+      6.83,
+      7.53,
+      7.87,
+      8.23,
+      8.37,
+      8.75,
+      9.33
+     ]
+    },
+    {
+     "cap": "ये सब, सिर्फ़ _Shorts_ के लिए।",
+     "start": 10.112,
+     "dur": 1.818,
+     "words": [
+      10.112,
+      10.352,
+      10.632,
+      11.192,
+      11.512,
+      11.672
+     ]
+    }
+   ],
+   "start": 6.03,
+   "end": 12.09
+  },
+  {
+   "label": "कैसे",
+   "graphic": {
+    "kind": "list",
+    "title": "Steps *आसान*",
+    "items": [
+     [
+      "📐",
+      "Shorts template चुनो"
+     ],
+     [
+      "✂️",
+      "Canva में edit करो"
+     ],
+     [
+      "🚀",
+      "वहीं से publish"
+     ]
+    ],
+    "itemLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "cap": "Shorts का *template* चुनो,",
+     "start": 12.25,
+     "dur": 1.332,
+     "words": [
+      12.25,
+      12.69,
+      12.87,
+      13.25
+     ]
+    },
+    {
+     "cap": "Canva में ही _edit_ करो,",
+     "start": 13.682,
+     "dur": 1.511,
+     "words": [
+      13.682,
+      14.082,
+      14.422,
+      14.862
+     ]
+    },
+    {
+     "cap": "और वहीं से, सीधा *publish*।",
+     "start": 15.293,
+     "dur": 1.798,
+     "words": [
+      15.293,
+      15.513,
+      15.753,
+      16.173,
+      16.613
+     ]
+    }
+   ],
+   "start": 12.09,
+   "end": 17.251
+  },
+  {
+   "label": "Music",
+   "graphic": {
+    "kind": "warn",
+    "icon": "⚠️",
+    "title": "Music *license* check करो",
+    "text": "Copyright claim से बचने के लिए terms पढ़ो",
+    "textLine": 1
+   },
+   "lines": [
+    {
+     "cap": "पर ध्यान दें, *music* लगाने से पहले,",
+     "start": 17.411,
+     "dur": 2.342,
+     "words": [
+      17.411,
+      17.591,
+      17.951,
+      18.371,
+      18.811,
+      19.191,
+      19.351
+     ]
+    },
+    {
+     "cap": "Canva की _license_ terms ज़रूर check करो।",
+     "start": 19.853,
+     "dur": 2.703,
+     "words": [
+      19.853,
+      20.273,
+      20.473,
+      20.933,
+      21.333,
+      21.973
+     ]
+    }
+   ],
+   "start": 17.251,
+   "end": 22.715
+  },
+  {
+   "label": "Follow",
+   "graphic": {
+    "kind": "logo"
+   },
+   "lines": [
+    {
+     "cap": "ऐसी ही *updates* के लिए, _follow_ करो।",
+     "start": 22.875,
+     "dur": 2.142,
+     "words": [
+      22.875,
+      23.235,
+      23.435,
+      23.795,
+      24.375,
+      24.695
+     ]
+    }
+   ],
+   "start": 22.715,
+   "end": 26.817
+  }
+ ],
+ "plain": true,
+ "style": "dark",
+ "theme": "light"
+}

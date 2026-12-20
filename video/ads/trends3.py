@@ -156,3 +156,85 @@ TRENDS3 += [
          ]},
     ]),
 ]
+
+# ── Trending batch 3 (researched 20 Dec 2026) ──
+# - Instagram "Museum of Ordinary Things" real-time microdrama: https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/
+#   , https://ppc.land/instagrams-eight-episode-series-in-india-lets-commenters-steer-the-plot/
+# - Canva x YouTube Shorts (16 Dec): https://www.socialsamosa.com/news-2/canva-partners-with-youtube-enable-direct-editing-publishing-of-shorts-12913637
+#   , https://mb.com.ph/2026/12/17/canva-and-youtube-shorts-team-up-to-help-creators-grow-their-channels
+# - Instagram trends India 2026: https://www.buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134
+TRENDS3 += [
+    reel('trend-ig-microdrama', 'Instagram comment microdrama', [
+        {'label': 'Trending', 'graphic': {'kind': 'hook', 'icon': '🎬', 'big': 'Story *आप*\nतय करोगे!', 'sub': 'Instagram की नई microdrama', 'subLine': 1},
+         'lines': [
+             ('एक ऐसी series, जिसकी story *comments* तय करेंगे!', 'एक ऐसी सीरीज़, जिसकी स्टोरी, कमेंट्स तय करेंगे!'),
+             ('Instagram ने India में, नई _microdrama_ शुरू की है।', 'इंस्टाग्राम ने इंडिया में, नई माइक्रोड्रामा शुरू की है।'),
+         ]},
+        {'label': 'क्या है', 'graphic': {'kind': 'list', 'title': 'Museum of *Ordinary Things*', 'items': [['📺', '8 episodes, real-time'], ['🎭', 'Creators खुद का role'], ['💬', 'Comments से आगे की story']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('नाम है, Museum of Ordinary Things, *आठ episodes* की series।', 'नाम है, म्यूज़ियम ऑफ़ ऑर्डिनरी थिंग्स, आठ एपिसोड्स की सीरीज़।'),
+             ('इसमें creators, _खुद_ का ही role करते हैं।', 'इसमें क्रिएटर्स, ख़ुद का ही रोल करते हैं।'),
+             ('और एक collab post पे आए *comments*, आगे की story की दिशा तय करते हैं।', 'और एक कोलैब पोस्ट पे आए कमेंट्स, आगे की स्टोरी की दिशा तय करते हैं।'),
+         ]},
+        {'label': 'ध्यान दें', 'graphic': {'kind': 'tip', 'n': 9, 'big': '!', 'tag': 'ध्यान दें', 'icon': '🗳️', 'title': 'ये *poll* नहीं है', 'sub': 'Comments दिशा देते हैं, plot पे voting नहीं (रिपोर्ट्स के मुताबिक)', 'subLine': 1},
+         'lines': [
+             ('पर ध्यान दें, ये कोई *poll* या voting नहीं है।', 'पर ध्यान दें, ये कोई पोल या वोटिंग नहीं है।'),
+             ('रिपोर्ट्स के मुताबिक, comments बस _दिशा_ देते हैं।', 'रिपोर्ट्स के मुताबिक, कमेंट्स बस दिशा देते हैं।'),
+         ]},
+        {'label': 'Creators', 'graphic': {'kind': 'tip', 'n': 1, 'big': '★', 'tag': 'CREATORS के लिए', 'icon': '💡', 'title': 'अपनी *series* में try करो', 'sub': 'Part 1 डालो, पूछो: आगे क्या हो?', 'subLine': 1},
+         'lines': [
+             ('Creators, ये idea अपनी *reels* में try करो:', 'क्रिएटर्स, ये आइडिया अपनी रील्स में ट्राई करो:'),
+             ('part one डालो, और पूछो, _आगे क्या हो_? Comments अपने आप बढ़ेंगे।', 'पार्ट वन डालो, और पूछो, आगे क्या हो? कमेंट्स अपने आप बढ़ेंगे।'),
+         ]},
+    ]),
+    reel('trend-canva-shorts', 'Canva x YouTube Shorts', [
+        {'label': 'Creator News', 'graphic': {'kind': 'hook', 'icon': '🎨', 'big': 'Canva से सीधा\n*YouTube Shorts*', 'sub': 'Creator News', 'subLine': 1},
+         'lines': [
+             ('अब *Canva* से, Shorts सीधा _publish_ करो!', 'अब कैनवा से, शॉर्ट्स, सीधा पब्लिश करो!'),
+             ('Canva और YouTube की _नई partnership_।', 'कैनवा और यूट्यूब की, नई पार्टनरशिप।'),
+         ]},
+        {'label': 'Templates', 'graphic': {'kind': 'stat', 'value': 20, 'suffix': 'K+', 'label': 'Shorts के लिए *नए templates*', 'source': 'Canva · 16 Dec 2026', 'line': 0, 'labelLine': 1},
+         'lines': [
+             ('रिपोर्ट्स के मुताबिक, *बीस हज़ार* से ज़्यादा नए templates,', 'रिपोर्ट्स के मुताबिक, बीस हज़ार से ज़्यादा, नए टेम्पलेट्स,'),
+             ('ये सब, सिर्फ़ _Shorts_ के लिए।', 'ये सब, सिर्फ़ शॉर्ट्स के लिए।'),
+         ]},
+        {'label': 'कैसे', 'graphic': {'kind': 'list', 'title': 'Steps *आसान*', 'items': [['📐', 'Shorts template चुनो'], ['✂️', 'Canva में edit करो'], ['🚀', 'वहीं से publish']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('Shorts का *template* चुनो,', 'शॉर्ट्स का टेम्पलेट चुनो,'),
+             ('Canva में ही _edit_ करो,', 'कैनवा में ही एडिट करो,'),
+             ('और वहीं से, सीधा *publish*।', 'और वहीं से, सीधा पब्लिश।'),
+         ]},
+        {'label': 'Music', 'graphic': {'kind': 'warn', 'icon': '⚠️', 'title': 'Music *license* check करो', 'text': 'Copyright claim से बचने के लिए terms पढ़ो', 'textLine': 1},
+         'lines': [
+             ('पर ध्यान दें, *music* लगाने से पहले,', 'पर ध्यान दें, म्यूज़िक लगाने से पहले,'),
+             ('Canva की _license_ terms ज़रूर check करो।', 'कैनवा की लाइसेंस टर्म्स, ज़रूर चेक करो।'),
+         ]},
+    ]),
+    reel('trend-ig-2026', 'Instagram trends 2026 India', [
+        {'label': 'Year in Review', 'graphic': {'kind': 'hook', 'icon': '🔥', 'big': '2026 के\n*Instagram trends*', 'sub': 'India ने क्या देखा', 'subLine': 1},
+         'lines': [
+             ('2026 में, India ने Instagram पे *क्या देखा*?', 'दो हज़ार छब्बीस में, इंडिया ने इंस्टाग्राम पे क्या देखा?'),
+             ('ये रहे साल के _बड़े trends_।', 'ये रहे साल के बड़े ट्रेंड्स।'),
+         ]},
+        {'label': 'Trend 1', 'graphic': {'kind': 'tip', 'n': 1, 'icon': '📷', 'title': '*2026 is the new 2016*', 'sub': 'पुरानी photos, दस साल बाद', 'subLine': 1},
+         'lines': [
+             ('पहला: *2026 is the new 2016*,', 'पहला: ट्वेंटी ट्वेंटी सिक्स इज़ द न्यू ट्वेंटी सिक्सटीन,'),
+             ('लोगों ने दस साल पुरानी _photos_ निकालीं।', 'लोगों ने दस साल पुरानी फ़ोटोज़ निकालीं।'),
+         ]},
+        {'label': 'Trend 2', 'graphic': {'kind': 'tip', 'n': 2, 'icon': '🎞️', 'title': '*Microdramas*', 'sub': 'Episodes में story, reels पे', 'subLine': 1},
+         'lines': [
+             ('दूसरा: *microdramas*,', 'दूसरा: माइक्रोड्रामाज़,'),
+             ('reels पे, _episodes_ में कहानियाँ।', 'रील्स पे, एपिसोड्स में कहानियाँ।'),
+         ]},
+        {'label': 'Trend 3', 'graphic': {'kind': 'tip', 'n': 3, 'icon': '🤖', 'title': '*AI vintage* photos', 'sub': '1980s look, Desi Batman जैसे AI edits', 'subLine': 1},
+         'lines': [
+             ('तीसरा: *AI photos*, जैसे eighties वाला vintage look,', 'तीसरा: ए आई फ़ोटोज़, जैसे एटीज़ वाला विंटेज लुक,'),
+             ('और गलियों में घूमता _desi Batman_।', 'और गलियों में घूमता, देसी बैटमैन।'),
+         ]},
+        {'label': 'Lesson', 'graphic': {'kind': 'tip', 'n': 9, 'big': '★', 'tag': 'LESSON', 'icon': '🙋', 'title': '*A day in my life*', 'sub': 'पूरे साल चलने वाला format', 'subLine': 1},
+         'lines': [
+             ('और जो पूरे साल चला: *a day in my life*।', 'और जो पूरे साल चला: अ डे इन माय लाइफ़।'),
+             ('Trends आते जाते हैं, पर _असली_ content हमेशा चलता है।', 'ट्रेंड्स आते जाते हैं, पर असली कंटेंट हमेशा चलता है।'),
+         ]},
+    ]),
+]
