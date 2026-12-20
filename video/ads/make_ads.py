@@ -20,8 +20,9 @@ from make_story import music  # noqa: E402
 from ads import ADS  # noqa: E402
 from trends import TRENDS  # noqa: E402
 from ai_tips import AI_TIPS  # noqa: E402
+from yt_course import YT_COURSE  # noqa: E402
 
-ADS = ADS + TRENDS + AI_TIPS
+ADS = ADS + TRENDS + AI_TIPS + YT_COURSE
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])

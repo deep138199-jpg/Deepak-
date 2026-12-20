@@ -20,8 +20,13 @@ import a18 from './trend-human-music-el.json';
 import a19 from './trend-ig-tv-el.json';
 import a20 from './trend-lehanga-el.json';
 import a21 from './trend-lohri-el.json';
-import a22 from './yt-fake-subs-el.json';
-import a23 from './yt-new-video-el.json';
-import a24 from './yt-vlogger-local-el.json';
+import a22 from './yt-course-1-el.json';
+import a23 from './yt-course-2-el.json';
+import a24 from './yt-course-3-el.json';
+import a25 from './yt-course-4-el.json';
+import a26 from './yt-course-5-el.json';
+import a27 from './yt-fake-subs-el.json';
+import a28 from './yt-new-video-el.json';
+import a29 from './yt-vlogger-local-el.json';
 
-export const ADS = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24];
+export const ADS = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29];
