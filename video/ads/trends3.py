@@ -43,7 +43,7 @@ TRENDS3 = [
     reel('trend-yt-studio-ai', 'YouTube Studio AI assistant', [
         {'label': 'Hook', 'graphic': {'kind': 'hook', 'icon': '🤖', 'big': 'YouTube Studio में\n*AI assistant*', 'sub': 'अब mobile पे', 'subLine': 1},
          'lines': [
-             ('YouTube Studio का *AI assistant*,', 'यूट्यूब स्टूडियो का ए आई असिस्टेंट,'),
+             ('YouTube Studio का *AI assistant*,', 'यूट्यूब स्टूडियो का, एआई असिस्टेंट,'),
              ('अब _mobile app_ में भी!', 'अब मोबाइल ऐप में भी!'),
          ]},
         {'label': 'Features', 'graphic': {'kind': 'list', 'title': 'ये क्या *कर सकता है*?', 'items': [['🎙️', 'बोलकर सवाल पूछो'], ['🖼️', 'Image upload करो'], ['📊', 'Analytics आसान भाषा में']], 'itemLines': [0, 1, 2]},
@@ -66,7 +66,7 @@ TRENDS3 = [
     reel('trend-yt-recap', 'YouTube Recap 2026', [
         {'label': 'Hook', 'graphic': {'kind': 'hook', 'icon': '🎁', 'big': 'YouTube *Recap*\n2026 आ गया!', 'sub': 'पूरे साल का हिसाब', 'subLine': 1},
          'lines': [
-             ('YouTube का *Recap 2026* आ गया!', 'यूट्यूब का रीकैप, दो हज़ार छब्बीस आ गया!'),
+             ('YouTube का *Recap 2026* आ गया!', 'यूट्यूब का, दो हज़ार छब्बीस वाला रीकैप, आ गया!'),
              ('आपने पूरे साल _क्या_ देखा, सब एक जगह।', 'आपने पूरे साल क्या देखा, सब एक जगह।'),
          ]},
         {'label': 'क्या है', 'graphic': {'kind': 'list', 'title': 'Recap में *क्या है*', 'items': [['🎵', 'Top गाने और artists'], ['📺', 'Favourite channels'], ['🧠', 'Trivia और fan badges']], 'itemLines': [0, 1, 2]},
@@ -77,8 +77,8 @@ TRENDS3 = [
          ]},
         {'label': 'Creators', 'graphic': {'kind': 'tip', 'n': 9, 'big': '★', 'tag': 'CREATORS के लिए', 'icon': '🏆', 'title': '*Top fans* को पहचानो', 'sub': 'सबसे active viewers को top fan badge (रिपोर्ट्स के मुताबिक)', 'subLine': 1},
          'lines': [
-             ('Creators के लिए: आपके सबसे active viewers को, *top fan* badge मिल सकता है।', 'क्रिएटर्स के लिए: आपके सबसे एक्टिव व्यूअर्स को, टॉप फ़ैन बैज मिल सकता है।'),
-             ('उन्हें _shout-out_ दो, रिश्ता मज़बूत करो।', 'उन्हें शाउट आउट दो, रिश्ता मज़बूत करो।'),
+             ('अब creators की बात: आपके सबसे active viewers को, *top fan* badge मिल सकता है।', 'अब क्रिएटर्स की बात: आपके सबसे एक्टिव दर्शकों को, टॉप फ़ैन बैज मिल सकता है।'),
+             ('उन्हें _शुक्रिया_ कहो, रिश्ता मज़बूत करो।', 'उन्हें शुक्रिया कहो, रिश्ता मज़बूत करो।'),
          ]},
         {'label': 'Tip', 'graphic': {'kind': 'tip', 'n': 1, 'tag': 'TIP', 'big': '★', 'icon': '📲', 'title': 'अपना Recap *share* करो', 'sub': 'Story पे डालो, fans से पूछो: आपका top गाना?', 'subLine': 1},
          'lines': [
