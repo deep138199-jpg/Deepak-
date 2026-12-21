@@ -238,3 +238,82 @@ TRENDS3 += [
          ]},
     ]),
 ]
+
+# ── Trending batch 4 (researched 21 Dec 2026) ──
+# - YouTube India year-end 2026: https://blog.google/intl/en-in/products/platforms/the-great-indian-watch-along-how-shared-contexts-ruled-youtube-in-2026/
+#   , https://routenote.com/radar/youtube-indias-top-10-songs-of-2026-span-six-different-languages/ , https://www.siasat.com/which-song-did-india-play-most-on-youtube-in-2026-top-10-list-3593431/
+#   , https://openthemagazine.com/india/fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026
+# - ChatGPT Voice uses GPT-Live by default from 11 Dec 2026: https://help.openai.com/en/articles/8400625-voice-mode , https://openai.com/index/introducing-gpt-live
+# - Ask Studio thumbnails for older videos: https://ppc.land/youtubes-ask-studio-now-redraws-thumbnails-for-a-channels-old-videos/
+TRENDS3 += [
+    reel('trend-yt-india-2026', 'YouTube India 2026 songs', [
+        {'label': 'Year End', 'graphic': {'kind': 'hook', 'icon': '🎵', 'big': '2026 में India ने\n*क्या सुना*?', 'sub': 'YouTube India year-end list', 'subLine': 1},
+         'lines': [
+             ('2026 में India ने YouTube पे *सबसे ज़्यादा* क्या सुना?', 'दो हज़ार छब्बीस में, इंडिया ने यूट्यूब पे, सबसे ज़्यादा क्या सुना?'),
+             ('YouTube की _year-end list_ आ गई है।', 'यूट्यूब की, ईयर एंड लिस्ट आ गई है।'),
+         ]},
+        {'label': 'Top Songs', 'graphic': {'kind': 'list', 'title': 'Top *Songs* 2026', 'items': [['🥇', 'Shararat'], ['🥈', 'Gehra Hua'], ['🥉', 'Bairan']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('नंबर वन: *Shararat*,', 'नंबर वन: शरारत,'),
+             ('नंबर टू: _Gehra Hua_,', 'नंबर टू: गहरा हुआ,'),
+             ('और नंबर थ्री: *Bairan*।', 'और नंबर थ्री: बैरन।'),
+         ]},
+        {'label': 'Bairan', 'graphic': {'kind': 'tip', 'n': 9, 'big': '★', 'tag': 'BAIRAN', 'icon': '🔥', 'title': 'Spotify India पे *नंबर 1*', 'sub': 'पहला हरियाणवी गाना जिसने ये किया (रिपोर्ट्स के मुताबिक)', 'subLine': 1},
+         'lines': [
+             ('और Bairan, रिपोर्ट्स के मुताबिक, Spotify India पे *नंबर वन* रहा,', 'और बैरन, रिपोर्ट्स के मुताबिक, स्पॉटिफ़ाई इंडिया पे, नंबर वन रहा,'),
+             ('ऐसा करने वाला _पहला हरियाणवी_ गाना।', 'ऐसा करने वाला, पहला हरियाणवी गाना।'),
+         ]},
+        {'label': 'Singers', 'graphic': {'kind': 'tip', 'n': 1, 'big': '★', 'tag': 'SINGERS के लिए', 'icon': '📱', 'title': 'Shorts chart = *creations*', 'sub': 'जितने लोग आपके गाने पे Shorts बनाएँ, उतना ऊपर', 'subLine': 1},
+         'lines': [
+             ('Singers ध्यान दें: Shorts वाली list, *views* से नहीं,', 'सिंगर्स ध्यान दें: शॉर्ट्स वाली लिस्ट, व्यूज़ से नहीं,'),
+             ('इस बात से बनती है कि, गाने पे कितने लोगों ने _Shorts_ बनाए।', 'इस बात से बनती है कि, गाने पे कितने लोगों ने शॉर्ट्स बनाए।'),
+             ('तो गाने में एक *catchy hook* रखो, जिस पे लोग video बनाएँ।', 'तो गाने में, एक कैची हुक रखो, जिस पे लोग वीडियो बनाएँ।'),
+         ]},
+    ]),
+    reel('trend-chatgpt-voice', 'ChatGPT GPT-Live voice', [
+        {'label': 'AI News', 'graphic': {'kind': 'hook', 'icon': '🎙️', 'big': 'ChatGPT की\n*नई आवाज़*', 'sub': 'AI News', 'subLine': 1},
+         'lines': [
+             ('ChatGPT से अब, *बिल्कुल इंसान* की तरह बात करो!', 'चैट जी पी टी से अब, बिल्कुल इंसान की तरह बात करो!'),
+             ('ये है आज की _AI news_।', 'ये है आज की, ए आई न्यूज़।'),
+         ]},
+        {'label': 'क्या बदला', 'graphic': {'kind': 'tip', 'n': 9, 'big': '!', 'tag': 'NEWS', 'icon': '🔁', 'title': 'Voice में अब *GPT-Live*', 'sub': '11 दिसंबर से default, पुराने voice modes हटे', 'subLine': 1},
+         'lines': [
+             ('OpenAI के मुताबिक, *11 दिसंबर* से, ChatGPT Voice में GPT-Live default है।', 'ओपन ए आई के मुताबिक, ग्यारह दिसंबर से, चैट जी पी टी वॉइस में, जी पी टी लाइव डिफ़ॉल्ट है।'),
+             ('पुराने _voice modes_ अब नहीं चुन सकते।', 'पुराने वॉइस मोड्स, अब नहीं चुन सकते।'),
+         ]},
+        {'label': 'Use', 'graphic': {'kind': 'list', 'title': 'Creators *ऐसे use करो*', 'items': [['💡', 'बोलकर video ideas'], ['🗣️', 'Script की practice'], ['✍️', 'Caption के options']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('Creators, चलते-फिरते *video ideas* बोलकर निकालो,', 'क्रिएटर्स, चलते फिरते, वीडियो आइडियाज़, बोलकर निकालो,'),
+             ('अपनी _script_ की practice करो,', 'अपनी स्क्रिप्ट की प्रैक्टिस करो,'),
+             ('और *caption* के options पूछो।', 'और कैप्शन के ऑप्शन्स पूछो।'),
+         ]},
+        {'label': 'ध्यान दें', 'graphic': {'kind': 'tip', 'n': 9, 'big': '!', 'tag': 'ध्यान दें', 'icon': '📋', 'title': 'Limit *plan* पे depend', 'sub': 'Free में limited, Plus/Pro में ज़्यादा', 'subLine': 1},
+         'lines': [
+             ('ध्यान दें, free plan में *limited* access है,', 'ध्यान दें, फ़्री प्लान में, लिमिटेड एक्सेस है,'),
+             ('Plus और Pro में _ज़्यादा_।', 'प्लस और प्रो में, ज़्यादा।'),
+         ]},
+    ]),
+    reel('trend-yt-old-thumbs', 'Ask Studio old video thumbnails', [
+        {'label': 'Creator News', 'graphic': {'kind': 'hook', 'icon': '🖼️', 'big': 'पुरानी videos को\n*नई जान*', 'sub': 'YouTube Ask Studio', 'subLine': 1},
+         'lines': [
+             ('आपकी *पुरानी videos*, फिर से चल सकती हैं!', 'आपकी पुरानी वीडियोज़, फिर से चल सकती हैं!'),
+             ('YouTube का AI, अब _नए thumbnails_ बना रहा है।', 'यूट्यूब का ए आई, अब नए थंबनेल्स बना रहा है।'),
+         ]},
+        {'label': 'कैसे', 'graphic': {'kind': 'flow', 'center': ['🤖', 'Ask Studio'], 'items': [['🔎', 'Potential वाली videos'], ['🎨', 'नए thumbnails'], ['✅', 'आप चुनो']], 'itemLines': [0, 1, 2]},
+         'lines': [
+             ('रिपोर्ट्स के मुताबिक, Ask Studio, ऐसी पुरानी videos *ढूंढता* है जिनमें potential है,', 'रिपोर्ट्स के मुताबिक, आस्क स्टूडियो, ऐसी पुरानी वीडियोज़ ढूंढता है, जिनमें पोटेंशियल है,'),
+             ('उनके लिए _नए thumbnails_ बनाता है,', 'उनके लिए, नए थंबनेल्स बनाता है,'),
+             ('और फ़ैसला *आपका*।', 'और फ़ैसला आपका।'),
+         ]},
+        {'label': 'कहाँ', 'graphic': {'kind': 'prompt', 'label': 'Desktop पे Ask Studio में', 'text': 'मेरी पुरानी videos के लिए नए thumbnails बनाओ', 'typeLine': 0, 'typeEnd': 0, 'reply': '🖼️ चुनी हुई videos के लिए नए thumbnail options', 'replyLine': 1},
+         'lines': [
+             ('Desktop पे *Ask Studio* खोलो, और एक लाइन में बोलो।', 'डेस्कटॉप पे, आस्क स्टूडियो खोलो, और एक लाइन में बोलो।'),
+             ('अभी ये सिर्फ़ _eligible_ channels के लिए आ रहा है।', 'अभी ये सिर्फ़, एलिजिबल चैनल्स के लिए आ रहा है।'),
+         ]},
+        {'label': 'Tip', 'graphic': {'kind': 'tip', 'n': 1, 'big': '★', 'tag': 'TIP', 'icon': '💡', 'title': 'Tool नहीं? *Manual* करो', 'sub': 'Top 5 पुरानी videos का thumbnail खुद बदलो', 'subLine': 1},
+         'lines': [
+             ('Tool नहीं आया? तो *खुद* करो:', 'टूल नहीं आया? तो ख़ुद करो:'),
+             ('अपनी top पाँच पुरानी videos का _thumbnail_ बदलो, और फ़र्क देखो।', 'अपनी टॉप पाँच पुरानी वीडियोज़ का थंबनेल बदलो, और फ़र्क देखो।'),
+         ]},
+    ]),
+]

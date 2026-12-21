@@ -144,6 +144,63 @@ Lesson: trends आते जाते हैं, पर असली content ह
 #InstagramTrends #YearInReview2026 #ReelsIndia #Trending2026 #ContentCreator #SocialPartnerDigital
 ```
 
+## trend-yt-india-2026: 2026 में India ने क्या सुना? (YouTube year-end)
+```
+2026 में India ने YouTube पे सबसे ज़्यादा क्या सुना? 🎵
+
+YouTube India Top Songs 2026:
+🥇 Shararat
+🥈 Gehra Hua
+🥉 Bairan
+
+🔥 Bairan, रिपोर्ट्स के मुताबिक, Spotify India पे भी नंबर 1 रहा: ऐसा करने वाला पहला हरियाणवी गाना!
+
+🎤 Singers ध्यान दें: Shorts chart views से नहीं, इस बात से बनता है कि आपके गाने पे कितने लोगों ने Shorts बनाए।
+तो गाने में एक catchy hook रखो, जिस पे लोग video बनाएँ। 💯
+
+आपका 2026 का favourite गाना कौन सा था? Comment करो 👇
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#YouTubeIndia #TopSongs2026 #Bairan #Shararat #PunjabiSingers #MusicMarketing #SocialPartnerDigital
+```
+
+## trend-chatgpt-voice: ChatGPT की नई आवाज़ (AI News)
+```
+ChatGPT से अब बिल्कुल इंसान की तरह बात करो! 🎙️
+
+📢 OpenAI के मुताबिक, 11 दिसंबर से ChatGPT Voice में GPT-Live default है। पुराने voice modes अब नहीं चुन सकते।
+
+Creators ऐसे use करो 👇
+💡 चलते-फिरते video ideas बोलकर निकालो
+🗣️ Script की practice करो
+✍️ Caption के options पूछो
+
+⚠️ Free plan में limited access है, Plus और Pro में ज़्यादा।
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#ChatGPT #AINews #GPTLive #AITools #ContentCreator #SocialPartnerDigital
+```
+
+## trend-yt-old-thumbs: पुरानी videos को नई जान (YouTube Ask Studio)
+```
+आपकी पुरानी videos फिर से चल सकती हैं! 🖼️
+
+रिपोर्ट्स के मुताबिक, YouTube का Ask Studio अब:
+🔎 Potential वाली पुरानी videos ढूंढता है
+🎨 उनके लिए नए thumbnails बनाता है
+✅ फ़ैसला आपका
+
+📍 Desktop पे Ask Studio खोलो और एक लाइन में बोलो। अभी ये सिर्फ़ eligible channels के लिए आ रहा है।
+
+💡 Tool नहीं आया? अपनी top 5 पुरानी videos का thumbnail खुद बदलो और फ़र्क देखो!
+
+ऐसी ही updates के लिए follow करो 🔔
+
+#YouTubeTips #YouTubeStudio #Thumbnail #YouTubeGrowth #CreatorNews #SocialPartnerDigital
+```
+
 ## Sources
 - Instagram content protection (secondary): [Gain blog](https://blog.gainapp.com/social-media-updates/)
 - YouTube Studio AI on mobile (secondary): [SocialBee](https://socialbee.com/blog/youtube-updates-news-features/)
@@ -155,5 +212,8 @@ Lesson: trends आते जाते हैं, पर असली content ह
 - Instagram "Museum of Ordinary Things": [Meta Newsroom](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/), [PPC Land](https://ppc.land/instagrams-eight-episode-series-in-india-lets-commenters-steer-the-plot/)
 - Canva x YouTube Shorts: [Social Samosa](https://www.socialsamosa.com/news-2/canva-partners-with-youtube-enable-direct-editing-publishing-of-shorts-12913637), [Manila Bulletin](https://mb.com.ph/2026/12/17/canva-and-youtube-shorts-team-up-to-help-creators-grow-their-channels)
 - Instagram trends India 2026: [BuzzInContent](https://www.buzzincontent.com/insight/punch-to-spotify-wrapped-up-10-instagram-trends-that-kept-india-scrolling-in-2026-12898134)
+- YouTube India 2026 year-end: [YouTube India Blog](https://blog.google/intl/en-in/products/platforms/the-great-indian-watch-along-how-shared-contexts-ruled-youtube-in-2026/), [RouteNote](https://routenote.com/radar/youtube-indias-top-10-songs-of-2026-span-six-different-languages/), [Siasat](https://www.siasat.com/which-song-did-india-play-most-on-youtube-in-2026-top-10-list-3593431/)
+- ChatGPT Voice / GPT-Live: [OpenAI Help](https://help.openai.com/en/articles/8400625-voice-mode), [OpenAI](https://openai.com/index/introducing-gpt-live)
+- Ask Studio thumbnails: [PPC Land](https://ppc.land/youtubes-ask-studio-now-redraws-thumbnails-for-a-channels-old-videos/)
 
 Post karne se pehle official Instagram/YouTube pages pe ek baar confirm kar lena.
