@@ -625,8 +625,8 @@ export const parseCap = (cap) => {
     if (w.startsWith('_')) under = true;
     const s = star;
     const u = under;
-    if (/\*[^\w\u0900-\u097F]*$/.test(w.replace(/_/g, ''))) star = false;
-    if (/_[^\w\u0900-\u097F]*$/.test(w.replace(/\*/g, ''))) under = false;
+    if (/\*[^\w\u0900-\u0963]*$/.test(w.replace(/_/g, ''))) star = false;
+    if (/_[^\w\u0900-\u0963]*$/.test(w.replace(/\*/g, ''))) under = false;
     w = w.replace(/[*_]/g, '');
     out.push({ text: w, star: s, under: u });
   }

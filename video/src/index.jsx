@@ -9,6 +9,7 @@ import { StoryReel2 } from './StoryReel2';
 import { PARTS as SEASON2 } from './generated/season2';
 import { AdReel } from './AdReel';
 import { TipReel } from './TipReel';
+import { CourseReel } from './CourseReel';
 import { ADS } from './generated/ads';
 import { FPS, DURATION_FRAMES } from './script';
 
@@ -55,7 +56,7 @@ const Root = () => (
       <Composition
         key={ad.id}
         id={ad.id}
-        component={ad.style === 'dark' ? TipReel : AdReel}
+        component={ad.style === 'course' ? CourseReel : ad.style === 'dark' ? TipReel : AdReel}
         defaultProps={{ ad }}
         durationInFrames={Math.ceil(ad.duration * FPS)}
         fps={FPS}

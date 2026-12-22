@@ -3,6 +3,7 @@
 Usage: HF_HUB_DISABLE_XET=1 python3 ads/make_ads.py /dir/with/piper/voices [ad-id ...]
 Voice: hi_IN-pratham-medium at speed 0.86, the closest match to the reference reel's voice.
 """
+import hashlib
 import json
 import os
 import subprocess
@@ -15,15 +16,16 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'story'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audio import CLARITY, FPS, RATE, SR, envelope, sfx_sound, synth, synth_eleven, words_and_check, write_wav  # noqa: E402
+from audio import CLARITY, FPS, RATE, SR, _trim, envelope, sfx_sound, synth, synth_eleven, words_and_check, write_wav  # noqa: E402
 from make_story import music  # noqa: E402
 from ads import ADS  # noqa: E402
 from trends import TRENDS  # noqa: E402
 from ai_tips import AI_TIPS  # noqa: E402
 from yt_course import YT_COURSE  # noqa: E402
 from trends3 import TRENDS3  # noqa: E402
+from music_course import MUSIC_COURSE  # noqa: E402
 
-ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3
+ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3 + MUSIC_COURSE
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])
@@ -38,7 +40,16 @@ if ENGINE == 'elevenlabs' and not ELEVEN_VOICE:
     raise SystemExit('Set ELEVEN_VOICE_ID to the ElevenLabs voice to use.')
 
 
+def cb_file(text):
+    h = hashlib.md5(text.encode()).hexdigest()[:12]
+    return ROOT / '.cache' / 'cb' / f'{h}.wav'
+
+
 def speak(text, out, opt):
+    if ENGINE == 'chatterbox':  # pre-rendered by tts_chatterbox.py; a touch faster, trimmed
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(cb_file(text)), '-af', f"atempo={os.environ.get('CB_TEMPO', '1.06')}",
+                        '-ar', str(RATE), '-ac', '1', str(out)], check=True)
+        return _trim(out)
     if ENGINE == 'elevenlabs':
         # ElevenLabs paces itself; slow the phone number a little through its speed setting instead of length-scale
         speed = 0.9 if opt.get('ls', LS) > LS else float(os.environ.get('ELEVEN_SPEED', '1.08'))
@@ -61,15 +72,17 @@ def item_times(at, n_items, n_lines):
     return [a + (b - a) * i / max(1, n_items - 1) for i in range(n_items)]
 
 
-def section_sfx(sec):
+def section_sfx(sec, course=False):
     L = sec['lines']
     g = sec['graphic']
 
     def at(i, f=0.0):
         l = L[min(i, len(L) - 1)]
         return l['start'] + f * l['dur']
-    out = [(sec['start'] + 0.08, 'pop')]
     k = g['kind']
+    if course:
+        return [(at(i, 0.02), 'tick') for i in range(1, len(L))] + ([(at(g.get('valueLine', 1), 0.25) + 1.6, 'ding')] if k == 'countdown' else [])
+    out = [(sec['start'] + 0.08, 'pop')]
     if k == 'price':
         out.append((at(1, 0.3), 'ding'))
     elif k == 'alert':
@@ -120,7 +133,7 @@ def build(ad):
             report.append((err, cap, heard))
             pieces.append((t, pcm))
             lines.append({'cap': cap, 'start': round(t, 3), 'dur': round(dur, 3), 'words': [round(t + w, 3) for w in starts]})
-            t += dur + GAP
+            t += dur + (0.24 if ad.get('style') == 'course' else GAP)
         sections.append({'label': sec['label'], 'graphic': sec['graphic'], 'lines': lines, 'start': s_start})
     total = t - GAP + TAIL
     for k, sec in enumerate(sections):
@@ -142,14 +155,21 @@ def build(ad):
     n_frames = int(np.ceil(total * FPS))
     env = envelope(voice, SR, n_frames)
 
-    m, _ = music('up', total, SR)
-    m = m.astype(np.float64) / 32767
+    if ad.get('style') == 'course':  # licensed Mixkit track kept in .cache/music (not committed)
+        track = ROOT / '.cache' / 'music' / f"{['763', '764', '738'][ad['n'] % 3]}.mp3"
+        raw_m = subprocess.run(['ffmpeg', '-v', 'error', '-stream_loop', '-1', '-i', str(track), '-t', f'{total:.3f}', '-af',
+                                f'loudnorm=I=-16:TP=-2,afade=t=in:d=0.4,afade=t=out:st={total - 1.6:.2f}:d=1.6', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'],
+                               capture_output=True, check=True).stdout
+        m = np.frombuffer(raw_m, np.int16).astype(np.float64) / 32767 * 1.5
+    else:
+        m, _ = music('up', total, SR)
+        m = m.astype(np.float64) / 32767
     n = len(m)
     env_s = np.convolve(env, np.ones(9) / 9, mode='same')
     duck = np.interp(np.arange(n) / SR, np.arange(n_frames) / FPS, np.clip(env_s * 2.5, 0, 1))
     bed = m * (0.12 - 0.08 * duck)
     for k, sec in enumerate(sections):
-        events = section_sfx(sec)
+        events = section_sfx(sec, ad.get('style') == 'course')
         if k:
             events.append((sec['start'] - 0.15, 'whoosh'))
         for at, kind in events:
@@ -160,7 +180,7 @@ def build(ad):
                 bed[i0:i0 + len(seg)] += seg * 0.2
     write_wav(MUSIC / f'{aid}-bed.wav', (np.clip(bed, -0.98, 0.98) * 32767).astype(np.int16), SR)
 
-    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain')), 'style': ad.get('style', 'light'), 'theme': ad.get('theme', 'dark')}
+    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain')), 'style': ad.get('style', 'light'), 'theme': ad.get('theme', 'dark'), **{k: ad[k] for k in ('n', 'of') if k in ad}}
     (GEN / f'{aid}.json').write_text(json.dumps(data, ensure_ascii=False))
     avg = sum(r[0] for r in report) / len(report)
     print(f'{aid}: {total:.1f}s · avg Whisper CER {avg * 100:.0f}%')

@@ -9,6 +9,8 @@ const FONTS = [
   ['Hind', 'Hind-700-deva.woff2', { weight: '700', style: 'normal', unicodeRange: 'U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF' }],
   ['Hind', 'Hind-500-latin.woff2', { weight: '500', style: 'normal', unicodeRange: 'U+0000-00FF, U+2000-206F, U+2122, U+2191, U+2193' }],
   ['Hind', 'Hind-700-latin.woff2', { weight: '700', style: 'normal', unicodeRange: 'U+0000-00FF, U+2000-206F, U+2122, U+2191, U+2193' }],
+  ['Anek', 'Anek-deva.woff2', { weight: '100 800', style: 'normal', unicodeRange: 'U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF' }],
+  ['Anek', 'Anek-latin.woff2', { weight: '100 800', style: 'normal', unicodeRange: 'U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2122, U+2191, U+2193, U+2212' }],
 ];
 if (typeof window !== 'undefined' && 'FontFace' in window) {
   const handle = delayRender('Loading fonts');
@@ -45,5 +47,6 @@ export const F = {
   sans: "'Inter', sans-serif",
   serif: "'Instrument Serif', serif",
   mono: "'JetBrains Mono', monospace",
+  anek: "'Anek', 'Inter', sans-serif",
   hind: "'Hind', 'Inter', sans-serif",
 };

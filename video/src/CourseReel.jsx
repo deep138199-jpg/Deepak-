@@ -1,0 +1,779 @@
+import React from 'react';
+import { AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import {
+  AudioLines, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Check, Disc3, FileCheck, Fingerprint, Globe, Headphones, Heart,
+  Image as ImageIcon, IndianRupee, MapPin, Megaphone, Mic, Music, PenLine, Play, Search, ShieldCheck, Smartphone, Sparkles, Target,
+  Ticket, TrendingUp, Type, Undo2, Users, X,
+} from 'lucide-react';
+import { F } from './theme';
+import { parseCap, wordTimes } from './AdReel';
+
+// Editorial course look: flat red / ink / paper scenes with a drawn-line icon set, scene-specific motion graphics,
+// expo-out easing and diagonal wipes. No emoji. Only the logo, no offer.
+const ICONS = {
+  AudioLines, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Disc3, FileCheck, Fingerprint, Globe, Headphones, Heart, Image: ImageIcon,
+  IndianRupee, Megaphone, Mic, Music, PenLine, Play, ShieldCheck, Smartphone, Sparkles, Target, Ticket, Undo2, Users,
+};
+const RED = '#E11D2A';
+const INK = '#141416';
+const PAPER = '#F3F1EC';
+const TONES = {
+  paper: { bg: PAPER, fg: INK, acc: RED, mut: '#77757A', line: 'rgba(20,20,22,0.13)' },
+  red: { bg: RED, fg: '#FFFFFF', acc: INK, mut: 'rgba(255,255,255,0.8)', line: 'rgba(255,255,255,0.3)' },
+  ink: { bg: INK, fg: '#FFFFFF', acc: '#FF4350', mut: 'rgba(255,255,255,0.62)', line: 'rgba(255,255,255,0.18)' },
+};
+const DEFAULT_TONE = { title: 'ink', network: 'ink', daw: 'ink', outro: 'red', badge: 'paper' };
+const toneOf = (g) => TONES[g.bg ?? DEFAULT_TONE[g.kind] ?? 'paper'];
+
+const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
+const EXPO = Easing.bezier(0.16, 1, 0.3, 1);
+const IO = Easing.bezier(0.65, 0, 0.35, 1);
+const useT = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return f / fps;
+};
+const ease = (t, a, d = 0.7, e = EXPO) => interpolate(t, [a, a + d], [0, 1], { ...clamp, easing: e });
+const rand = (i) => {
+  const x = Math.sin(i * 91.7 + 13.1) * 43758.5453;
+  return x - Math.floor(x);
+};
+
+const Icon = ({ name, C: Comp, size = 60, color, at = 0, w = 2 }) => {
+  const t = useT();
+  const I = Comp ?? ICONS[name];
+  return (
+    <span className="draw" style={{ display: 'inline-flex', '--o': 70 * (1 - ease(t, at, 0.9, IO)) }}>
+      <I size={size} color={color} strokeWidth={w} />
+    </span>
+  );
+};
+const T = ({ children, size = 48, w = 700, color, style }) => (
+  <div style={{ fontFamily: F.anek, fontWeight: w, fontSize: size, lineHeight: 1.2, color, ...style }}>{children}</div>
+);
+const Up = ({ at, d = 0.7, y = 60, children, style }) => {
+  const p = ease(useT(), at, d);
+  return <div style={{ opacity: Math.min(1, p * 1.6), transform: `translateY(${(1 - p) * y}px)`, ...style }}>{children}</div>;
+};
+// Headline: each row slides up out of a mask. *x* is the accent.
+const Head = ({ text, at = 0.15, size = 130, tone, gap = 0.1, align = 'left' }) => {
+  const t = useT();
+  return (
+    <div style={{ textAlign: align }}>
+      {text.split('\n').map((row, i) => (
+        <div key={i} style={{ overflow: 'hidden', padding: `${size * 0.32}px 0 ${size * 0.14}px`, marginTop: -size * (i ? 0.36 : 0.16) }}>
+          <div style={{ transform: `translateY(${(1 - ease(t, at + i * gap, 0.9)) * 130}%)`, fontFamily: F.anek, fontWeight: 800, fontSize: size, lineHeight: 1.08, letterSpacing: -size * 0.012, color: tone.fg, whiteSpace: 'nowrap' }}>
+            {row.split(/(\*[^*]+\*)/).filter(Boolean).map((s, k) => (s[0] === '*' ? <span key={k} style={{ color: tone.acc }}>{s.slice(1, -1)}</span> : <span key={k}>{s}</span>))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+};
+
+const Vinyl = ({ size, icon, t, label = RED }) => (
+  <div style={{ position: 'relative', width: size, height: size, borderRadius: '50%', background: '#0A0A0B', boxShadow: '0 40px 120px rgba(0,0,0,0.55)' }}>
+    <div style={{ position: 'absolute', inset: 0, borderRadius: '50%', background: 'repeating-radial-gradient(circle, #1d1d20 0 2px, #0b0b0c 2px 9px)' }} />
+    <div style={{ position: 'absolute', inset: 0, borderRadius: '50%', background: 'conic-gradient(from 20deg, transparent 0 8%, rgba(255,255,255,0.17) 13%, transparent 19% 50%, transparent 58%, rgba(255,255,255,0.14) 63%, transparent 70%)' }} />
+    <div style={{ position: 'absolute', inset: '31%', borderRadius: '50%', background: label, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <div style={{ position: 'absolute', inset: '7%', transform: `rotate(${t * 60}deg)`, borderRadius: '50%', border: '2px solid rgba(255,255,255,0.35)', borderTopColor: 'transparent' }} />
+      {icon}
+    </div>
+  </div>
+);
+
+// ── scenes ──────────────────────────────────────────────────────────
+const Title = ({ g, tone, ad }) => {
+  const t = useT();
+  const p = ease(t, 0.1, 1.2);
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 390 + (1 - p) * 700, top: 690, transform: `rotate(${(1 - p) * 90}deg)` }}>
+        <Vinyl size={820} t={t} icon={<Icon name={g.icon} size={150} color="#fff" at={0.6} w={1.7} />} />
+      </div>
+      <div style={{ position: 'absolute', left: 72, top: 250 }}>
+        <Up at={0.1}>
+          <div style={{ display: 'inline-block', background: RED, color: '#fff', fontFamily: F.anek, fontWeight: 700, fontSize: 40, padding: '10px 26px 6px' }}>Lesson {ad.n}</div>
+        </Up>
+        <div style={{ marginTop: 22 }}><Head text={g.big} tone={tone} size={Math.min(162, 1830 / Math.max(...g.big.split('\n').map((x) => x.replace(/\*/g, '').length)))} at={0.25} /></div>
+      </div>
+      <div style={{ position: 'absolute', left: 72, top: 1010, display: 'flex', alignItems: 'center', gap: 9, height: 170 }}>
+        {Array.from({ length: 13 }).map((_, i) => (
+          <div key={i} style={{ width: 9, borderRadius: 9, background: i % 4 === 1 ? RED : '#fff', height: 22 + 130 * Math.abs(Math.sin(t * (2.6 + rand(i) * 3) + i * 1.3)) * ease(t, 0.5 + i * 0.03) }} />
+        ))}
+      </div>
+    </>
+  );
+};
+
+const Big = ({ g, tone }) => {
+  const t = useT();
+  const rows = g.text.split('\n');
+  const len = Math.max(...rows.map((r) => r.replace(/\*/g, '').length));
+  const size = Math.min(210, 1750 / len);
+  return (
+    <>
+      {[0, 1, 2, 3].map((i) => (
+        <div key={i} style={{ position: 'absolute', left: 540, top: 820, width: 500 + i * 360, height: 500 + i * 360, borderRadius: '50%', border: `2px solid ${tone.line}`, transform: `translate(-50%,-50%) scale(${ease(t, i * 0.08, 1.4) * (1 + 0.025 * Math.sin(t * 2 - i))})` }} />
+      ))}
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 260, height: 1120, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+        <Head text={g.text} tone={tone} size={size} at={0.2} gap={0.16} />
+        <div style={{ height: 14, width: `${ease(t, 0.8, 1) * 46}%`, background: tone.acc, marginTop: 24 }} />
+      </div>
+    </>
+  );
+};
+
+const Compare = ({ g, at }) => {
+  const t = useT();
+  const panel = (d, k) => {
+    const s = at(k, 0) - (k ? 0.1 : 0) + (k ? 0 : 0.1);
+    const p = ease(t, s, 0.9);
+    const dark = k === 1;
+    const bad = g.bad === 'a' && k === 0;
+    const fade = bad ? ease(t, at(1, 0), 0.8) : 0;
+    const L = [at(k, 0.3), at(k, 0.55), at(k, 0.8)];
+    return (
+      <div style={{ position: 'absolute', left: k ? 552 : 48, top: 300, width: 480, height: 1040, background: dark ? RED : '#fff', transform: `translateY(${(1 - p) * (k ? -1500 : 1500)}px)`, padding: '54px 40px', overflow: 'hidden', opacity: 1 - fade * 0.45 }}>
+        <T size={70} w={800} color={dark ? '#fff' : INK} style={{ letterSpacing: -1, whiteSpace: 'nowrap', fontSize: d[0].length > 9 ? 66 : 76 }}>{d[0]}</T>
+        <div style={{ height: 6, background: dark ? '#fff' : RED, width: `${ease(t, s + 0.4, 0.8) * 100}%`, margin: '16px 0 50px' }} />
+        {d[1].map((r, i) => (
+          <Up key={i} at={L[i]} style={{ display: 'flex', alignItems: 'center', gap: 22, minHeight: 170, borderBottom: i < 2 ? `2px solid ${dark ? 'rgba(255,255,255,0.3)' : 'rgba(20,20,22,0.12)'}` : 'none' }}>
+            <div style={{ width: 62, height: 62, flex: 'none', borderRadius: '50%', background: dark ? '#fff' : bad ? INK : RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <Icon C={bad ? X : Check} size={38} color={dark ? RED : '#fff'} at={L[i] + 0.2} w={3.4} />
+            </div>
+            <T size={48} w={650} color={dark ? '#fff' : INK}>{r}</T>
+          </Up>
+        ))}
+        <div style={{ position: 'absolute', left: 40, bottom: 44, display: 'flex', alignItems: 'flex-end', gap: 8, height: 130 }}>
+          {Array.from({ length: 20 }).map((_, i) => (
+            <div key={i} style={{ width: 12, height: bad ? 5 : (14 + 106 * Math.abs(Math.sin(i * 0.7 + t * 2.4 + k * 2) * Math.cos(i * 0.31))) * p, background: dark ? 'rgba(255,255,255,0.55)' : 'rgba(20,20,22,0.18)' }} />
+          ))}
+        </div>
+      </div>
+    );
+  };
+  return <>{panel(g.a, 0)}{panel(g.b, 1)}</>;
+};
+
+const Doc = ({ g, at, n }) => {
+  const t = useT();
+  const p = ease(t, 0.05, 1.1);
+  const rowAt = (i) => (g.sign ? at(0, 0.25 + i * 0.2) : at(Math.min(i, n - 1), 0.12));
+  const line = (w, i) => <div key={i} style={{ height: 13, width: `${w * ease(t, 0.3 + i * 0.06, 0.8)}%`, background: 'rgba(20,20,22,0.10)', marginTop: 17 }} />;
+  const sg = at(1, 0.15);
+  return (
+    <div style={{ position: 'absolute', left: 110, top: 280, width: 860, height: 1080, perspective: 2200 }}>
+      <div style={{ position: 'absolute', inset: 0, background: RED, transform: `translate(${p * 26}px, ${p * 26}px) rotate(${p * 2.5}deg)` }} />
+      <div style={{ position: 'absolute', inset: 0, background: '#fff', transform: `rotateX(${(1 - p) * 50}deg) translateY(${(1 - p) * 700}px) rotate(${-1 + Math.sin(t * 0.8) * 0.4}deg)`, boxShadow: '0 40px 90px rgba(20,20,22,0.18)', padding: '60px 64px' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+          <T size={78} w={800} color={INK}>{g.title}</T>
+          <Icon C={FileCheck} size={86} color={RED} at={0.5} />
+        </div>
+        {[100, 92].map(line)}
+        {g.rows.map((r, i) => {
+          const a = rowAt(i);
+          const h = ease(t, a, 0.6, IO);
+          return (
+            <div key={i} style={{ marginTop: 34 }}>
+              <div style={{ position: 'relative', display: 'inline-block', padding: '12px 18px 4px', marginLeft: -18 }}>
+                <div style={{ position: 'absolute', inset: 0, width: `${h * 100}%`, background: RED }} />
+                <T size={58} w={700} color={h > 0.5 ? '#fff' : 'rgba(20,20,22,0.45)'} style={{ position: 'relative', whiteSpace: 'nowrap' }}>{r}</T>
+              </div>
+              {[96, 70].map((w, k) => line(w, k + 2 + i))}
+            </div>
+          );
+        })}
+        <div style={{ position: 'absolute', left: 64, right: 64, bottom: 56 }}>
+          {g.sign ? (
+            <svg width="420" height="130" viewBox="0 0 420 130" fill="none">
+              <path d="M10 90 C40 10 70 10 62 70 C56 118 30 112 46 80 C66 46 96 60 98 84 C100 104 116 96 124 74 C132 54 146 62 146 82 C148 104 170 90 178 60 C190 14 214 10 204 60 C198 104 220 104 236 74 C250 50 268 60 264 84 C262 104 296 96 320 66 C340 44 370 50 408 40" stroke={RED} strokeWidth="6" strokeLinecap="round" pathLength="1" strokeDasharray="1" strokeDashoffset={1 - ease(t, sg, 1.6, IO)} />
+            </svg>
+          ) : null}
+          <div style={{ height: 3, width: 420, background: INK }} />
+          <T size={32} w={500} color="#77757A" style={{ marginTop: 10 }}>Signature</T>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const SearchG = ({ g, at }) => {
+  const t = useT();
+  const k = interpolate(t, [0.6, 2.2], [0, 1], clamp);
+  const chars = Array.from(g.query);
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 330 }}>
+      <Up at={0.1}>
+        <div style={{ background: '#fff', border: `5px solid ${INK}`, height: 170, display: 'flex', alignItems: 'center', gap: 28, padding: '0 40px' }}>
+          <Icon C={Search} size={76} color={RED} at={0.3} w={2.6} />
+          <T size={66} w={700} color={INK}>{chars.slice(0, Math.round(k * chars.length)).join('')}<span style={{ opacity: t % 0.8 < 0.45 ? 1 : 0, color: RED }}>|</span></T>
+        </div>
+      </Up>
+      <div style={{ marginTop: 60 }}>
+        {g.places.map((pl, i) => {
+          const a = at(1, 0.05 + i * 0.16);
+          const on = ease(t, a, 0.5);
+          return (
+            <Up key={i} at={at(0, 0.45 + i * 0.12)} style={{ marginTop: 26 }}>
+              <div style={{ position: 'relative', height: 190, background: '#fff', overflow: 'hidden', display: 'flex', alignItems: 'center', padding: '0 44px', justifyContent: 'space-between' }}>
+                <div style={{ position: 'absolute', inset: 0, background: RED, transform: `scaleX(${on})`, transformOrigin: 'left' }} />
+                <T size={68} w={750} color={on > 0.4 ? '#fff' : INK} style={{ position: 'relative' }}>{pl}</T>
+                <div style={{ position: 'relative', display: 'flex', alignItems: 'center', gap: 20, opacity: on }}>
+                  <T size={42} w={600} color="#fff">नाम खाली है</T>
+                  <Icon C={Check} size={74} color="#fff" at={a + 0.15} w={3.2} />
+                </div>
+              </div>
+            </Up>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const Steps = ({ g, tone, at, n }) => {
+  const t = useT();
+  const two = g.rows.length < 3;
+  const h = two ? 430 : 290;
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 270 }}>
+      <Head text={g.title} tone={tone} size={98} at={0.05} />
+      <div style={{ marginTop: 34 }}>
+        {g.rows.map(([ic, a, b], i) => {
+          const s = at(i, 0);
+          const next = i + 1 < g.rows.length ? at(i + 1, 0) : 1e9;
+          const p = ease(t, s, 0.7);
+          const on = p * (1 - ease(t, next, 0.5));
+          return (
+            <div key={i} style={{ position: 'relative', height: h, borderTop: `3px solid ${tone.line}`, display: 'flex', alignItems: 'center', gap: 40, padding: '0 34px' }}>
+              <div style={{ position: 'absolute', inset: 0, background: RED, transform: `scaleY(${on})`, transformOrigin: t < next ? 'bottom' : 'top' }} />
+              <div style={{ position: 'relative', opacity: p, transform: `translateX(${(1 - p) * -80}px) scale(${1 + on * 0.06})` }}>
+                <Icon name={ic} size={two ? 190 : 128} color={on > 0.5 ? '#fff' : RED} at={s + 0.05} w={1.7} />
+              </div>
+              <div style={{ position: 'relative', opacity: p, transform: `translateX(${(1 - p) * 90}px)` }}>
+                <T size={two ? 76 : 68} w={800} color={on > 0.5 ? '#fff' : INK}>{a}</T>
+                <T size={two ? 48 : 43} w={500} color={on > 0.5 ? 'rgba(255,255,255,0.88)' : '#77757A'} style={{ marginTop: 2 }}>{b}</T>
+              </div>
+              <T size={40} w={700} color={on > 0.5 ? '#fff' : tone.mut} style={{ position: 'absolute', right: 30, top: 22 }}>{i + 1}</T>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const Focus = ({ box, on }) => (
+  <div style={{ position: 'absolute', left: box[0] - 10, top: box[1] - 10, width: box[2] + 20, height: box[3] + 20, border: `6px solid ${RED}`, opacity: on, transform: `scale(${1.08 - 0.08 * on})` }} />
+);
+const ChannelG = ({ at }) => {
+  const t = useT();
+  const L = [0, 1, 2, 3].map((i) => at(i, 0));
+  const e = (i) => ease(t, L[i], 0.8, IO);
+  const inn = ease(t, 0, 1);
+  const type = (s, a, d) => Array.from(s).slice(0, Math.round(interpolate(t, [a, a + d], [0, 1], clamp) * Array.from(s).length)).join('');
+  // camera: follow the part being talked about
+  const camY = 0 + e(1) * 70 - e(2) * 150 - e(3) * 330;
+  const zoom = 1.12 + 0.1 * Math.sin(Math.min(1, e(3)) * Math.PI);
+  const on = (i) => ease(t, L[i] + 0.35, 0.4) * (1 - (i < 3 ? ease(t, L[i + 1], 0.3) : 0));
+  const row = (label, i, k) => (
+    <div key={k} style={{ marginTop: 22, opacity: ease(t, L[3] + 0.4 + i * 0.35, 0.6) }}>
+      <T size={34} w={750} color={INK}>{label}</T>
+      <div style={{ display: 'flex', gap: 14, marginTop: 8 }}>
+        {[0, 1, 2].map((j) => (
+          <div key={j} style={{ width: k === 1 ? 112 : 204, height: k === 1 ? 180 : 116, background: (i + j) % 3 === 0 ? RED : (i + j) % 3 === 1 ? INK : '#CFCBC3', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${ease(t, L[3] + 0.5 + i * 0.35 + j * 0.1, 0.6)})` }}>
+            <Play size={38} color="#fff" fill="#fff" />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+  return (
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 230, height: 1200, overflow: 'hidden' }}>
+      <div style={{ position: 'absolute', left: 190, top: 60, width: 700, height: 1420, transform: `translateY(${(1 - inn) * 1300 + camY}px) scale(${zoom})`, transformOrigin: '50% 12%', background: INK, borderRadius: 70, padding: 18, boxShadow: '0 50px 120px rgba(20,20,22,0.35)' }}>
+        <div style={{ position: 'relative', width: '100%', height: '100%', background: '#fff', borderRadius: 54, overflow: 'hidden' }}>
+          <div style={{ height: 250, background: '#DEDAD2', position: 'relative', overflow: 'hidden' }}>
+            <div style={{ position: 'absolute', inset: 0, background: RED, transform: `scaleX(${ease(t, L[1] + 1.2, 0.9)})`, transformOrigin: 'left' }} />
+            <div style={{ position: 'absolute', left: 250, top: 78, opacity: ease(t, L[1] + 1.7, 0.6) }}>
+              <T size={52} w={800} color="#fff">नया गाना</T>
+              <T size={40} w={600} color="#fff">15 जनवरी, शाम 6 बजे</T>
+            </div>
+          </div>
+          <div style={{ position: 'absolute', left: 34, top: 170, width: 170, height: 170, borderRadius: '50%', background: '#C4BFB5', border: '8px solid #fff', overflow: 'hidden' }}>
+            <svg viewBox="0 0 170 170" style={{ opacity: ease(t, L[1] + 0.3, 0.6), background: INK }}><circle cx="85" cy="66" r="32" fill="#fff" /><path d="M22 170 C22 118 52 106 85 106 C118 106 148 118 148 170 Z" fill="#fff" /></svg>
+          </div>
+          <div style={{ padding: '104px 34px 0' }}>
+            <T size={60} w={800} color={INK} style={{ height: 72 }}>{type('आपका नाम', L[0] + 0.5, 1) || ' '}</T>
+            <T size={36} w={500} color="#77757A" style={{ height: 46 }}>{type('@aapkanaam', L[0] + 1.5, 1)}</T>
+            <div style={{ marginTop: 22, padding: '20px 24px 14px', background: PAPER, height: 178, boxSizing: 'border-box' }}>
+              {['पंजाब से singer. दिल की बातें, देसी beats.', 'Booking: aap@email.com', 'Instagram: @aapkanaam'].map((s, i) => (
+                <T key={i} size={31} w={i ? 650 : 500} color={i ? RED : INK} style={{ height: 46, whiteSpace: 'nowrap' }}>{type(s, L[2] + 0.3 + i * 1.1, 1)}</T>
+              ))}
+            </div>
+            {row('Official videos', 0, 0)}
+            {row('Shorts', 1, 1)}
+            {row('Live', 2, 2)}
+          </div>
+          <Focus box={[34, 350, 420, 122]} on={on(0)} />
+          <Focus box={[14, 14, 636, 330]} on={on(1)} />
+          <Focus box={[34, 494, 596, 178]} on={on(2)} />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const Badge = ({ g, tone, at }) => {
+  const t = useT();
+  const b = at(1, 0);
+  const p = ease(t, b, 0.7, Easing.out(Easing.back(2.2)));
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 270 }}>
+      <Head text={'Official\n*Artist Channel*'} tone={tone} size={124} at={0.1} />
+      <Up at={0.5} style={{ marginTop: 50, background: '#fff', padding: '44px 44px', display: 'flex', alignItems: 'center', gap: 36 }}>
+        <div style={{ width: 170, height: 170, borderRadius: '50%', background: INK, overflow: 'hidden', flex: 'none' }}>
+          <svg viewBox="0 0 170 170"><circle cx="85" cy="66" r="32" fill="#fff" /><path d="M22 170 C22 118 52 106 85 106 C118 106 148 118 148 170 Z" fill="#fff" /></svg>
+        </div>
+        <T size={76} w={800} color={INK}>आपका नाम</T>
+        <div style={{ position: 'relative', width: 96, height: 96, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${p})` }}>
+          <div style={{ position: 'absolute', inset: -40 * ((t * 0.9) % 1), borderRadius: '50%', border: `4px solid ${RED}`, opacity: 1 - ((t * 0.9) % 1) }} />
+          <Icon C={Music} size={54} color="#fff" at={b + 0.2} w={2.8} />
+        </div>
+      </Up>
+      <div style={{ marginTop: 30 }}>
+        {[0, 1, 2].map((i) => {
+          const q = ease(t, at(1, 0.4) + i * 0.18, 0.8);
+          return (
+            <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 30, height: 128, borderBottom: `2px solid ${tone.line}`, opacity: q, transform: `translateX(${(1 - q) * (i % 2 ? -500 : 500)}px)` }}>
+              <div style={{ width: 92, height: 92, background: [RED, INK, '#B9B4A9'][i], display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Play size={38} color="#fff" fill="#fff" /></div>
+              <T size={50} w={700} color={INK}>गाना {i + 1}</T>
+              <div style={{ flex: 1, height: 8, background: tone.line }}><div style={{ height: 8, width: `${((t * 14 + i * 27) % 100) * q}%`, background: RED }} /></div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const Daw = ({ g, at }) => {
+  const t = useT();
+  const m = ease(t, at(1, 0), 1.2, IO);
+  const mix = ease(t, at(0, 0.4), 1.6, IO);
+  const X0 = 270;
+  const W = 740;
+  const ph = (t * 105) % W;
+  return (
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 290 }}>
+      {g.tracks.map((name, i) => {
+        const master = i === 3;
+        const p = master ? m : ease(t, 0.1 + i * 0.12);
+        const lvl = master ? 1 : [0.55 + 0.4 * mix, 1 - 0.35 * mix, 0.9 - 0.3 * mix][i];
+        return (
+          <div key={i} style={{ position: 'relative', height: 262, borderTop: '2px solid rgba(255,255,255,0.14)', background: master ? `rgba(225,29,42,${0.95 * m})` : 'transparent', opacity: p }}>
+            <T size={50} w={750} color="#fff" style={{ position: 'absolute', left: 60, top: 62 }}>{name}</T>
+            <div style={{ position: 'absolute', left: 60, top: 146, width: 150, height: 10, background: 'rgba(255,255,255,0.2)' }}>
+              <div style={{ height: 10, width: `${lvl * 88}%`, background: master ? '#fff' : RED }} />
+              <div style={{ position: 'absolute', left: `${lvl * 88 - 6}%`, top: -13, width: 14, height: 36, background: '#fff' }} />
+            </div>
+            <div style={{ position: 'absolute', left: X0, top: 0, bottom: 0, width: W, display: 'flex', alignItems: 'center', gap: 5 }}>
+              {Array.from({ length: 53 }).map((_, k) => {
+                const env = master ? 0.72 + 0.28 * rand(k) : i === 1 ? (k % 4 === 0 ? 1 : 0.25 + 0.2 * rand(k)) : i === 2 ? 0.45 + 0.4 * Math.sin(k * 0.45) ** 2 : 0.15 + 0.85 * rand(k + 7) * Math.abs(Math.sin(k * 0.21));
+                const near = Math.max(0, 1 - Math.abs(k * 14 - ph) / 60);
+                return <div key={k} style={{ width: 9, height: Math.max(6, 200 * env * lvl * (1 + near * 0.12)) * p, background: k * 14 < ph ? '#fff' : master ? 'rgba(255,255,255,0.5)' : 'rgba(255,255,255,0.32)' }} />;
+              })}
+            </div>
+          </div>
+        );
+      })}
+      <div style={{ position: 'absolute', left: X0 + ph, top: -24, width: 5, height: 1090, background: '#FF4350' }}>
+        <div style={{ position: 'absolute', left: -13, top: -6, width: 31, height: 24, background: '#FF4350' }} />
+      </div>
+    </div>
+  );
+};
+
+const Network = ({ g, at }) => {
+  const t = useT();
+  const C0 = [540, 800];
+  const pts = g.nodes.map((_, i) => {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / g.nodes.length;
+    return [540 + Math.cos(a) * 345, 800 + Math.sin(a) * 440];
+  });
+  const back = t > at(1, 0);
+  const hub = ease(t, at(0, 0.25), 0.9);
+  return (
+    <>
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
+        {pts.map(([x, y], i) => {
+          const s = at(0, 0.5) + i * 0.13;
+          const p = ease(t, s, 0.8, IO);
+          return (
+            <g key={i}>
+              <line x1={C0[0]} y1={C0[1]} x2={C0[0] + (x - C0[0]) * p} y2={C0[1] + (y - C0[1]) * p} stroke={back ? '#FF4350' : 'rgba(255,255,255,0.4)'} strokeWidth="4" />
+              {p >= 1 && [0, 0.5].map((o) => {
+                let k = (t * 0.75 + o + i * 0.17) % 1;
+                if (back) k = 1 - k;
+                return <circle key={o} cx={C0[0] + (x - C0[0]) * k} cy={C0[1] + (y - C0[1]) * k} r={back ? 15 : 11} fill={back ? '#FF4350' : '#fff'} />;
+              })}
+            </g>
+          );
+        })}
+      </svg>
+      <div style={{ position: 'absolute', left: 540, top: 800, transform: `translate(-50%,-50%) scale(${0.55 + 0.45 * hub})` }}>
+        <Vinyl size={380} t={t} icon={<Icon C={back ? IndianRupee : Music} size={90} color="#fff" at={back ? at(1, 0) : 0.2} w={2.4} />} />
+      </div>
+      <div style={{ position: 'absolute', left: 540, top: 1008, transform: 'translate(-50%,0)', opacity: hub, background: RED, padding: '10px 26px 4px' }}><T size={42} w={750} color="#fff">{g.hub}</T></div>
+      {pts.map(([x, y], i) => {
+        const p = ease(t, at(0, 0.5) + i * 0.13 + 0.35, 0.7);
+        return (
+          <div key={i} style={{ position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${p})`, background: '#fff', padding: '26px 30px 16px', whiteSpace: 'nowrap' }}>
+            <T size={42} w={750} color={INK}>{g.nodes[i]}</T>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+const Countdown = ({ g, tone, at }) => {
+  const t = useT();
+  const s = at(g.valueLine ?? 1, 0.25);
+  const k = ease(t, s, 1.7, IO);
+  const from = g.value === 7 ? 28 : 4000;
+  const v = Math.round(from + (g.value - from) * k);
+  const on = k > 0.5;
+  const foot = g.value === 8000 ? ease(t, at(2, 0), 0.7) : 0;
+  const frac = g.value === 7 ? v / 28 : v / 8000;
+  const R = 400;
+  return (
+    <>
+      <svg width="1080" height="1000" style={{ position: 'absolute', left: 0, top: 260 }}>
+        <g transform="translate(540 470)">
+          {Array.from({ length: 72 }).map((_, i) => {
+            const a = (i / 72) * Math.PI * 2 - Math.PI / 2;
+            const lit = i / 72 < frac * ease(t, 0.1, 1.2);
+            const r1 = R - (i % 6 ? 26 : 48);
+            return <line key={i} x1={Math.cos(a) * r1} y1={Math.sin(a) * r1} x2={Math.cos(a) * R} y2={Math.sin(a) * R} stroke={lit ? RED : 'rgba(20,20,22,0.16)'} strokeWidth="8" />;
+          })}
+        </g>
+      </svg>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 540, textAlign: 'center' }}>
+        <T size={g.value === 7 ? 330 : 220} w={800} color={INK} style={{ lineHeight: 1, letterSpacing: -6, height: 290, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('en-IN')}</T>
+        <T size={68} w={700} color={RED}>{g.unit}</T>
+      </div>
+      <div style={{ position: 'absolute', left: 60, right: 60, top: 1185, textAlign: 'center' }}>
+        {foot > 0 ? (
+          <div style={{ background: RED, padding: '28px 20px 18px', transform: `scaleX(${foot})` }}><T size={50} w={750} color="#fff">31 Jan 2027 तक नई terms accept करो</T></div>
+        ) : (
+          <T size={54} w={700} color={INK}>{on ? g.label : g.value === 7 ? 'Distributor को गाना दो' : 'अभी का नियम, पूरे 1 साल में'}</T>
+        )}
+        <T size={34} w={500} color={tone.mut} style={{ marginTop: 18, opacity: ease(t, s + 0.6) }}>{g.source}</T>
+      </div>
+    </>
+  );
+};
+
+const Timeline = ({ g, tone, at, n }) => {
+  const t = useT();
+  const idx = g.itemLines ?? g.rows.map((_, i) => i);
+  const S = idx.map((l, i) => at(l, i && idx[i - 1] === l ? 0.5 : 0.02));
+  const H = 264;
+  const prog = S.reduce((a, s, i) => a + (i ? ease(t, s, 0.7, IO) : 0), 0);
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 300 }}>
+      <div style={{ position: 'absolute', left: 44, top: 60, width: 8, height: H * (g.rows.length - 1), background: tone.line }} />
+      <div style={{ position: 'absolute', left: 44, top: 60, width: 8, height: H * prog, background: RED }} />
+      {g.rows.map(([a, b], i) => {
+        const p = ease(t, S[i] + (i ? 0.3 : 0), 0.7);
+        const on = p * (i + 1 < S.length ? 1 - ease(t, S[i + 1], 0.5) : 1);
+        return (
+          <div key={i} style={{ position: 'absolute', top: i * H, left: 0, right: 0 }}>
+            <div style={{ position: 'absolute', left: 8, top: 24, width: 80, height: 80, borderRadius: '50%', background: p > 0.3 ? RED : PAPER, border: `8px solid ${p > 0.3 ? RED : '#C9C5BC'}`, boxSizing: 'border-box', transform: `scale(${1 + on * 0.2})`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              {p > 0.3 && <Icon C={Check} size={46} color="#fff" at={S[i] + 0.4} w={4} />}
+            </div>
+            <div style={{ marginLeft: 140, height: 226, position: 'relative', overflow: 'hidden', background: '#fff', opacity: 0.35 + 0.65 * p, transform: `translateX(${(1 - p) * 60}px)` }}>
+              <div style={{ position: 'absolute', inset: 0, background: INK, transform: `scaleX(${on})`, transformOrigin: 'left' }} />
+              <div style={{ position: 'relative', padding: '38px 40px' }}>
+                <T size={44} w={650} color={on > 0.5 ? '#FF6670' : RED}>{a}</T>
+                <T size={64} w={800} color={on > 0.5 ? '#fff' : INK}>{b}</T>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+const ShortG = ({ g, tone, at }) => {
+  const t = useT();
+  const ic = [Mic, Headphones, BookOpen, Type];
+  const s = at(0, 0.2);
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, top: 265 }}><Head text={'1 गाना, *10 Shorts*'} tone={tone} size={112} at={0.05} /></div>
+      {Array.from({ length: 10 }).map((_, i) => {
+        const p = ease(t, s + i * 0.09, 0.9);
+        const c = i % 5;
+        const r = Math.floor(i / 5);
+        const x = 72 + c * 190;
+        const y = 480 + r * 420;
+        const k = (i * 3) % 4;
+        const hl = t > at(1, 0) ? ease(t, at(1, 0.03 + [0, 0.13, 0.28, 0.6][k]), 0.5) : 0;
+        const I = ic[k];
+        const base = hl > 0.5 ? RED : i % 2 ? INK : '#fff';
+        const fg = base === '#fff' ? INK : '#fff';
+        return (
+          <div key={i} style={{ position: 'absolute', left: 540 - 88 + (x - 452) * p, top: 700 + (y - 700) * p, width: 176, height: 390, background: base, transform: `rotate(${(1 - p) * (i - 5) * 5}deg) translateY(${Math.sin(t * 1.6 + i) * 6}px)`, boxShadow: '0 18px 40px rgba(20,20,22,0.16)', overflow: 'hidden', opacity: ease(t, 0.1, 0.4) }}>
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 84, display: 'flex', justifyContent: 'center' }}><Icon C={I} size={84} color={fg} at={s + i * 0.09 + 0.4} w={1.7} /></div>
+            <T size={32} w={700} color={fg} style={{ position: 'absolute', left: 0, right: 0, top: 196, textAlign: 'center' }}>{g.tags[k]}</T>
+            <div style={{ position: 'absolute', left: 18, right: 18, bottom: 36, display: 'flex', alignItems: 'flex-end', gap: 5, height: 60 }}>
+              {Array.from({ length: 12 }).map((_, j) => <div key={j} style={{ flex: 1, height: 8 + 50 * Math.abs(Math.sin(t * 4 + j * 0.9 + i)), background: fg, opacity: 0.5 }} />)}
+            </div>
+            <div style={{ position: 'absolute', left: 0, bottom: 0, height: 9, width: `${(t * 22 + i * 13) % 100}%`, background: base === RED ? '#fff' : RED }} />
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+const Ads = ({ at }) => {
+  const t = useT();
+  const a1 = at(1, 0);
+  const a2 = at(2, 0);
+  const Card = ({ i, title, icon, children }) => (
+    <Up at={at(i, 0)} y={140} style={{ position: 'absolute', left: 72, right: 72, top: 280 + i * 372, height: 350, background: '#fff', overflow: 'hidden' }}>
+      <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 12, background: RED }} />
+      <div style={{ position: 'absolute', left: 48, top: 30, display: 'flex', alignItems: 'center', gap: 20 }}><Icon C={icon} size={58} color={RED} at={at(i, 0) + 0.2} w={2.2} /><T size={52} w={800} color={INK}>{title}</T></div>
+      {children}
+    </Up>
+  );
+  const chip = (s, on, k) => (
+    <div key={k} style={{ padding: '14px 28px 6px', background: on > 0.5 ? INK : PAPER, transform: `scale(${0.9 + 0.1 * on})` }}><T size={42} w={650} color={on > 0.5 ? '#fff' : '#9A968E'}>{s}</T></div>
+  );
+  const age = ease(t, a1 + 0.3, 1.2, IO);
+  return (
+    <>
+      <Card i={0} title="जगह" icon={MapPin}>
+        <div style={{ position: 'absolute', right: 130, top: 175, width: 0, height: 0 }}>
+          {[0, 1, 2].map((k) => {
+            const r = (t * 0.45 + k / 3) % 1;
+            return <div key={k} style={{ position: 'absolute', width: r * 440, height: r * 440, left: -r * 220, top: -r * 220, borderRadius: '50%', border: `5px solid ${RED}`, opacity: 1 - r }} />;
+          })}
+          <div style={{ position: 'absolute', width: 34, height: 34, left: -17, top: -17, borderRadius: '50%', background: RED }} />
+        </div>
+        <div style={{ position: 'absolute', left: 48, top: 130, width: 600, display: 'flex', flexWrap: 'wrap', gap: 16 }}>
+          {['पंजाब', 'Delhi', 'Haryana', 'Canada'].map((s, k) => chip(s, k === 3 ? 0 : ease(t, at(0, 0.3 + k * 0.17), 0.4), k))}
+        </div>
+      </Card>
+      <Card i={1} title="Audience" icon={Users}>
+        <div style={{ position: 'absolute', left: 48, right: 60, top: 150 }}>
+          <div style={{ position: 'relative', height: 12, background: '#E3DFD7' }}>
+            <div style={{ position: 'absolute', left: `${8 * age}%`, right: `${100 - (100 - 45 * age)}%`, top: 0, bottom: 0, background: RED }} />
+            {[8 * age, 100 - 45 * age].map((l, k) => <div key={k} style={{ position: 'absolute', left: `calc(${l}% - 22px)`, top: -16, width: 44, height: 44, borderRadius: '50%', background: '#fff', border: `8px solid ${RED}`, boxSizing: 'border-box' }} />)}
+          </div>
+          <T size={38} w={600} color="#77757A" style={{ marginTop: 26 }}>उम्र 18-34</T>
+          <div style={{ display: 'flex', gap: 16, marginTop: 8 }}>{['Punjabi', 'Hindi', 'मिलते singers'].map((s, k) => chip(s, ease(t, at(1, 0.3 + k * 0.2), 0.4), k))}</div>
+        </div>
+      </Card>
+      <Card i={2} title="Budget test" icon={TrendingUp}>
+        <div style={{ position: 'absolute', left: 48, right: 60, top: 118 }}>
+          {[['Clip A', 34], ['Clip B', 88], ['Clip C', 22]].map(([s, v], k) => (
+            <div key={k} style={{ display: 'flex', alignItems: 'center', gap: 24, height: 72 }}>
+              <T size={40} w={700} color={INK} style={{ width: 120 }}>{s}</T>
+              <div style={{ flex: 1, height: 40, background: PAPER }}><div style={{ height: 40, width: `${v * ease(t, a2 + 0.7, 2.4, IO)}%`, background: k === 1 ? RED : '#B9B4A9' }} /></div>
+              <div style={{ width: 50 }}>{k === 1 && t > at(2, 0.7) && <Icon C={Check} size={50} color={RED} at={at(2, 0.7)} w={4} />}</div>
+            </div>
+          ))}
+        </div>
+      </Card>
+    </>
+  );
+};
+
+const Streams = ({ g, at }) => {
+  const t = useT();
+  const Y = [300, 540, 780];
+  return (
+    <>
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }} fill="none">
+        {Y.map((y, i) => {
+          const s = at(i, 0.35);
+          const bx = 1090 - i * 38;
+          const ey = 1225 - i * 35;
+          const d = `M 940 ${y + 104} C ${bx} ${y + 104}, ${bx} ${ey}, 640 ${ey}`;
+          return (
+            <g key={i}>
+              <path d={d} stroke={RED} strokeWidth="9" pathLength="1" strokeDasharray="1" strokeDashoffset={1 - ease(t, s, 1, IO)} />
+            </g>
+          );
+        })}
+      </svg>
+      {g.rows.map(([ic, s], i) => {
+        const p = ease(t, at(i, 0), 0.8);
+        const on = p * (i < 2 ? 1 - ease(t, at(i + 1, 0), 0.5) : 1);
+        return (
+          <div key={i} style={{ position: 'absolute', left: 72, top: Y[i], width: 868, height: 208, background: on > 0.5 ? INK : '#fff', transform: `translateX(${(1 - p) * -1100}px)`, display: 'flex', alignItems: 'center', gap: 40, padding: '0 44px', boxSizing: 'border-box' }}>
+            <Icon name={ic} size={106} color={on > 0.5 ? '#FF4350' : RED} at={at(i, 0) + 0.3} w={1.8} />
+            <T size={66} w={800} color={on > 0.5 ? '#fff' : INK}>{s}</T>
+          </div>
+        );
+      })}
+      <div style={{ position: 'absolute', left: 540, top: 1190, transform: `translate(-50%,-50%) scale(${1 + 0.13 * [0, 1, 2].reduce((a, i) => a + ease(t, at(i, 0.35) + 0.7, 0.6), 0)})`, width: 230, height: 230, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Icon name="IndianRupee" size={120} color="#fff" at={0.3} w={2.4} />
+      </div>
+    </>
+  );
+};
+
+const Growth = ({ g, tone, at }) => {
+  const t = useT();
+  const a = at(0, 0.35);
+  const b = at(1, 0.6);
+  const k = interpolate(t, [a, b], [0, g.months], clamp);
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, top: 265 }}>
+        <Head text="*Catalog* बनाओ" tone={tone} size={118} at={0.05} />
+        <div style={{ display: 'flex', alignItems: 'baseline', gap: 20 }}><T size={150} w={800} color={RED} style={{ lineHeight: 1 }}>{Math.round(k)}</T><T size={62} w={700} color={INK}>गाने</T></div>
+      </div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 700, height: 660, display: 'flex', alignItems: 'flex-end', gap: 12 }}>
+        {Array.from({ length: g.months }).map((_, i) => {
+          const p = ease(k, i, 1, (x) => x);
+          return (
+            <div key={i} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12 }}>
+              <div style={{ transform: `scale(${p}) rotate(${t * 90}deg)`, width: 62, height: 62, borderRadius: '50%', background: `radial-gradient(circle, #fff 0 9%, ${RED} 10% 34%, ${INK} 35%)` }} />
+              <div style={{ width: '100%', height: (50 + i * 40) * p, background: i === Math.ceil(k) - 1 ? RED : INK }} />
+              <T size={32} w={600} color={tone.mut}>{i + 1}</T>
+            </div>
+          );
+        })}
+      </div>
+    </>
+  );
+};
+
+const Logo = ({ size, tone }) => (
+  <span style={{ fontFamily: F.sans, fontWeight: 800, fontSize: size, letterSpacing: 0, color: tone.fg, whiteSpace: 'nowrap' }}>
+    SOCIAL<span style={{ color: tone.acc }}>PARTNER</span> <span style={{ fontWeight: 500, fontSize: size * 0.72, letterSpacing: 2, opacity: 0.75 }}>DIGITAL</span>
+  </span>
+);
+const Outro = ({ g, tone }) => {
+  const t = useT();
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 540, top: 830, transform: `translateX(-50%) translateY(${(1 - ease(t, 0, 1.1)) * 1200}px)` }}><Vinyl size={760} t={t} label={PAPER} icon={<Icon C={Play} size={150} color={RED} at={0.5} />} /></div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 290 }}>
+        <Up at={0.15}><T size={54} w={600} color="#fff">{g.next ? 'अगला lesson' : 'Course पूरा'}</T></Up>
+        <Head text={g.next ?? 'अब तुम्हारी बारी'} tone={{ ...tone }} size={Math.min(140, 1900 / Array.from(g.next ?? 'अब तुम्हारी बारी').length)} at={0.25} />
+        <Up at={0.7} style={{ marginTop: 60 }}><Logo size={54} tone={tone} /></Up>
+      </div>
+    </>
+  );
+};
+
+const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, outro: Outro };
+
+// ── frame ───────────────────────────────────────────────────────────
+const WIPE = 0.5;
+const wipe = (p) => `polygon(0 ${118 - p * 136}%, 100% ${100 - p * 118}%, 100% 100%, 0 100%)`;
+const Scene = ({ sec, ad, first, i }) => {
+  const t = useT();
+  const { fps } = useVideoConfig();
+  const g = sec.graphic;
+  const tone = toneOf(g);
+  const len = sec.end - sec.start;
+  const at = (k, f = 0) => {
+    const l = sec.lines[Math.min(k, sec.lines.length - 1)];
+    return l.start + f * l.dur;
+  };
+  const G = KINDS[g.kind];
+  const band = first ? 1 : ease(t, 0, WIPE, IO);
+  const main = first ? 1 : ease(t, 0.1, WIPE, IO);
+  const n = String(ad.n).padStart(2, '0');
+  return (
+    <AbsoluteFill>
+      {band < 1 || main < 1 ? <AbsoluteFill style={{ background: tone.bg === RED ? INK : RED, clipPath: wipe(band) }} /> : null}
+      <AbsoluteFill style={{ background: tone.bg, clipPath: main < 1 ? wipe(main) : undefined, overflow: 'hidden' }}>
+        <AbsoluteFill style={{ transform: `scale(${1 + 0.022 * (t / Math.max(4, len))})`, transformOrigin: '50% 42%' }}>
+          <G g={g} tone={tone} at={at} n={sec.lines.length} ad={ad} fps={fps} />
+        </AbsoluteFill>
+        <div style={{ position: 'absolute', left: 72, right: 72, top: 112, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+          <Logo size={34} tone={tone} />
+          <T size={34} w={700} color={tone.fg}>{n} / {ad.of}</T>
+        </div>
+        <div style={{ position: 'absolute', left: 72, right: 72, top: 178, height: 4, background: tone.line }}>
+          <div style={{ height: 4, width: `${((sec.abs + Math.min(t, len)) / ad.duration) * 100}%`, background: tone.acc }} />
+        </div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+const Caption = ({ ad }) => {
+  const t = useT();
+  const si = ad.sections.reduce((m, s, i) => (t >= s.start + (i ? 0.3 : 0) ? i : m), 0);
+  const tone = toneOf(ad.sections[si].graphic);
+  const lines = ad.sections[si].lines;
+  const li = lines.reduce((m, l, i) => (t >= l.start - 0.05 ? i : m), 0);
+  const line = lines[li];
+  const words = parseCap(line.cap);
+  const total = words.reduce((n, w) => n + w.text.length + 1, 0);
+  const wt = wordTimes(line, words.length);
+  let acc = 0;
+  words.forEach((w, j) => {
+    w.t = wt ? wt[j] : line.start + (line.dur * acc) / total;
+    acc += w.text.length + 1;
+  });
+  // break into phrases at punctuation, at most ~30 characters
+  const chunks = [[]];
+  let len = 0;
+  words.forEach((w) => {
+    const cur = chunks[chunks.length - 1];
+    const prev = cur[cur.length - 1];
+    if (cur.length && (len + w.text.length > 30 || (/[।?!…]$/.test(prev.text)) || (/[,]$/.test(prev.text) && len > 14))) {
+      chunks.push([]);
+      len = 0;
+    }
+    chunks[chunks.length - 1].push(w);
+    len += w.text.length + 1;
+  });
+  // no lonely last word: pull it back up (captions may wrap to two rows)
+  for (let j = chunks.length - 1; j > 0; j--) {
+    const L = (ch) => ch.reduce((n, w) => n + w.text.length + 1, 0);
+    if (L(chunks[j]) < 13 && L(chunks[j - 1]) + L(chunks[j]) < 48 && !/[।?!…]$/.test(chunks[j - 1][chunks[j - 1].length - 1].text)) chunks[j - 1].push(...chunks.splice(j, 1)[0]);
+  }
+  const c = chunks.reduce((m, ch, j) => (t >= ch[0].t - 0.06 ? j : m), 0);
+  const chunk = chunks[c];
+  const p = ease(t, chunk[0].t - 0.06, 0.3);
+  const overlay = ['title', 'outro'].includes(ad.sections[si].graphic.kind);
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 1410, height: 210, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <div style={{ fontFamily: F.anek, fontSize: 66, textAlign: 'center', textWrap: 'balance', transform: `translateY(${(1 - p) * 18}px)`, opacity: p, background: overlay ? (tone.bg === RED ? INK : '#000') : 'transparent', padding: overlay ? '18px 34px 8px' : 0 }}>
+        {chunk.map((w, j) => (
+          <React.Fragment key={j}><span style={{ fontFamily: F.anek, fontWeight: 750, fontSize: 66, lineHeight: 1.25, color: w.star || w.under ? (overlay ? '#FF4350' : tone.acc) : overlay ? '#fff' : tone.fg, opacity: 0.32 + 0.68 * ease(t, w.t - 0.05, 0.15) }}>{w.text}</span>{' '}</React.Fragment>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export const CourseReel = ({ ad }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ background: INK }}>
+      <style>{'.draw svg *{stroke-dasharray:70;stroke-dashoffset:var(--o)}'}</style>
+      {ad.sections.map((s, i) => (
+        <Sequence key={i} from={Math.round(s.start * fps)} durationInFrames={Math.max(1, Math.round((s.end - s.start + (i < ad.sections.length - 1 ? 0.7 : 0)) * fps))}>
+          <Scene i={i} first={i === 0} ad={ad} sec={{ ...s, abs: s.start, start: 0, end: s.end - s.start, lines: s.lines.map((l) => ({ ...l, start: l.start - s.start })) }} />
+        </Sequence>
+      ))}
+      <Caption ad={ad} />
+      <Audio src={staticFile(`voice/${ad.id}.wav`)} />
+      <Audio src={staticFile(`music/${ad.id}-bed.wav`)} />
+    </AbsoluteFill>
+  );
+};
