@@ -982,7 +982,7 @@ const ClaimG = ({ at }) => {
           </div>
         );
       })}
-      <div style={{ position: 'absolute', left: 130, top: 590, display: 'flex', gap: 24, opacity: lic }}>
+      <div style={{ position: 'absolute', left: 212, top: 645, display: 'flex', gap: 24, opacity: lic }}>
         <div style={{ background: '#fff', padding: '22px 30px 12px', display: 'flex', gap: 16, alignItems: 'center' }}><Icon C={Check} size={46} color={RED} at={at(2, 0.4)} w={4} /><T size={46} w={750} color={INK}>License है</T></div>
         <div style={{ background: RED, padding: '22px 40px 12px', transform: `scale(${go})` }}><T size={46} w={750} color="#fff">Dispute</T></div>
       </div>

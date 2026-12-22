@@ -134,7 +134,7 @@ def build(ad):
             starts, err, heard = words_and_check(clip, say)
             report.append((err, cap, heard))
             pieces.append((t, pcm))
-            lines.append({'cap': cap, 'start': round(t, 3), 'dur': round(dur, 3), 'words': [round(t + w, 3) for w in starts]})
+            lines.append({'cap': cap, 'start': round(t, 3), 'dur': round(dur, 3), 'words': [round(t + w, 3) for w in (starts if err <= 0.6 else [])]})
             t += dur + (0.24 if ad.get('style') == 'course' else GAP)
         sections.append({'label': sec['label'], 'graphic': sec['graphic'], 'lines': lines, 'start': s_start})
     total = t - GAP + TAIL
