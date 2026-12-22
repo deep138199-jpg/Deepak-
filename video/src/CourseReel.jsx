@@ -1,8 +1,8 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import {
-  AudioLines, BadgeCheck, Bell, BookOpen, Building2, CalendarDays, Camera, ChartLine, Check, Clapperboard, Clock, Cpu, Disc3, Eye, FileCheck, Fingerprint, Globe, Headphones, Heart,
-  Image as ImageIcon, IndianRupee, Link, MapPin, Megaphone, MessageCircle, Mic, MousePointerClick, Music, PenLine, Play, Quote, Route, Scissors, Search, ShieldCheck, Smartphone, Sparkles, Target,
+  AudioLines, BadgeCheck, Bell, BookOpen, Building2, CalendarDays, Camera, ChartLine, Check, Clapperboard, Clock, Copyright, Cpu, Disc3, Eye, FileCheck, FileText, FileWarning, Fingerprint, Globe, Handshake, Headphones, Heart,
+  Image as ImageIcon, IndianRupee, Landmark, Link, MapPin, Megaphone, MessageCircle, Mic, MousePointerClick, Music, PenLine, Play, Quote, Route, Scissors, Search, ShieldAlert, ShieldCheck, Smartphone, Sparkles, Store, Target,
   Ticket, Timer, TrendingUp, Type, Undo2, Users, Wallet, X,
 } from 'lucide-react';
 import { F } from './theme';
@@ -11,6 +11,7 @@ import { parseCap, wordTimes } from './AdReel';
 // Editorial course look: flat red / ink / paper scenes with a drawn-line icon set, scene-specific motion graphics,
 // expo-out easing and diagonal wipes. No emoji. Only the logo, no offer.
 const ICONS = {
+  Copyright, FileText, FileWarning, Handshake, Landmark, Search, ShieldAlert, Store, X,
   Bell, ChartLine, Clapperboard, Clock, Cpu, Eye, Link, MapPin, MessageCircle, MousePointerClick, Quote, Route, Scissors, Timer, Type, Wallet,
   AudioLines, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Disc3, FileCheck, Fingerprint, Globe, Headphones, Heart, Image: ImageIcon,
   IndianRupee, Megaphone, Mic, Music, PenLine, Play, ShieldCheck, Smartphone, Sparkles, Target, Ticket, Undo2, Users,
@@ -402,7 +403,7 @@ const Network = ({ g, at }) => {
     const a = -Math.PI / 2 + (i * 2 * Math.PI) / g.nodes.length;
     return [540 + Math.cos(a) * 345, 800 + Math.sin(a) * 440];
   });
-  const back = t > at(1, 0);
+  const back = !g.icon && t > at(1, 0);
   const hub = ease(t, at(0, 0.25), 0.9);
   return (
     <>
@@ -423,7 +424,7 @@ const Network = ({ g, at }) => {
         })}
       </svg>
       <div style={{ position: 'absolute', left: 540, top: 800, transform: `translate(-50%,-50%) scale(${0.55 + 0.45 * hub})` }}>
-        <Vinyl size={380} t={t} icon={<Icon C={back ? IndianRupee : Music} size={90} color="#fff" at={back ? at(1, 0) : 0.2} w={2.4} />} />
+        <Vinyl size={380} t={t} icon={<Icon C={back ? IndianRupee : g.icon ? ICONS[g.icon] : Music} size={90} color="#fff" at={back ? at(1, 0) : 0.2} w={2.4} />} />
       </div>
       <div style={{ position: 'absolute', left: 540, top: 1008, transform: 'translate(-50%,0)', opacity: hub, background: RED, padding: '10px 26px 4px' }}><T size={42} w={750} color="#fff">{g.hub}</T></div>
       {pts.map(([x, y], i) => {
@@ -893,17 +894,185 @@ const Chat = ({ g, at }) => {
   return (
     <div style={{ position: 'absolute', left: 72, right: 72, top: 290, height: 1070, background: '#fff', overflow: 'hidden', transform: `translateY(${(1 - ease(t, 0.05, 1)) * 1100}px)` }}>
       <div style={{ height: 156, background: INK, display: 'flex', alignItems: 'center', gap: 28, padding: '0 36px' }}>
-        <div style={{ width: 92, height: 92, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Icon name="Ticket" size={52} color="#fff" at={0.4} /></div>
-        <T size={56} w={800} color="#fff">Show Organizer</T>
+        <div style={{ width: 92, height: 92, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Icon name={g.icon ?? 'Ticket'} size={52} color="#fff" at={0.4} /></div>
+        <T size={56} w={800} color="#fff">{g.who ?? 'Show Organizer'}</T>
       </div>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 156, bottom: 0, background: '#EAE6DE' }} />
       <div style={{ position: 'relative', padding: '16px 34px' }}>
         {g.msgs.map((s, i) => bubble(s, S[i], true, i, true))}
-        <div style={{ textAlign: 'center', marginTop: 34, opacity: ease(t, at(1, 0.2), 0.5) }}><span style={{ display: 'inline-block', background: INK, padding: '10px 28px 2px' }}><T size={36} w={650} color="#fff">3 दिन बाद</T></span></div>
-        {bubble(g.later, l, true, 'l', true)}
-        {bubble(g.reply, r, false, 'r')}
+        <div style={{ textAlign: 'center', marginTop: 34, opacity: ease(t, at(1, 0.2), 0.5) }}><span style={{ display: 'inline-block', background: INK, padding: '10px 28px 2px' }}><T size={36} w={650} color="#fff">{g.gap ?? '3 दिन बाद'}</T></span></div>
+        {g.replyFirst ? bubble(g.replyFirst, at(1, 0.3), false, 'f') : null}
+        {bubble(g.later, g.replyFirst ? at(1, 0.6) : l, true, 'l', true)}
+        {g.replyFirst ? null : bubble(g.reply, r, false, 'r')}
       </div>
     </div>
+  );
+};
+
+// ── season 3 scenes ─────────────────────────────────────────────────
+const Layers = ({ g, at }) => {
+  const t = useT();
+  const a = ease(t, at(0, 0.3), 1, IO);
+  const b = ease(t, at(1, 0), 1, IO);
+  const Slab = ({ i, p, children }) => {
+    const [ic, h, s] = g.rows[i];
+    const y = i ? 300 + 545 * a : 300;
+    const dim = i ? 0 : b;
+    return (
+      <div style={{ position: 'absolute', left: 72, right: 72, top: y, height: 510, background: i ? INK : RED, overflow: 'hidden', transform: `translateX(${i ? 24 * (1 - a) : 0}px) scale(${1 - 0.03 * dim})`, boxShadow: '0 30px 70px rgba(20,20,22,0.22)' }}>
+        <div style={{ position: 'absolute', left: 48, top: 44, display: 'flex', alignItems: 'center', gap: 36, opacity: p, transform: `translateX(${(1 - p) * -80}px)` }}>
+          <Icon name={ic} size={130} color="#fff" at={at(i, i ? 0.05 : 0.35)} w={1.7} />
+          <div><T size={76} w={800} color="#fff">{h}</T><T size={46} w={550} color="rgba(255,255,255,0.82)">{s}</T></div>
+        </div>
+        {children}
+      </div>
+    );
+  };
+  return (
+    <>
+      <Slab i={1} p={b}>
+        <div style={{ position: 'absolute', left: 48, right: 48, bottom: 48 }}>
+          {[78, 92, 64].map((w, k) => <div key={k} style={{ height: 18, marginTop: 28, width: `${w * ease(t, at(1, 0.15) + k * 0.3, 1.1, IO)}%`, background: k === 1 ? '#FF4350' : 'rgba(255,255,255,0.4)' }} />)}
+        </div>
+      </Slab>
+      <Slab i={0} p={a}>
+        <div style={{ position: 'absolute', left: 48, right: 48, bottom: 40, height: 210, display: 'flex', alignItems: 'center', gap: 9 }}>
+          {Array.from({ length: 48 }).map((_, k) => <div key={k} style={{ flex: 1, height: 16 + 180 * rand(k) * Math.abs(Math.sin(t * 2.2 + k * 0.5)), background: '#fff', opacity: k / 48 < (t * 0.12) % 1 ? 1 : 0.45 }} />)}
+        </div>
+        <div style={{ position: 'absolute', left: 48, top: 70, opacity: 1 - Math.min(1, a * 2) }}><T size={96} w={800} color="#fff">आपका गाना</T></div>
+      </Slab>
+    </>
+  );
+};
+
+const ClaimG = ({ at }) => {
+  const t = useT();
+  const find = ease(t, at(0, 0.45), 0.8, IO);
+  const cut = ease(t, at(1, 0.4), 1, IO);
+  const gone = ease(t, at(2, 0), 0.5);
+  const c = cut * (1 - gone);
+  const lic = ease(t, at(2, 0.3), 0.7);
+  const go = ease(t, at(2, 0.7), 0.5, Easing.out(Easing.back(2)));
+  const W = 840;
+  const [x1, x2] = [0.42 * W, 0.66 * W];
+  const seg = (x, w, col, k) => <div key={k} style={{ position: 'absolute', left: x, top: 0, height: 96, width: Math.max(0, w), background: col, display: 'flex', alignItems: 'center', gap: 5, overflow: 'hidden', padding: '0 6px', boxSizing: 'border-box' }}>{Array.from({ length: Math.floor(w / 14) }).map((_, i) => <div key={i} style={{ width: 9, flex: 'none', height: 14 + 60 * rand(i + k * 31), background: 'rgba(255,255,255,0.55)' }} />)}</div>;
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 280, height: 500, background: INK, transform: `translateY(${(1 - ease(t, 0.05, 0.9)) * -400}px)`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <div style={{ width: 170, height: 170, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Play size={78} color="#fff" fill="#fff" /></div>
+        <T size={48} w={750} color="#fff" style={{ position: 'absolute', left: 36, top: 28 }}>आपकी video</T>
+        <div style={{ position: 'absolute', right: 30, top: 30, background: '#fff', padding: '10px 24px 2px', opacity: ease(t, 0.5, 0.4) }}><T size={38} w={750} color={RED}>Copyright claim</T></div>
+      </div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 810, height: 190, background: '#fff', opacity: ease(t, 0.3, 0.5) }}>
+        <div style={{ position: 'absolute', left: 48, top: 47, width: W, height: 96 }}>
+          {seg(0, x1, '#9A968E', 1)}
+          {seg(x1, (x2 - x1) * (1 - c), find > 0.4 ? RED : '#9A968E', 2)}
+          {seg(x2 - (x2 - x1) * c, W - x2, '#9A968E', 3)}
+          <div style={{ position: 'absolute', left: x1 - 8, top: -14, width: (x2 - x1) * (1 - c) + 16, height: 124, border: `6px solid ${INK}`, boxSizing: 'border-box', opacity: find * (1 - c), transform: `scale(${1.2 - 0.2 * find})` }} />
+          <div style={{ position: 'absolute', left: x1 - 34, top: 12, opacity: ease(t, at(1, 0.15), 0.4) * (1 - gone) }}><div style={{ background: INK, padding: 10, display: 'flex' }}><Icon C={Scissors} size={56} color="#fff" at={at(1, 0.15)} /></div></div>
+        </div>
+      </div>
+      {[['Search', 'हिस्सा देखो', 0], ['Scissors', 'काटो या बदलो', 1], ['FileCheck', 'Dispute करो', 2]].map(([ic, s, i]) => {
+        const p = ease(t, at(i, 0.12), 0.6);
+        const on = p * (i < 2 ? 1 - ease(t, at(i + 1, 0), 0.4) : 1);
+        return (
+          <div key={i} style={{ position: 'absolute', left: 72 + i * 317, top: 1030, width: 302, height: 330, background: on > 0.5 ? RED : '#fff', opacity: 0.3 + 0.7 * p, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 22, transform: `translateY(${(1 - p) * 50}px)` }}>
+            <Icon name={ic} size={120} color={on > 0.5 ? '#fff' : RED} at={at(i, 0.15)} w={1.8} />
+            <T size={40} w={750} color={on > 0.5 ? '#fff' : INK} style={{ textAlign: 'center', whiteSpace: 'nowrap' }}>{s}</T>
+          </div>
+        );
+      })}
+      <div style={{ position: 'absolute', left: 130, top: 590, display: 'flex', gap: 24, opacity: lic }}>
+        <div style={{ background: '#fff', padding: '22px 30px 12px', display: 'flex', gap: 16, alignItems: 'center' }}><Icon C={Check} size={46} color={RED} at={at(2, 0.4)} w={4} /><T size={46} w={750} color={INK}>License है</T></div>
+        <div style={{ background: RED, padding: '22px 40px 12px', transform: `scale(${go})` }}><T size={46} w={750} color="#fff">Dispute</T></div>
+      </div>
+    </>
+  );
+};
+
+const Blank = ({ g, tone, at }) => {
+  const t = useT();
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 270 }}>
+      <Head text={g.title} tone={tone} size={112} at={0.05} />
+      {g.rows.map(([q, a], i) => {
+        const p = ease(t, at(i, i ? 0.05 : 0.3), 0.7);
+        const st = ease(t, at(i, i ? 0.55 : 0.7), 0.35, Easing.in(Easing.quad));
+        return (
+          <div key={i} style={{ position: 'relative', marginTop: 34, height: 380, background: '#fff', padding: '40px 48px', boxSizing: 'border-box', opacity: p, transform: `translateY(${(1 - p) * 90}px)`, overflow: 'hidden' }}>
+            <T size={58} w={750} color={INK}>{q}</T>
+            <div style={{ position: 'absolute', left: 48, right: 48, bottom: 74, borderBottom: '6px dashed #B9B4A9' }} />
+            <div style={{ position: 'absolute', left: 48, bottom: 92, display: 'flex', alignItems: 'center', transform: `scale(${2.2 - 1.2 * st}) rotate(${-4 * st}deg)`, opacity: st, transformOrigin: '20% 60%', background: RED, padding: '18px 40px 4px' }}><T size={104} w={800} color="#fff" style={{ whiteSpace: 'nowrap', lineHeight: 1.12 }}>{a}</T></div>
+          </div>
+        );
+      })}
+      <T size={36} w={550} color={tone.mut} style={{ marginTop: 24, opacity: ease(t, at(0, 0.8), 0.5) }}>{g.source}</T>
+    </div>
+  );
+};
+
+const Donut = ({ g, tone, at }) => {
+  const t = useT();
+  const S = [at(0, 0.4), at(0, 0.75), at(1, 0.02), at(1, 0.45)];
+  const col = [RED, INK, '#8E1620', '#B9B4A9'];
+  const R = 270;
+  const C = 2 * Math.PI * R;
+  const cur = S.reduce((m, s, i) => (t >= s ? i : m), 0);
+  let off = 0;
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, top: 265 }}><Head text="गाने का *budget*" tone={tone} size={112} at={0.05} /></div>
+      <svg width="1080" height="760" style={{ position: 'absolute', left: 0, top: 440 }}>
+        <g transform="translate(540 350) rotate(-90)">
+          <circle r={R} fill="none" stroke="rgba(20,20,22,0.10)" strokeWidth="104" />
+          {g.rows.map(([, v], i) => {
+            const p = ease(t, S[i], 0.9, IO);
+            const o = off;
+            off += v / 100;
+            return <circle key={i} r={R} fill="none" stroke={col[i]} strokeWidth={cur === i ? 124 : 104} strokeDasharray={`${Math.max(0, (v / 100) * p * C - 8)} ${C}`} strokeDashoffset={-o * C} opacity={p > 0 ? 1 : 0} />;
+          })}
+        </g>
+      </svg>
+      <div style={{ position: 'absolute', left: 340, width: 400, top: 700, textAlign: 'center', opacity: ease(t, S[0], 0.4) }}>
+        <T size={130} w={800} color={INK} style={{ lineHeight: 1 }}>{Math.round(g.rows[cur][1] * ease(t, S[cur], 0.7))}%</T>
+        <T size={50} w={700} color={RED}>{g.rows[cur][0]}</T>
+      </div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 1150, display: 'flex', flexWrap: 'wrap', gap: 16 }}>
+        {g.rows.map(([s, v], i) => {
+          const p = ease(t, S[i], 0.5);
+          return <div key={i} style={{ width: 460, height: 90, background: '#fff', display: 'flex', alignItems: 'center', gap: 20, padding: '0 26px', boxSizing: 'border-box', opacity: 0.25 + 0.75 * p }}><div style={{ width: 34, height: 34, background: col[i] }} /><T size={44} w={700} color={INK} style={{ flex: 1 }}>{s}</T><T size={44} w={800} color={INK}>{v}%</T></div>;
+        })}
+      </div>
+      <T size={32} w={550} color={tone.mut} style={{ position: 'absolute', left: 0, right: 0, top: 1362, textAlign: 'center' }}>उदाहरण</T>
+    </>
+  );
+};
+
+const Ledger = ({ g, tone, at }) => {
+  const t = useT();
+  const colm = (title, rows, k) => {
+    const s0 = at(0, k ? 0.7 : 0.45);
+    const p = ease(t, s0, 0.8);
+    return (
+      <div style={{ position: 'absolute', left: k ? 548 : 72, top: 500, width: 460, height: 850, background: k ? RED : '#fff', transform: `translateY(${(1 - p) * 900}px)`, padding: '36px 38px', boxSizing: 'border-box' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}><T size={70} w={800} color={k ? '#fff' : INK}>{title}</T><Icon C={IndianRupee} size={64} color={k ? '#fff' : RED} at={s0 + 0.3} w={2.6} /></div>
+        {rows.map((r, i) => {
+          const q = k ? ease(t, at(1, [0, 0.12, 0.2][i]), 0.6) : ease(t, s0 + 0.4 + i * 0.2, 0.6);
+          return (
+            <div key={i} style={{ height: 212, borderTop: `3px solid ${k ? 'rgba(255,255,255,0.35)' : 'rgba(20,20,22,0.13)'}`, marginTop: i ? 0 : 18, paddingTop: 40, boxSizing: 'border-box', opacity: 0.25 + 0.75 * q }}>
+              <T size={52} w={700} color={k ? '#fff' : INK}>{r}</T>
+              <div style={{ marginTop: 18, height: 24, background: k ? 'rgba(255,255,255,0.25)' : '#E9E5DD' }}><div style={{ height: 24, width: `${(k ? [34, 88, 58] : [60, 82, 48])[i] * q}%`, background: k ? '#fff' : INK }} /></div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  };
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, top: 265 }}><Head text="हर गाने का *हिसाब*" tone={tone} size={112} at={0.05} /></div>
+      {colm('खर्चा', g.out, 0)}{colm('कमाई', g.inn, 1)}
+    </>
   );
 };
 
@@ -919,14 +1088,14 @@ const Outro = ({ g, tone, ad }) => {
       <div style={{ position: 'absolute', left: 540, top: 830, transform: `translateX(-50%) translateY(${(1 - ease(t, 0, 1.1)) * 1200}px)` }}><Vinyl size={760} t={t} label={PAPER} icon={<Icon C={Play} size={150} color={RED} at={0.5} />} /></div>
       <div style={{ position: 'absolute', left: 72, right: 72, top: 290 }}>
         <Up at={0.15}><T size={54} w={600} color="#fff">{g.next ? 'अगला lesson' : ad.season ? `Season ${ad.season} पूरा` : 'Course पूरा'}</T></Up>
-        <Head text={g.next ?? 'अब तुम्हारी बारी'} tone={{ ...tone }} size={Math.min(140, 1900 / Array.from(g.next ?? 'अब तुम्हारी बारी').length)} at={0.25} />
+        <Head text={g.next ?? 'अब तुम्हारी बारी'} tone={{ ...tone }} size={Math.min(132, 1720 / Array.from(g.next ?? 'अब तुम्हारी बारी').length)} at={0.25} />
         <Up at={0.7} style={{ marginTop: 60 }}><Logo size={54} tone={tone} /></Up>
       </div>
     </>
   );
 };
 
-const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, funnel: Funnel, retention: Retention, week: Week, adplayer: AdPlayer, stage: Stage, chat: Chat, outro: Outro };
+const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, funnel: Funnel, retention: Retention, week: Week, adplayer: AdPlayer, stage: Stage, chat: Chat, layers: Layers, claim: ClaimG, blank: Blank, donut: Donut, ledger: Ledger, outro: Outro };
 
 // ── frame ───────────────────────────────────────────────────────────
 const WIPE = 0.5;

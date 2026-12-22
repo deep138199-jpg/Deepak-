@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'ads'))
 from music_course import MUSIC_COURSE  # noqa: E402
 from music_course2 import MUSIC_COURSE2  # noqa: E402
+from music_course3 import MUSIC_COURSE3  # noqa: E402
 
 model_dir, ref, threads, shard, n = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5])
 seeds = json.loads(Path(sys.argv[6]).read_text()) if len(sys.argv) > 6 else None  # {hash: seed}: only redo these
@@ -27,7 +28,7 @@ _load = M.S3Gen.load_state_dict  # v3 weights leave out two buffers that are com
 M.S3Gen.load_state_dict = lambda s, sd, strict=True: _load(s, sd, strict=False)
 m = M.ChatterboxMultilingualTTS.from_local(model_dir, 'cpu')
 m.prepare_conditionals(ref, exaggeration=0.6)
-texts = [say for ad in MUSIC_COURSE + MUSIC_COURSE2 for s in ad['sections'] for _, say in s['lines']]
+texts = [say for ad in MUSIC_COURSE + MUSIC_COURSE2 + MUSIC_COURSE3 for s in ad['sections'] for _, say in s['lines']]
 for i, say in enumerate(texts):
     h = hashlib.md5(say.encode()).hexdigest()[:12]
     out = OUT / f'{h}.wav'
