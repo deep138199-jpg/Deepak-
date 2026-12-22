@@ -442,11 +442,12 @@ const Countdown = ({ g, tone, at }) => {
   const t = useT();
   const s = at(g.valueLine ?? 1, 0.25);
   const k = ease(t, s, 1.7, IO);
+  const crowd = ease(t, at(0, 0.3), 1.8, IO);
   const from = g.show ? 0 : g.value === 7 ? 28 : 4000;
   const v = Math.round(from + (g.value - from) * k);
   const on = k > 0.5;
   const foot = g.value === 8000 ? ease(t, at(2, 0), 0.7) : 0;
-  const frac = g.show ? 0.1 * k : g.value === 7 ? v / 28 : v / 8000;
+  const frac = g.show ? crowd * (1 - 0.9 * k) : g.value === 7 ? v / 28 : v / 8000;
   const R = 400;
   return (
     <>
@@ -461,8 +462,8 @@ const Countdown = ({ g, tone, at }) => {
         </g>
       </svg>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 540, textAlign: 'center' }}>
-        <T size={g.value === 7 ? 330 : 220} w={800} color={INK} style={{ lineHeight: 1, letterSpacing: -6, height: 290, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{g.show ? (on ? g.show : `${v}%`) : v.toLocaleString('en-IN')}</T>
-        <T size={68} w={700} color={RED}>{g.unit}</T>
+        <T size={g.value === 7 ? 330 : 220} w={800} color={INK} style={{ lineHeight: 1, letterSpacing: -6, height: 290, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{g.show ? (on ? g.show : Math.round(100 * crowd)) : v.toLocaleString('en-IN')}</T>
+        <T size={68} w={700} color={RED}>{g.show && !on ? 'लोगों ने देखा' : g.unit}</T>
       </div>
       <div style={{ position: 'absolute', left: 60, right: 60, top: 1185, textAlign: 'center' }}>
         {foot > 0 ? (
