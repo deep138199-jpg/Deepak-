@@ -24,8 +24,9 @@ from ai_tips import AI_TIPS  # noqa: E402
 from yt_course import YT_COURSE  # noqa: E402
 from trends3 import TRENDS3  # noqa: E402
 from music_course import MUSIC_COURSE  # noqa: E402
+from music_course2 import MUSIC_COURSE2  # noqa: E402
 
-ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3 + MUSIC_COURSE
+ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3 + MUSIC_COURSE + MUSIC_COURSE2
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])
@@ -180,7 +181,7 @@ def build(ad):
                 bed[i0:i0 + len(seg)] += seg * 0.2
     write_wav(MUSIC / f'{aid}-bed.wav', (np.clip(bed, -0.98, 0.98) * 32767).astype(np.int16), SR)
 
-    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain')), 'style': ad.get('style', 'light'), 'theme': ad.get('theme', 'dark'), **{k: ad[k] for k in ('n', 'of') if k in ad}}
+    data = {'id': aid, 'title': ad['title'], 'duration': round(total, 3), 'sections': sections, 'plain': bool(ad.get('plain')), 'style': ad.get('style', 'light'), 'theme': ad.get('theme', 'dark'), **{k: ad[k] for k in ('n', 'of', 'season') if k in ad}}
     (GEN / f'{aid}.json').write_text(json.dumps(data, ensure_ascii=False))
     avg = sum(r[0] for r in report) / len(report)
     print(f'{aid}: {total:.1f}s · avg Whisper CER {avg * 100:.0f}%')

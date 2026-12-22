@@ -1,9 +1,9 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import {
-  AudioLines, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Check, Disc3, FileCheck, Fingerprint, Globe, Headphones, Heart,
-  Image as ImageIcon, IndianRupee, MapPin, Megaphone, Mic, Music, PenLine, Play, Search, ShieldCheck, Smartphone, Sparkles, Target,
-  Ticket, TrendingUp, Type, Undo2, Users, X,
+  AudioLines, BadgeCheck, Bell, BookOpen, Building2, CalendarDays, Camera, ChartLine, Check, Clapperboard, Clock, Cpu, Disc3, Eye, FileCheck, Fingerprint, Globe, Headphones, Heart,
+  Image as ImageIcon, IndianRupee, Link, MapPin, Megaphone, MessageCircle, Mic, MousePointerClick, Music, PenLine, Play, Quote, Route, Scissors, Search, ShieldCheck, Smartphone, Sparkles, Target,
+  Ticket, Timer, TrendingUp, Type, Undo2, Users, Wallet, X,
 } from 'lucide-react';
 import { F } from './theme';
 import { parseCap, wordTimes } from './AdReel';
@@ -11,6 +11,7 @@ import { parseCap, wordTimes } from './AdReel';
 // Editorial course look: flat red / ink / paper scenes with a drawn-line icon set, scene-specific motion graphics,
 // expo-out easing and diagonal wipes. No emoji. Only the logo, no offer.
 const ICONS = {
+  Bell, ChartLine, Clapperboard, Clock, Cpu, Eye, Link, MapPin, MessageCircle, MousePointerClick, Quote, Route, Scissors, Timer, Type, Wallet,
   AudioLines, BadgeCheck, BookOpen, Building2, CalendarDays, Camera, Disc3, FileCheck, Fingerprint, Globe, Headphones, Heart, Image: ImageIcon,
   IndianRupee, Megaphone, Mic, Music, PenLine, Play, ShieldCheck, Smartphone, Sparkles, Target, Ticket, Undo2, Users,
 };
@@ -22,7 +23,7 @@ const TONES = {
   red: { bg: RED, fg: '#FFFFFF', acc: INK, mut: 'rgba(255,255,255,0.8)', line: 'rgba(255,255,255,0.3)' },
   ink: { bg: INK, fg: '#FFFFFF', acc: '#FF4350', mut: 'rgba(255,255,255,0.62)', line: 'rgba(255,255,255,0.18)' },
 };
-const DEFAULT_TONE = { title: 'ink', network: 'ink', daw: 'ink', outro: 'red', badge: 'paper' };
+const DEFAULT_TONE = { title: 'ink', network: 'ink', stage: 'ink', daw: 'ink', outro: 'red', badge: 'paper' };
 const toneOf = (g) => TONES[g.bg ?? DEFAULT_TONE[g.kind] ?? 'paper'];
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
@@ -93,7 +94,7 @@ const Title = ({ g, tone, ad }) => {
       </div>
       <div style={{ position: 'absolute', left: 72, top: 250 }}>
         <Up at={0.1}>
-          <div style={{ display: 'inline-block', background: RED, color: '#fff', fontFamily: F.anek, fontWeight: 700, fontSize: 40, padding: '10px 26px 6px' }}>Lesson {ad.n}</div>
+          <div style={{ display: 'inline-block', background: RED, color: '#fff', fontFamily: F.anek, fontWeight: 700, fontSize: 40, padding: '10px 26px 6px' }}>{ad.season ? `Season ${ad.season}\u2002|\u2002` : ''}Lesson {ad.n}</div>
         </Up>
         <div style={{ marginTop: 22 }}><Head text={g.big} tone={tone} size={Math.min(162, 1830 / Math.max(...g.big.split('\n').map((x) => x.replace(/\*/g, '').length)))} at={0.25} /></div>
       </div>
@@ -441,11 +442,11 @@ const Countdown = ({ g, tone, at }) => {
   const t = useT();
   const s = at(g.valueLine ?? 1, 0.25);
   const k = ease(t, s, 1.7, IO);
-  const from = g.value === 7 ? 28 : 4000;
+  const from = g.show ? 0 : g.value === 7 ? 28 : 4000;
   const v = Math.round(from + (g.value - from) * k);
   const on = k > 0.5;
   const foot = g.value === 8000 ? ease(t, at(2, 0), 0.7) : 0;
-  const frac = g.value === 7 ? v / 28 : v / 8000;
+  const frac = g.show ? 0.1 * k : g.value === 7 ? v / 28 : v / 8000;
   const R = 400;
   return (
     <>
@@ -460,14 +461,14 @@ const Countdown = ({ g, tone, at }) => {
         </g>
       </svg>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 540, textAlign: 'center' }}>
-        <T size={g.value === 7 ? 330 : 220} w={800} color={INK} style={{ lineHeight: 1, letterSpacing: -6, height: 290, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('en-IN')}</T>
+        <T size={g.value === 7 ? 330 : 220} w={800} color={INK} style={{ lineHeight: 1, letterSpacing: -6, height: 290, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{g.show ? (on ? g.show : `${v}%`) : v.toLocaleString('en-IN')}</T>
         <T size={68} w={700} color={RED}>{g.unit}</T>
       </div>
       <div style={{ position: 'absolute', left: 60, right: 60, top: 1185, textAlign: 'center' }}>
         {foot > 0 ? (
           <div style={{ background: RED, padding: '28px 20px 18px', transform: `scaleX(${foot})` }}><T size={50} w={750} color="#fff">31 Jan 2027 तक नई terms accept करो</T></div>
         ) : (
-          <T size={54} w={700} color={INK}>{on ? g.label : g.value === 7 ? 'Distributor को गाना दो' : 'अभी का नियम, पूरे 1 साल में'}</T>
+          <T size={54} w={700} color={INK}>{on ? g.label : g.before ? g.before : g.value === 7 ? 'Distributor को गाना दो' : 'अभी का नियम, पूरे 1 साल में'}</T>
         )}
         <T size={34} w={500} color={tone.mut} style={{ marginTop: 18, opacity: ease(t, s + 0.6) }}>{g.source}</T>
       </div>
@@ -656,18 +657,267 @@ const Growth = ({ g, tone, at }) => {
   );
 };
 
+// ── season 2 scenes ─────────────────────────────────────────────────
+const Funnel = ({ g, at }) => {
+  const t = useT();
+  const W = [936, 760, 584, 420]; // top and bottom widths of the three bands
+  const S = [0, 1, 2].map((i) => at(i, 0));
+  return (
+    <>
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
+        {g.rows.map((_, i) => {
+          const p = ease(t, S[i], 0.8);
+          const on = p * (i < 2 ? 1 - ease(t, S[i + 1], 0.5) : 1);
+          const y = 290 + i * 348;
+          const [a, b] = [W[i], W[i + 1]];
+          return <polygon key={i} points={`${540 - a / 2},${y} ${540 + a / 2},${y} ${540 + b / 2},${y + 330} ${540 - b / 2},${y + 330}`} fill={on > 0.5 ? RED : i === 1 ? '#fff' : '#fff'} opacity={p} transform={`translate(0 ${(1 - p) * -160})`} />;
+        })}
+        {Array.from({ length: 26 }).map((_, i) => {
+          const k = (t * 0.22 + i / 26) % 1;
+          const y = 270 + k * 1090;
+          const depth = Math.min(3, Math.max(0, (y - 290) / 348));
+          const half = 468 - depth * 86;
+          const side = i % 2 ? 1 : -1;
+          const reach = [0, 1, 2].filter((j) => t > S[j] + 0.4).length * 348 + 290;
+          const drop = i % 3 && depth > 1 ? Math.min(1, depth - 1) : 0; // most viewers fall away
+          return <circle key={i} cx={540 + side * (half - 26 + drop * 140)} cy={y} r="9" fill={INK} opacity={y < reach ? 0.8 * (1 - drop) : 0} />;
+        })}
+      </svg>
+      {g.rows.map(([ic, a, b], i) => {
+        const p = ease(t, S[i] + 0.1, 0.7);
+        const on = p * (i < 2 ? 1 - ease(t, S[i + 1], 0.5) : 1);
+        return (
+          <div key={i} style={{ position: 'absolute', left: 540 - W[i + 1] / 2, width: W[i + 1], top: 290 + i * 348, height: 330, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', opacity: p }}>
+            <Icon name={ic} size={104} color={on > 0.5 ? '#fff' : RED} at={S[i] + 0.15} w={1.9} />
+            <T size={68} w={800} color={on > 0.5 ? '#fff' : INK} style={{ marginTop: 14 }}>{a}</T>
+            <T size={39} w={550} color={on > 0.5 ? '#fff' : '#77757A'} style={{ whiteSpace: 'nowrap' }}>{b}</T>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+const smooth = (pts) => pts.reduce((d, [x, y], i) => {
+  if (!i) return `M ${x} ${y}`;
+  const [px, py] = pts[i - 1];
+  const m = (px + x) / 2;
+  return `${d} C ${m} ${py}, ${m} ${y}, ${x} ${y}`;
+}, '');
+const Retention = ({ g, tone, at }) => {
+  const t = useT();
+  const X = (v) => 130 + v * 830;
+  const Y = (v) => 1240 - v * 640;
+  const mk = (a) => smooth(a.map(([x, y]) => [X(x), Y(y)]));
+  const bad = mk([[0, 1], [0.1, 0.62], [0.22, 0.34], [0.45, 0.22], [1, 0.1]]);
+  const good = mk([[0, 1], [0.12, 0.88], [0.35, 0.76], [0.65, 0.68], [1, 0.56]]);
+  const read = mk([[0, 1], [0.14, 0.86], [0.27, 0.8], [0.37, 0.46], [0.6, 0.42], [0.72, 0.66], [0.84, 0.4], [1, 0.34]]);
+  const p1 = ease(t, at(0, 0.12), 2.2, IO);
+  const p2 = ease(t, at(1, 0.1), 2, IO);
+  const line = (d, p, color, w = 13) => <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" pathLength="1" strokeDasharray="1" strokeDashoffset={1 - p} opacity={p > 0.002 ? 1 : 0} />;
+  const Tag = ({ x, y, s, a, color }) => {
+    const p = ease(t, a, 0.5);
+    return <div style={{ position: 'absolute', left: x, top: y, background: color, padding: '14px 26px 6px', opacity: p, transform: `translate(-50%, ${(1 - p) * 30}px)`, whiteSpace: 'nowrap' }}><T size={44} w={750} color="#fff">{s}</T></div>;
+  };
+  const Dot = ({ v, a, color }) => {
+    const p = ease(t, a, 0.5);
+    const r = (t * 0.9) % 1;
+    return <g opacity={p}><circle cx={X(v[0])} cy={Y(v[1])} r={20 + r * 50} fill="none" stroke={color} strokeWidth="5" opacity={1 - r} /><circle cx={X(v[0])} cy={Y(v[1])} r="20" fill={color} /></g>;
+  };
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, top: 265 }}><Head text={g.read ? 'Retention *graph*' : 'कितने लोग *रुके?*'} tone={tone} size={112} at={0.05} /></div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 520, height: 840, background: '#fff', transform: `translateY(${(1 - ease(t, 0.1, 0.9)) * 300}px)`, opacity: ease(t, 0.1, 0.4) }} />
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
+        {[0, 0.25, 0.5, 0.75, 1].map((v, i) => <line key={v} x1={X(0)} x2={X(0) + 830 * ease(t, 0.3 + i * 0.07, 0.8)} y1={Y(v)} y2={Y(v)} stroke="rgba(20,20,22,0.12)" strokeWidth="3" />)}
+        {g.read ? (
+          <>
+            <path d={`${read} L ${X(1)} ${Y(0)} L ${X(0)} ${Y(0)} Z`} fill={RED} opacity={0.1 * p1} />
+            {line(read, p1, INK)}
+            <Dot v={[0.37, 0.46]} a={at(0, 0.5)} color={RED} />
+            <Dot v={[0.72, 0.66]} a={at(1, 0.15)} color={INK} />
+          </>
+        ) : (
+          <>
+            {line(bad, p1, p2 > 0 ? '#B9B4A9' : INK)}
+            <path d={`${good} L ${X(1)} ${Y(0)} L ${X(0)} ${Y(0)} Z`} fill={RED} opacity={0.12 * p2} />
+            {line(good, p2, RED, 16)}
+          </>
+        )}
+      </svg>
+      <T size={34} w={600} color="#77757A" style={{ position: 'absolute', left: 130, top: 1272 }}>गाने की शुरुआत</T>
+      <T size={34} w={600} color="#77757A" style={{ position: 'absolute', right: 120, top: 1272 }}>आख़िर (उदाहरण)</T>
+      {g.read ? (
+        <>
+          <Tag x={X(0.33)} y={Y(0.46) + 70} s="यहाँ बोर हुए" a={at(0, 0.6)} color={RED} />
+          <Tag x={X(0.74)} y={Y(0.66) - 130} s="यही Short बनाओ" a={at(1, 0.6)} color={INK} />
+        </>
+      ) : (
+        <>
+          <Tag x={X(0.42)} y={Y(0.22) - 110} s={g.a} a={at(0, 0.5)} color={INK} />
+          <Tag x={X(0.7)} y={Y(0.68) - 115} s={g.b} a={at(1, 0.45)} color={RED} />
+        </>
+      )}
+    </>
+  );
+};
+
+const Week = ({ g, tone, at }) => {
+  const t = useT();
+  const S = [0.28, 0.52, 0.8].map((f) => at(0, f)).concat([0, 0.22, 0.42, 0.7].map((f) => at(1, f)));
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, top: 265 }}><Head text="हफ़्ते का *calendar*" tone={tone} size={112} at={0.05} /></div>
+      {g.days.map(([d, s, ic], i) => {
+        const last = i === 6;
+        const x = last ? 72 : 72 + (i % 3) * 316;
+        const y = 500 + Math.floor(i / 3) * 300;
+        const q = ease(t, 0.15 + i * 0.05, 0.7);
+        const p = ease(t, S[i], 0.6);
+        const on = p * (i < 6 ? 1 - 0.0 * ease(t, S[i + 1], 0.4) : 1);
+        const col = i % 2 ? INK : RED;
+        return (
+          <div key={i} style={{ position: 'absolute', left: x, top: y, width: last ? 936 : 304, height: last ? 250 : 286, background: '#fff', overflow: 'hidden', opacity: q, transform: `translateY(${(1 - q) * 80}px)` }}>
+            <div style={{ position: 'absolute', inset: 0, background: col, transform: `scaleY(${on})`, transformOrigin: 'bottom' }} />
+            <T size={38} w={700} color={on > 0.5 ? '#fff' : '#9A968E'} style={{ position: 'absolute', left: 24, top: 20 }}>{d}</T>
+            <div style={{ position: 'absolute', inset: 0, paddingTop: last ? 0 : 46, display: 'flex', flexDirection: last ? 'row' : 'column', gap: last ? 34 : 8, alignItems: 'center', justifyContent: 'center', opacity: p, transform: `scale(${0.8 + 0.2 * p})` }}>
+              <Icon name={ic} size={last ? 110 : 96} color="#fff" at={S[i] + 0.1} w={1.8} />
+              <T size={last ? 74 : 54} w={800} color="#fff">{s}</T>
+            </div>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+const AdPlayer = ({ at }) => {
+  const t = useT();
+  const v = at(1, 0);
+  const f = ease(t, at(2, 0), 0.9, IO);
+  const sec = t < v ? Math.min(9, t * 1.15) : interpolate(t, [v, at(1, 0.42)], [9, 30], clamp);
+  const counted = ease(t, at(1, 0.42), 0.5, Easing.out(Easing.back(2)));
+  const skip = Math.max(0, 5 - Math.floor(sec));
+  const bars = (n, h, col) => Array.from({ length: n }).map((_, i) => <div key={i} style={{ width: 16, height: h * (0.25 + 0.75 * Math.abs(Math.sin(t * 3 + i * 0.8))), background: col }} />);
+  return (
+    <>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 280, transform: `translateX(${-f * 1100}px)` }}>
+        <Head text={'Skippable *ad*'} tone={TONES.paper} size={118} at={0.05} />
+        <div style={{ position: 'relative', marginTop: 40, height: 526, background: INK, overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12 }}>{bars(24, 260, 'rgba(255,255,255,0.22)')}</div>
+          <div style={{ position: 'absolute', left: 36, top: 32 }}><T size={56} w={800} color="#fff">आपका गाना</T><T size={36} w={500} color="rgba(255,255,255,0.75)">Official Video</T></div>
+          <div style={{ position: 'absolute', left: 36, bottom: 44, background: '#fff', padding: '8px 18px 2px' }}><T size={34} w={750} color={INK}>Ad</T></div>
+          <div style={{ position: 'absolute', right: 0, bottom: 44, background: skip ? 'rgba(0,0,0,0.75)' : '#fff', padding: '22px 34px 14px', border: '2px solid rgba(255,255,255,0.5)' }}>
+            <T size={42} w={700} color={skip ? '#fff' : INK}>{skip ? `Skip: ${skip}` : 'Skip ad ▸'}</T>
+          </div>
+          <div style={{ position: 'absolute', left: 0, bottom: 0, height: 14, width: `${(sec / 30) * 100}%`, background: RED }} />
+        </div>
+        <div style={{ position: 'relative', marginTop: 40, height: 200, background: '#fff', display: 'flex', alignItems: 'center', padding: '0 40px', justifyContent: 'space-between' }}>
+          <div style={{ display: 'flex', alignItems: 'baseline', gap: 14 }}><T size={128} w={800} color={RED} style={{ lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>{Math.floor(sec)}</T><T size={50} w={650} color={INK}>सेकंड</T></div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 18, background: INK, padding: '20px 34px 14px', transform: `scale(${counted})` }}><Icon C={Check} size={54} color="#fff" at={at(1, 0.42)} w={3.6} /><T size={50} w={750} color="#fff">1 view</T></div>
+        </div>
+      </div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 280, transform: `translateX(${(1 - f) * 1100}px)` }}>
+        <Head text={'In-feed *ad*'} tone={TONES.paper} size={118} at={at(2, 0)} />
+        <div style={{ marginTop: 40, height: 104, background: '#fff', border: `4px solid ${INK}`, display: 'flex', alignItems: 'center', gap: 22, padding: '0 28px', boxSizing: 'border-box' }}><Icon C={Search} size={48} color={RED} at={0} w={2.6} /><T size={46} w={650} color={INK}>new punjabi song</T></div>
+        {[0, 1, 2].map((i) => {
+          const p = ease(t, at(2, 0.15) + i * 0.14, 0.7);
+          const h = i === 0 ? ease(t, at(2, 0.55), 0.5) : 0;
+          return (
+            <div key={i} style={{ marginTop: 24, height: 236, background: h > 0.5 ? RED : '#fff', display: 'flex', alignItems: 'center', gap: 34, padding: '0 24px', opacity: p, transform: `translateY(${(1 - p) * 120}px) scale(${1 + 0.02 * h})` }}>
+              <div style={{ width: 320, height: 186, flex: 'none', background: i ? '#CFCBC3' : INK, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Play size={70} color="#fff" fill="#fff" /></div>
+              {i ? (
+                <div style={{ flex: 1 }}><div style={{ height: 26, width: '90%', background: '#E3DFD7' }} /><div style={{ height: 26, width: '60%', background: '#E3DFD7', marginTop: 20 }} /></div>
+              ) : (
+                <div><T size={56} w={800} color={h > 0.5 ? '#fff' : INK}>आपका गाना</T><div style={{ display: 'inline-block', background: h > 0.5 ? '#fff' : INK, padding: '6px 16px 0', marginTop: 10 }}><T size={32} w={700} color={h > 0.5 ? RED : '#fff'}>Sponsored</T></div></div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </>
+  );
+};
+
+const Stage = ({ g, at }) => {
+  const t = useT();
+  const L = ease(t, 0.2, 1.2);
+  const S = [0, 0.13, 0.24, 0.36].map((f) => at(1, f));
+  const beam = (x, k) => {
+    const sway = Math.sin(t * 1.1 + k * 2) * 90;
+    return <polygon key={k} points={`${x - 14},270 ${x + 14},270 ${540 + sway + 210},1010 ${540 + sway - 210},1010`} fill={k === 1 ? '#fff' : '#FF4350'} opacity={0.16 * L} />;
+  };
+  return (
+    <>
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
+        {[190, 540, 890].map(beam)}
+        <rect x="72" y="256" width="936" height="16" fill="rgba(255,255,255,0.35)" />
+        {[190, 540, 890].map((x) => <rect key={x} x={x - 32} y="250" width="64" height="46" fill="#fff" />)}
+        <g transform={`translate(540 ${760 + (1 - L) * 200})`} opacity={L}>
+          <circle cx="0" cy="-130" r="58" fill="#fff" />
+          <path d="M-112 250 C-112 20 -70 -50 0 -50 C70 -50 112 20 112 250 Z" fill="#fff" />
+          <path d="M96 20 L150 -60 L70 -112" stroke="#fff" strokeWidth="34" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <circle cx="52" cy="-108" r="22" fill={RED} />
+        </g>
+        <rect x={540 - 468 * L} y="1008" width={936 * L} height="22" fill={RED} />
+        {Array.from({ length: 22 }).map((_, i) => {
+          const row = i % 2;
+          const grow = ease(t, i < 8 ? 0.6 + i * 0.05 : at(1, 0.4) + (i - 8) * 0.07, 0.7);
+          return <g key={i} transform={`translate(${72 + ((i * 7) % 22) * 44} ${1290 + row * 34 - Math.abs(Math.sin(t * 4 + i)) * 14 + (1 - grow) * 50})`} opacity={grow}><circle r="27" cy="-46" fill={row ? '#5a5a60' : '#3c3c41'} /><path d="M-42 62 C-42 0 -26 -14 0 -14 C26 -14 42 0 42 62 Z" fill={row ? '#5a5a60' : '#3c3c41'} /></g>;
+        })}
+      </svg>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 1068, display: 'flex', justifyContent: 'center', gap: 18 }}>
+        {g.places.map((s, i) => {
+          const p = ease(t, S[i], 0.5);
+          return <div key={i} style={{ background: '#fff', padding: '18px 34px 10px', opacity: p, transform: `translateY(${(1 - p) * 60}px)` }}><T size={50} w={750} color={INK}>{s}</T></div>;
+        })}
+      </div>
+    </>
+  );
+};
+
+const Chat = ({ g, at }) => {
+  const t = useT();
+  const S = [0.36, 0.52, 0.78].map((f) => at(0, f));
+  const l = at(1, 0.45);
+  const r = at(1, 0.85);
+  const bubble = (s, a, mine, k, tick) => {
+    const p = ease(t, a, 0.6);
+    return (
+      <div key={k} style={{ display: 'flex', justifyContent: mine ? 'flex-end' : 'flex-start', marginTop: 24, height: 118 * p, opacity: p, transform: `translateY(${(1 - p) * 50}px)` }}>
+        <div style={{ background: mine ? RED : '#fff', border: mine ? 'none' : `3px solid ${INK}`, padding: '26px 30px 16px', height: 'fit-content', display: 'flex', gap: 18, alignItems: 'center' }}><T size={46} w={650} color={mine ? '#fff' : INK} style={{ whiteSpace: 'nowrap' }}>{s}</T>{tick && <Icon C={Check} size={36} color="#fff" at={a + 0.3} w={3.4} />}</div>
+      </div>
+    );
+  };
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 290, height: 1070, background: '#fff', overflow: 'hidden', transform: `translateY(${(1 - ease(t, 0.05, 1)) * 1100}px)` }}>
+      <div style={{ height: 156, background: INK, display: 'flex', alignItems: 'center', gap: 28, padding: '0 36px' }}>
+        <div style={{ width: 92, height: 92, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Icon name="Ticket" size={52} color="#fff" at={0.4} /></div>
+        <T size={56} w={800} color="#fff">Show Organizer</T>
+      </div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 156, bottom: 0, background: '#EAE6DE' }} />
+      <div style={{ position: 'relative', padding: '16px 34px' }}>
+        {g.msgs.map((s, i) => bubble(s, S[i], true, i, true))}
+        <div style={{ textAlign: 'center', marginTop: 34, opacity: ease(t, at(1, 0.2), 0.5) }}><span style={{ display: 'inline-block', background: INK, padding: '10px 28px 2px' }}><T size={36} w={650} color="#fff">3 दिन बाद</T></span></div>
+        {bubble(g.later, l, true, 'l', true)}
+        {bubble(g.reply, r, false, 'r')}
+      </div>
+    </div>
+  );
+};
+
 const Logo = ({ size, tone }) => (
   <span style={{ fontFamily: F.sans, fontWeight: 800, fontSize: size, letterSpacing: 0, color: tone.fg, whiteSpace: 'nowrap' }}>
     SOCIAL<span style={{ color: tone.acc }}>PARTNER</span> <span style={{ fontWeight: 500, fontSize: size * 0.72, letterSpacing: 2, opacity: 0.75 }}>DIGITAL</span>
   </span>
 );
-const Outro = ({ g, tone }) => {
+const Outro = ({ g, tone, ad }) => {
   const t = useT();
   return (
     <>
       <div style={{ position: 'absolute', left: 540, top: 830, transform: `translateX(-50%) translateY(${(1 - ease(t, 0, 1.1)) * 1200}px)` }}><Vinyl size={760} t={t} label={PAPER} icon={<Icon C={Play} size={150} color={RED} at={0.5} />} /></div>
       <div style={{ position: 'absolute', left: 72, right: 72, top: 290 }}>
-        <Up at={0.15}><T size={54} w={600} color="#fff">{g.next ? 'अगला lesson' : 'Course पूरा'}</T></Up>
+        <Up at={0.15}><T size={54} w={600} color="#fff">{g.next ? 'अगला lesson' : ad.season ? `Season ${ad.season} पूरा` : 'Course पूरा'}</T></Up>
         <Head text={g.next ?? 'अब तुम्हारी बारी'} tone={{ ...tone }} size={Math.min(140, 1900 / Array.from(g.next ?? 'अब तुम्हारी बारी').length)} at={0.25} />
         <Up at={0.7} style={{ marginTop: 60 }}><Logo size={54} tone={tone} /></Up>
       </div>
@@ -675,7 +925,7 @@ const Outro = ({ g, tone }) => {
   );
 };
 
-const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, outro: Outro };
+const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, funnel: Funnel, retention: Retention, week: Week, adplayer: AdPlayer, stage: Stage, chat: Chat, outro: Outro };
 
 // ── frame ───────────────────────────────────────────────────────────
 const WIPE = 0.5;
@@ -703,7 +953,7 @@ const Scene = ({ sec, ad, first, i }) => {
         </AbsoluteFill>
         <div style={{ position: 'absolute', left: 72, right: 72, top: 112, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <Logo size={34} tone={tone} />
-          <T size={34} w={700} color={tone.fg}>{n} / {ad.of}</T>
+          <T size={34} w={700} color={tone.fg}>{ad.season ? `S${ad.season}\u2002|\u2002` : ''}{n} / {ad.of}</T>
         </div>
         <div style={{ position: 'absolute', left: 72, right: 72, top: 178, height: 4, background: tone.line }}>
           <div style={{ height: 4, width: `${((sec.abs + Math.min(t, len)) / ad.duration) * 100}%`, background: tone.acc }} />
@@ -750,11 +1000,13 @@ const Caption = ({ ad }) => {
   const chunk = chunks[c];
   const p = ease(t, chunk[0].t - 0.06, 0.3);
   const overlay = ['title', 'outro'].includes(ad.sections[si].graphic.kind);
+  const chars = chunk.reduce((n, w) => n + w.text.length + 1, 0);
+  const fs = chars > 29 && chars < 37 ? 58 : 66; // keep near-misses on one row
   return (
     <div style={{ position: 'absolute', left: 72, right: 72, top: 1410, height: 210, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-      <div style={{ fontFamily: F.anek, fontSize: 66, textAlign: 'center', textWrap: 'balance', transform: `translateY(${(1 - p) * 18}px)`, opacity: p, background: overlay ? (tone.bg === RED ? INK : '#000') : 'transparent', padding: overlay ? '18px 34px 8px' : 0 }}>
+      <div style={{ fontFamily: F.anek, fontSize: fs, textAlign: 'center', textWrap: 'balance', transform: `translateY(${(1 - p) * 18}px)`, opacity: p, background: overlay ? (tone.bg === RED ? INK : '#000') : 'transparent', padding: overlay ? '18px 34px 8px' : 0 }}>
         {chunk.map((w, j) => (
-          <React.Fragment key={j}><span style={{ fontFamily: F.anek, fontWeight: 750, fontSize: 66, lineHeight: 1.25, color: w.star || w.under ? (overlay ? '#FF4350' : tone.acc) : overlay ? '#fff' : tone.fg, opacity: 0.32 + 0.68 * ease(t, w.t - 0.05, 0.15) }}>{w.text}</span>{' '}</React.Fragment>
+          <React.Fragment key={j}><span style={{ fontFamily: F.anek, fontWeight: 750, fontSize: fs, lineHeight: 1.25, color: w.star || w.under ? (overlay ? '#FF4350' : tone.acc) : overlay ? '#fff' : tone.fg, opacity: 0.32 + 0.68 * ease(t, w.t - 0.05, 0.15) }}>{w.text}</span>{' '}</React.Fragment>
         ))}
       </div>
     </div>

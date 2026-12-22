@@ -8,3 +8,4 @@ __pycache__/
 .env
 .env.*
 video/public/music/music-course-*
+video/public/music/music-s2-*
