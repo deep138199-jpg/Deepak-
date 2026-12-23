@@ -1161,8 +1161,8 @@ const Person = ({ x, y, s, fill = INK, shade = 0 }) => (
     <path d="M-150 420 C-150 120 -90 60 0 60 C90 60 150 120 150 420 Z" fill={fill} />
     <rect x="-34" y="20" width="68" height="70" rx="20" fill="#DDB28C" />
     <circle cx="0" cy="-50" r="90" fill="#F0C9A4" />
-    <path d="M-92 -60 C-92 -150 92 -150 92 -60 C60 -104 -60 -104 -92 -60 Z" fill="#26262A" />
-    <path d="M-92 -58 A 90 90 0 0 0 92 -58 L 92 -30 A 90 90 0 0 1 -92 -30 Z" fill="#000" opacity={shade * 0.4} />
+    <path d="M-97 -48 C-112 -196 112 -196 97 -48 C88 -92 60 -108 20 -104 C-20 -100 -70 -112 -97 -48 Z" fill="#26262A" />
+    <g fill="#000" opacity={shade * 0.42}><ellipse cx="-34" cy="-46" rx="27" ry="19" /><ellipse cx="34" cy="-46" rx="27" ry="19" /><path d="M-12 -14 L12 -14 L0 14 Z" /><rect x="-34" y="36" width="68" height="40" /></g>
   </g>
 );
 const Shoot = ({ at }) => {
