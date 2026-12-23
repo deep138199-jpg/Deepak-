@@ -1,0 +1,11 @@
+// node render.js <work_dir> stills t1,t2,...   |   node render.js <work_dir> video <workers>
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),cp=require('child_process');
+const [,,WD,mode,arg]=process.argv,FPS=30;
+(async()=>{const nm=process.env.NM;
+ cp.execFileSync(path.join(nm,'.bin/esbuild'),[path.join(__dirname,'scene.js'),'--bundle','--format=iife',`--alias:timeline=${path.resolve(WD,'timeline.json')}`,`--alias:three=${path.join(nm,'three')}`,'--outfile='+path.join(WD,'b.js'),'--log-level=error']);
+ const font=fs.readFileSync(process.env.FONT).toString('base64');
+ fs.writeFileSync(path.join(WD,'i.html'),`<meta charset=utf-8><style>@font-face{font-family:Mont;font-weight:700;src:url(data:font/ttf;base64,${font})}body{margin:0}</style><body>TEXT<script>document.fonts.ready.then(()=>document.fonts.load('700 40px Mont')).then(()=>{const s=document.createElement('script');s.src='b.js';document.body.append(s)})</script>`);
+ const open=async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()==='error')console.log(m.text())});await p.goto('file://'+path.resolve(WD,'i.html'));await p.waitForFunction('window.ready',{timeout:60000});return[b,p]};
+ const grab=async(p,t,f)=>fs.writeFileSync(f,Buffer.from((await p.evaluate(t=>window.frame(t),t)).split(',')[1],'base64'));
+ if(mode==='stills'){const[b,p]=await open();fs.writeFileSync(path.join(WD,'cues.json'),JSON.stringify(await p.evaluate('window.cues')));const ts=arg==='auto'?[...Array(24)].map((_,i)=>(i+.5)/24):arg.split(',').map(Number);const d=await p.evaluate('window.dur');let i=0;const t0=Date.now();for(const t of ts)await grab(p,arg==='auto'?t*d:t,path.join(WD,`s${String(i++).padStart(2,'0')}.jpg`));console.log(i,'stills',Date.now()-t0,'ms');await b.close();return}
+ fs.mkdirSync(path.join(WD,'fr'),{recursive:true});const n=+arg||3;let next=0,N;await Promise.all([...Array(n)].map(async()=>{const[b,p]=await open();N=Math.round(await p.evaluate('window.dur')*FPS);while(next<N){const f=next++;const o=path.join(WD,'fr',String(f).padStart(5,'0')+'.jpg');if(!fs.existsSync(o))await grab(p,f/FPS,o);if(f%100===0)console.log(f,'/',N)}await b.close()}));console.log('done',N)})();
