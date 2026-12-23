@@ -1,0 +1,50 @@
+import {THREE,S,A,L,wt,box,sph,cyl,cap,tor,mesh,mat,group,sign,tex,txt,grad,light,spot,cam,mix3,lerp,ss,back,clamp,person,put,mouth,talk,brow,look,wide,shut,arm,armsUp,walk,dance,confetti,smoke,bubble,stamp,run,rnd} from './lib.js';
+S.background=grad([0,'#1b1440'],[.5,'#4a2467'],[1,'#8a3a6a']);S.fog=new THREE.Fog(0x4a2467,22,60);const bulb=(...a)=>{const m=sph(...a);m.castShadow=false;return m};
+// pandal (repeats along z so the chase can loop)
+const P=group();const carpet=box(5.6,.06,120,mat(0xffffff,{map:(()=>{const x=tex(256,256,g=>{g.fillStyle='#a51c33';g.fillRect(0,0,256,256);g.fillStyle='#c93a4a';for(let i=0;i<2;i++)for(let k=0;k<2;k++){g.save();g.translate(64+i*128,64+k*128);g.rotate(Math.PI/4);g.fillRect(-26,-26,52,52);g.fillStyle='#e8b23c';g.fillRect(-10,-10,20,20);g.fillStyle='#c93a4a';g.restore()}g.fillStyle='#e8b23c';g.fillRect(0,0,8,256);g.fillRect(248,0,8,256)});x.wrapS=x.wrapT=THREE.RepeatWrapping;x.repeat.set(1,22);return x})()}),0,-.03,0,P);box(60,.05,120,0x3f5a3a,0,-.08,0,P);
+const bulbs=[0xffd23c,0xff5a8a,0x5ad1ff,0x7dff9a].map(c=>mat(c,{emissive:c,emissiveIntensity:1.6}));
+const bays=[];const drape=[0xd6306a,0xf2a72e];
+for(let i=-9;i<=9;i++){const b=group(P,0,0,i*5);bays.push(b);for(const s of[-1,1]){cyl(.13,.16,5.4,0xf5ead2,s*3.6,2.7,0,b);sph(.24,0xf2c14e,s*3.6,5.4,0,b);for(let k=0;k<5;k++){const d=cyl(.5,.62,4.8,mat(drape[(k+i+20)%2]),s*4.2,2.4,.5+k*1,b);d.scale.x=.4}for(let k=0;k<8;k++){const q=k/8;bulb(.09,bulbs[k%4],s*3.5,5.2-Math.sin(q*Math.PI)*.7,q*5,b)}for(let k=0;k<6;k++)sph(.13,k%2?0xff9a1f:0xffd23c,s*3.6,4.9-k*.24,.18,b)}
+ for(let k=0;k<13;k++){const q=k/12;bulb(.1,bulbs[k%4],lerp(-3.6,3.6,q),5.3-Math.sin(q*Math.PI)*.9,0,b)}}
+const backd=group(P,0,0,-5.4);box(9,7,.2,0xb8285a,0,3.5,0,backd);for(let i=0;i<13;i++){const d=cyl(.34,.42,6.6,mat(drape[i%2]),-4.2+i*.7,3.3,.1,backd);d.scale.z=.5}
+const shSign=sign(4.6,1.05,'Shubh Vivah 💐','Pintu weds Pinky','#7a1238','#fff',0,4.55,.6,backd);
+// buffet
+const buf=group(P,0,0,-1.6);box(5.2,1,1.2,0xfaf3e3,0,.5,0,buf);for(let i=0;i<14;i++){const d=cyl(.2,.24,.95,i%2?0xd6306a:0xf7d98a,-2.45+i*.377,.48,.58,buf);d.scale.z=.4}
+const kad=(x,c,label,par=buf)=>{const g=group(par,x,1,0);cyl(.62,.38,.42,mat(0xd9a441,{metalness:.55,roughness:.3}),0,.22,0,g);const rim=tor(.62,.05,mat(0xf0c25a,{metalness:.5,roughness:.3}),0,.43,0,g);rim.rotation.x=Math.PI/2;const gr=cyl(.57,.57,.04,mat(c,{roughness:.35,emissive:c,emissiveIntensity:.35}),0,.425,0,g);for(const s of[-1,1]){const h=tor(.13,.035,0xd9a441,s*.72,.4,0,g)}if(label)sign(1.05,.36,label,null,'#fff8e6','#7a1238',0,-.42,.86,g);return g};
+const kP=kad(0,0xf0480c,'PANEER'),kD=kad(-1.7,0xe8b22a,'DAAL'),kS=kad(1.7,0x7a9a3a,'LAUKI');
+const cubeM=mat(0xfff6e2,{roughness:.6}),cubes=[...Array(16)].map((_,i)=>{const a=i*2.4,r=.1+.4*Math.sqrt(i/16);const c=box(.17,.15,.17,cubeM,Math.cos(a)*r,.46+(i<6?.09:0),Math.sin(a)*r,kP);c.rotation.set(.2,a,.15);return c});
+const lauki=[...Array(9)].map((_,i)=>{const a=i*2.4,r=.45*Math.sqrt(i/9);return sph(.09,0xb9d67a,Math.cos(a)*r,.42,Math.sin(a)*r,kS)});
+const fly=[...Array(26)].map((_,i)=>{const c=box(.17,.15,.17,cubeM,0,0,0);c.userData={a:rnd()*6.28,o:rnd(),v:.5+rnd()};return c});
+const plate=()=>{const g=group();cyl(.34,.24,.05,mat(0xf4f6f8,{metalness:.3,roughness:.3}),0,0,0,g);return g};const pl1=plate(),pl2=plate();const two=[-1,1].map(s=>box(.16,.14,.16,cubeM,s*.11,.1,0,pl1));const grv=cyl(.22,.22,.02,mat(0xe0601c,{roughness:.3}),0,.035,0,pl2);
+const balti=group();cyl(.42,.3,.62,mat(0x3a86d6,{roughness:.4}),0,.31,0,balti);const bh=tor(.4,.025,0xd8dde4,0,.62,0,balti);bh.scale.y=.9;const bfill=group(balti,0,.6,0);for(let i=0;i<12;i++){const a=i*2.4,r=.32*Math.sqrt(i/12);box(.17,.15,.17,cubeM,Math.cos(a)*r,.05,Math.sin(a)*r,bfill).rotation.y=a}
+const ropes=group(P,0,0,.1);for(const x of[-1.5,1.5]){cyl(.06,.06,1.1,mat(0xe8c04a,{metalness:.5,roughness:.3}),x,.55,0,ropes);sph(.11,0xe8c04a,x,1.15,0,ropes)}{const c=new THREE.QuadraticBezierCurve3(new THREE.Vector3(-1.5,1,0),new THREE.Vector3(0,.45,0),new THREE.Vector3(1.5,1,0));mesh(new THREE.TubeGeometry(c,20,.05,8),0xc9203f,0,0,0,ropes)}
+const kh=group();cyl(.62,.38,.42,mat(0xd9a441,{metalness:.55,roughness:.3}),0,.22,0,kh);for(let i=0;i<20;i++){const a=i*2.4,r=.5*Math.sqrt(i/20);box(.18,.16,.18,cubeM,Math.cos(a)*r,.5+(i<8?.12:0),Math.sin(a)*r,kh).rotation.y=a}
+// cast
+const shy=person({top:0x3a9d8f,kurta:1,skin:0xc08458}),fufa=person({top:0x8a7f6a,belly:1,mus:1,pants:0x8a7f6a,cap:'bald',skin:0xb06f45,specs:1}),guard=person({top:0x2f5590,pants:0x1c2f55,cap:'guard',mus:1,badge:1,skin:0x9c6240}),dulha=person({top:0xf3e2b8,kurta:1,cap:'pagdi',sehra:1,skin:0xb97a4e,pants:0xf3e2b8});
+const g1=person({top:0xc2377a,kurta:1,bun:1,dupatta:0xffc23c}),g2=person({top:0x6a4fc0,kurta:1,mus:1}),g3=person({top:0xe07a2c,kurta:1,bun:1,dupatta:0x2c8f7b,skin:0xc98f63});
+const TAKE=wt(3,1),BAL=wt(5,3),STOP=wt(9,3),RUN=A.chase;
+run({hook:'(Paneer nahi, sona hai) 😭',outro:['Tumhari family mein','woh Fufa ji kaun? 😂'],
+sfx:[['kit/pop',TAKE,.6],['kit/pop',TAKE+.45,.6],['kit/impact',BAL,.8],['impact/fs-222517-dramatic-hit',wt(7,1),.5],['ding/kenney-interface-confirmation-002',STOP,.6],['transition/fs-786514-swoosh-v2',RUN+.1,.5],['impact/kenney-impact-impactpunch-heavy-000',wt(11,1),.7]],
+pose({t,s,u,q}){const ch=s==='chase';light({h:1.25,hc:0xffd9e6,hg:0x7a4a6a,k:2.7,kc:0xffdca8});spot.position.set(0,4.2,1.5);spot.color.set(0xffc070);spot.intensity=14;
+ backd.visible=buf.visible=!ch;ropes.visible=s==='guard';kh.visible=ch;pl1.visible=s==='shy';pl2.visible=s==='empty';balti.visible=s==='fufa';fly.forEach(f=>f.visible=false);P.position.set(0,0,0);shSign.visible=s==='hook'||s==='guard';
+ bays.forEach((b,i)=>{b.position.z=(i-9)*5;b.visible=ch||(i-9)*5>-5.5&&(i-9)*5<6});bulbs.forEach((m,i)=>m.emissiveIntensity=1+Math.sin(t*6+i*1.6)*.7);
+ let left=16;if(s==='shy')left=t>TAKE+.45?14:t>TAKE?15:16;if(s==='fufa')left=Math.round(lerp(14,0,ss(BAL,BAL+.9,t)));if(s==='empty')left=0;cubes.forEach((c,i)=>c.visible=i<left);
+ if(s==='hook'){put(g2,-1.7,0,-.1,2.7);put(g1,1.7,0,-.1,-2.7);put(g3,-.1,0,-3.2,0);put(dulha,-1.9,0,-3.4,.3);put(shy,1.9,0,-3.4,-.3);for(const p of[g3,dulha,shy]){look(p,p===dulha?1:p===shy?-1:0,-1);mouth(p,.3+.2*Math.sin(t*5+p.id));p.h.rotation.x=.2;armsUp(p,8,.5)}arm(g2,1,-1.4,.1);arm(g1,0,-1.4,.1);const k=ss(0,1,q);cam(mix3([1.2,4.2,8.6],[0,3.5,4.6],k),mix3([0,2.1,-2],[0,1.5,-1.8],k),50)}
+ if(s==='shy'){put(shy,0,0,-2.95,0);pl1.position.set(.42,1.62,-2.2);arm(shy,1,-1.35,.05);const d=t>TAKE-.25&&t<TAKE+.75;arm(shy,0,d?-1.2+Math.sin(t*14)*.2:-.3,d?-.3:.2);two.forEach((c,i)=>c.visible=t>TAKE+i*.45);
+  const af=ss(TAKE+.6,TAKE+.85,t);shy.h.rotation.set(.12,af*.4+Math.sin(t*3)*.05,.18*af);if(af>.5)shut(shy);else look(shy,0,-1);brow(shy,.3);mouth(shy,.12);shy.b.rotation.z=Math.sin(t*5)*.07*af;cam(mix3([.1,2.8,3.4],[0,2.5,2],ss(0,1,q)),[0,1.75,-2.5],50)}
+ if(s==='fufa'){const k=ss(0,1,u);put(fufa,lerp(3.6,.15,k),0,-2.95,lerp(-1.3,0,k));if(k<1)walk(fufa,13);const pour=t>BAL;balti.position.set(fufa.g.position.x+(pour?.0:.45),pour?1.25+Math.sin(t*20)*.03:1.0,pour?-.72:-2.5);bfill.visible=t>BAL+.5;
+  arm(fufa,0,pour?-1.5+Math.sin(t*26)*.4:-.9,.15);arm(fufa,1,pour?-1.5+Math.cos(t*26)*.4:-.7,.15);wide(fufa,pour?1.3:1.1);brow(fufa,pour?-.4:-.15);mouth(fufa,pour?1:.4);
+  if(pour)fly.forEach((f,i)=>{const c=((t-BAL)*1.6+f.userData.o)%1;if(t-BAL<1.7){f.visible=true;f.position.set(Math.sin(f.userData.a)*.35*(1-c),1.5+Math.sin(c*Math.PI)*(.9+f.userData.v*.5),lerp(-1.6,-.72,c));f.rotation.set(c*9,c*7,0)}});
+  put(shy,-1.75,0,-3.3,.5);wide(shy);brow(shy,.5,.33);mouth(shy,.5);const j=pour?Math.exp(-(t-BAL)*4)*.1:0;cam([lerp(.8,.1,ss(0,1,q))+Math.sin(t*55)*j,2.8,lerp(5,3.4,ss(0,1,q))],[0,1.6,-2.1],50)}
+ if(s==='empty'){put(dulha,0,0,-2.95,0);pl2.position.set(.0,1.62,-2.15);arm(dulha,0,-1.4,-.15);arm(dulha,1,-1.4,-.15);const sad=t>wt(7,0);dulha.h.rotation.set(sad?.25:.1,0,sad?Math.sin(t*2)*.08:0);look(dulha,0,sad?-1:0);brow(dulha,sad?.6:.1,.3);mouth(dulha,sad?.35:.7);put(fufa,1.75,0,-3.5,-.5);mouth(fufa,.3+.3*Math.abs(Math.sin(t*12)));shut(fufa);const c=(t*1.2)%1;if(sad)for(const s2 of[0,1]){const f=fly[s2];}
+  cam(mix3([-.3,2.9,3],[0,2.6,1.1],ss(0,1,q)),[0,1.75,-2.5],50)}
+ if(s==='guard'){put(guard,0,0,-.55,0);const sal=t>STOP;arm(guard,1,sal?-.5:0,sal?2.35:.2);if(sal)guard.arms[1].rotation.x=-.4;brow(guard,-.35);mouth(guard,.03);look(guard,Math.sin(t*3.2),0);guard.b.position.y=sal?Math.max(0,.18-(t-STOP)*1.2):0;
+  [[fufa,-1.6,.55],[g1,1.55,-.55],[g3,-1.9,.6],[g2,1.95,-.6]].forEach(([p,x,r],i)=>{put(p,x,0,i<2?1:-.1,Math.PI-r*1.2);p.h.rotation.y=-r*.4});cam(mix3([0,3.4,8.8],[0,2.7,6.6],ss(0,1,q)),[0,1.8,-1],50)}
+ if(ch){const v=t-RUN,sp=v*9;bays.forEach((b,i)=>{let z=(i-9)*5-sp%5;b.position.z=z});carpet.material.map.offset.y=-(sp/120*22)%1;
+  const go=t>wt(10,1)-.1;const gz=1.5+Math.sin(t*2)*.3;put(guard,Math.sin(t*3.2)*.55,0,gz,Math.sin(t*3.2+1.5)*.25);walk(guard,20,1.05);arm(guard,0,0,2.75);arm(guard,1,0,2.75);mouth(guard,.95);wide(guard,1.25);brow(guard,.2,.34);look(guard,Math.sin(t*5),0);kh.position.set(guard.g.position.x,2.62+Math.abs(Math.sin(t*20))*.1,gz);kh.rotation.set(Math.sin(t*20)*.07,0,Math.sin(t*10)*.12);
+  fly.forEach((f,i)=>{const c=(t*1.1+f.userData.o)%1;f.visible=true;f.position.set(guard.g.position.x+Math.sin(f.userData.a)*c*1.1,3.2+c*1.6-c*c*4.6,gz-c*4.5);f.rotation.set(c*9,c*6,0);if(f.position.y<.05)f.position.y=.05});
+  [[fufa,-1.05,-1.6],[dulha,.95,-1.3],[g1,-1.9,-3],[g2,.1,-3.3],[g3,1.9,-3.1],[shy,-.8,-4.6]].forEach(([p,x,z],i)=>{put(p,x+Math.sin(t*2+i)*.15,0,z+Math.sin(t*2.6+i)*.3,0);walk(p,19,1);arm(p,0,-1.6+Math.sin(t*15+i)*.4,.25);arm(p,1,-1.6+Math.cos(t*15+i)*.4,.25);mouth(p,.95);brow(p,-.4)});
+  if(v>.1){balti.visible=true;balti.position.set(-1.05,2.5+Math.sin(t*19)*.08,-1.6);balti.rotation.set(Math.PI,0,0);bfill.visible=false}
+  cam([Math.sin(t*1.3)*.8,lerp(2.1,3.1,q),lerp(6.6,8.4,ss(0,1,q))],[0,1.9,-.8],50)}else balti.rotation.set(0,0,0);
+},
+overlay({t,s}){if(s==='empty'&&t>wt(7,0))stamp(wt(7,0),t,'Paneer: 0 😭',480);if(s==='guard'&&t>STOP)stamp(STOP,t,'Z+ SECURITY 🫡',500,'#23406e');if(s==='chase'&&t>wt(11,0))stamp(wt(11,0),t,'PAKDO USKO! 😱',430)}});
