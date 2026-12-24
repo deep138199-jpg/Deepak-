@@ -18,12 +18,18 @@ def synth(text):
     idx = np.where(np.abs(a) > 0.012)[0]
     return a[max(0, idx[0]-300): idx[-1]+900]
 t, parts, tl = LEAD, [], []
+BEEP = .32 * np.sin(2*np.pi*1000*np.arange(int(.55*SR))/SR).astype(np.float32); BEEP[:120] *= np.linspace(0, 1, 120); BEEP[-120:] *= np.linspace(1, 0, 120)
 for scene, cap, say, gap in LINES:
-    a = synth(say); d = len(a)/SR
-    # word timing: share of the line by caption length
-    ws = cap.split(); wt = [len(w)+1.5 for w in ws]; acc = 0; words = []
-    for w, k in zip(ws, wt): words.append({'w': w, 't': round(t + d*acc/sum(wt), 3)}); acc += k
-    tl.append({'scene': scene, 'start': round(t, 3), 'end': round(t+d, 3), 'words': words}); parts.append((t, a)); t += d + gap
+    words, beeps, t0 = [], [], t
+    for i, (c, x) in enumerate(zip(cap.split('[BEEP]'), say.split('[BEEP]'))):
+        if i:
+            words.append({'w': '#@$%!', 't': round(t, 3)}); beeps.append(round(t, 3)); parts.append((t, BEEP)); t += len(BEEP)/SR + .03
+        ws = c.split()
+        if not ws: continue
+        a = synth(x); d = len(a)/SR; wt = [len(w)+1.5 for w in ws]; acc = 0
+        for w, k in zip(ws, wt): words.append({'w': w, 't': round(t + d*acc/sum(wt), 3)}); acc += k
+        parts.append((t, a)); t += d
+    tl.append({'scene': scene, 'start': round(t0, 3), 'end': round(t, 3), 'words': words, 'beeps': beeps}); t += gap
 total = round(t + TAIL, 2); buf = np.zeros(int(total*SR)+SR, np.float32)
 for s, a in parts: i = int(s*SR); buf[i:i+len(a)] += a
 OUT.mkdir(parents=True, exist_ok=True); sf.write(OUT/'voice_raw.wav', buf[:int(total*SR)], SR)

@@ -5,14 +5,16 @@ export {THREE};
 export const W=1080,H=1920;
 const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
-export const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(52,W/H,.1,300);
+export const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(52,W/H,.3,300);
 export const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,t)=>a+(b-a)*t;
 export const ss=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t)};
 export const back=(a,b,x)=>{const t=clamp((x-a)/(b-a))-1;return 1+2.7*t*t*t+1.7*t*t};
 let seed=11;export const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
 export const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.75,...o});
 export const mesh=(g,m,x=0,y=0,z=0,p=S)=>{const o=new THREE.Mesh(g,typeof m==='object'?m:mat(m));o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
-export const box=(w,h,d,m,x,y,z,p)=>mesh(new THREE.BoxGeometry(w,h,d),m,x,y,z,p);
+// large slabs are subdivided: the software rasteriser can misdraw a huge triangle that crosses the near plane
+const seg=v=>v>5?Math.min(24,Math.ceil(v/1.5)):1;
+export const box=(w,h,d,m,x,y,z,p)=>mesh(new THREE.BoxGeometry(w,h,d,seg(w),seg(h),seg(d)),m,x,y,z,p);
 export const sph=(r,m,x,y,z,p)=>mesh(new THREE.SphereGeometry(r,28,20),m,x,y,z,p);
 export const cyl=(a,b,h,m,x,y,z,p)=>mesh(new THREE.CylinderGeometry(a,b,h,28),m,x,y,z,p);
 export const cap=(r,l,m,x,y,z,p)=>mesh(new THREE.CapsuleGeometry(r,l,6,16),m,x,y,z,p);
@@ -86,7 +88,7 @@ const out=document.createElement('canvas');out.width=W;out.height=H;document.bod
 const st=(s,x,y,px,col,lw)=>{G.font=`700 ${px}px ${F}`;G.textAlign='left';G.textBaseline='middle';G.lineJoin='round';G.lineWidth=lw;G.strokeStyle='#0b0b0e';G.strokeText(s,x,y);G.fillStyle=col;G.fillText(s,x,y)};
 export const stc=(s,x,y,px,col='#fff',lw=13)=>{G.font=`700 ${px}px ${F}`;st(s,x-G.measureText(s).width/2,y,px,col,lw)};
 export const bubble=(t0,t,lines,y=460,col='#1a1512',tail=1)=>{if(t<t0)return;const k=back(t0,t0+.35,t);G.save();G.translate(540,y);G.scale(k,k);G.fillStyle='#fffdf6';G.strokeStyle='#1a1512';G.lineWidth=8;G.beginPath();G.roundRect(-400,-125,800,250,120);G.fill();G.stroke();for(const[x,yy,r]of[[170,165,30],[125,220,18]]){G.beginPath();G.arc(x*tail,yy,r,0,7);G.fill();G.stroke()}txt(G,lines,0,4,70,col);G.restore()};
-export const stamp=(t0,t,s,y=470,bg='#d2222d',fg='#fff',rot=-.05)=>{if(t<t0)return;const k=back(t0,t0+.3,t);G.save();G.translate(540,y);G.rotate(rot);G.scale(k,k);G.font=`700 78px ${F}`;const w=G.measureText(s).width+90;rr(G,-w/2,-75,w,150,34,bg);txt(G,s,0,4,78,fg);G.restore()};
+export const stamp=(t0,t,s,y=470,bg='#d2222d',fg='#fff',rot=-.05)=>{if(t<t0)return;const k=back(t0,t0+.3,t);G.save();G.translate(540,y);G.rotate(rot);G.scale(k,k);G.font=`700 78px ${F}`;const w=G.measureText(s).width+90;{const f=Math.min(1,960/w);G.scale(f,f)}rr(G,-w/2,-75,w,150,34,bg);txt(G,s,0,4,78,fg);G.restore()};
 export function run({hook,outro,pose,overlay,sfx=[]}){
  const whoosh=order.slice(1).map(s=>['kit/whoosh',A[s]-.18,.3]);
  window.cues=[...whoosh,...sfx,['kit/pop',OUT,.8]];window.dur=TOTAL;
