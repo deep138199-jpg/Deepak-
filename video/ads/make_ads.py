@@ -27,8 +27,9 @@ from music_course import MUSIC_COURSE  # noqa: E402
 from music_course2 import MUSIC_COURSE2  # noqa: E402
 from music_course3 import MUSIC_COURSE3  # noqa: E402
 from music_course4 import MUSIC_COURSE4  # noqa: E402
+from music_course5 import MUSIC_COURSE5  # noqa: E402
 
-ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3 + MUSIC_COURSE + MUSIC_COURSE2 + MUSIC_COURSE3 + MUSIC_COURSE4
+ADS = ADS + TRENDS + AI_TIPS + YT_COURSE + TRENDS3 + MUSIC_COURSE + MUSIC_COURSE2 + MUSIC_COURSE3 + MUSIC_COURSE4 + MUSIC_COURSE5
 
 VOICES = Path(sys.argv[1])
 ONLY = set(sys.argv[2:])

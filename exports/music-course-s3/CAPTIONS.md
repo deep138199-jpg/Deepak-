@@ -18,7 +18,7 @@ Season 3, Lesson 1/7: हर गाने में 2 अलग हक
 
 आपके गानों के master किसके नाम हैं? Comment करो 👇
 
-#MusicRights #MasterRights #Copyright #IndependentArtist #PunjabiSinger #SocialPartnerDigital
+#MusicRights #MasterRights #Copyright #IndependentArtist #SocialPartnerDigital
 ```
 
 ## s3-lesson-02: Claim या strike?
@@ -36,7 +36,7 @@ Claim आए तो:
 
 Save कर लो, कभी भी काम आ सकता है 🔖
 
-#CopyrightClaim #CopyrightStrike #YouTubeTips #ContentID #MusicCreator #SocialPartnerDigital
+#CopyrightClaim #CopyrightStrike #YouTubeTips #ContentID #SocialPartnerDigital
 ```
 
 ## s3-lesson-03: Cover songs का सच
@@ -53,7 +53,7 @@ Formula: 3 cover के साथ 1 अपना गाना ज़रूर
 
 जो दोस्त cover गाता है, उसे tag करो 👇
 
-#CoverSong #OriginalMusic #Copyright #SingerLife #PunjabiCover #SocialPartnerDigital
+#CoverSong #OriginalMusic #Copyright #SingerLife #SocialPartnerDigital
 ```
 
 ## s3-lesson-04: Contract के खतरे
@@ -71,7 +71,7 @@ Season 3, Lesson 4/7: ये शब्द दिखें तो रुको
 
 Sign करने वाले दोस्त को ये reel भेजो 📩
 
-#MusicContract #RecordLabel #ArtistRights #MusicBusiness #PunjabiMusicIndustry #SocialPartnerDigital
+#MusicContract #RecordLabel #ArtistRights #MusicBusiness #SocialPartnerDigital
 ```
 
 ## s3-lesson-05: अपनी team बनाओ
@@ -87,7 +87,7 @@ Season 3, Lesson 5/7: किसे कब रखें
 
 अभी आपकी team में कौन कौन है? Comment करो 👇
 
-#ArtistTeam #MusicManager #IndependentArtist #MusicBusiness #SingerLife #SocialPartnerDigital
+#ArtistTeam #MusicManager #IndependentArtist #MusicBusiness #SocialPartnerDigital
 ```
 
 ## s3-lesson-06: Brand deals कैसे लें
@@ -104,7 +104,7 @@ Season 3, Lesson 6/7:
 
 कौन से local brand के साथ काम करना चाहोगे? 👇
 
-#BrandDeals #BrandCollab #MediaKit #ArtistIncome #PunjabiSinger #SocialPartnerDigital
+#BrandDeals #BrandCollab #MediaKit #ArtistIncome #SocialPartnerDigital
 ```
 
 ## s3-lesson-07: Music के पैसे का हिसाब
@@ -123,5 +123,5 @@ Season 3, Lesson 7/7: budget पहले बाँटो (उदाहरण)
 
 Season 3 पूरा! गाना दिल से, business दिमाग से 🙌 Artist दोस्त को भेजो।
 
-#MusicBudget #ArtistFinance #MusicBusiness #IndependentArtist #PunjabiMusicIndustry #SocialPartnerDigital
+#MusicBudget #ArtistFinance #MusicBusiness #IndependentArtist #SocialPartnerDigital
 ```

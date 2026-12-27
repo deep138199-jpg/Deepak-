@@ -13,7 +13,7 @@ Creator हो? ये 5 AI tools save कर लो 🧰🤖
 Script, design, captions, आवाज़, voiceover: सब कुछ AI से आसान ⚡
 📌 Save करो, काम आएगा! ऐसी ही AI tips के लिए follow करो 🔔
 
-#AITools #AITips #ContentCreator #ChatGPT #Canva #CapCut #CreatorTips #SocialPartnerDigital
+#AITools #AITips #ContentCreator #ChatGPT #SocialPartnerDigital
 ```
 
 ## ai-prompt-formula: AI से बढ़िया जवाब का 4 step formula
@@ -31,7 +31,7 @@ Example: "तुम एक Instagram expert हो। मेरी Punjabi song 
 🔁 Bonus: जवाब पसंद नहीं आया? बोलो "और छोटा करो" या "और मज़ेदार बनाओ"
 ऐसी ही AI tips के लिए follow करो 🔔
 
-#PromptEngineering #AITips #ChatGPTTips #AITricks #ContentCreator #SocialPartnerDigital
+#PromptEngineering #AITips #ChatGPTTips #AITricks #SocialPartnerDigital
 ```
 
 ## ai-repurpose: 1 video से 10 posts (AI trick)
@@ -47,7 +47,7 @@ STEP 2: AI को दो और लिखो: "इससे 5 short ideas, 3 cap
 ✍️ Pro tip: AI का लिखा सीधा copy मत करो, अपने अंदाज़ में edit करके post करो।
 ऐसी ही AI tips के लिए follow करो 🔔
 
-#AITricks #ContentRepurposing #YouTubeShorts #AITips #CreatorTips #SocialPartnerDigital
+#AITricks #ContentRepurposing #YouTubeShorts #AITips #SocialPartnerDigital
 ```
 
 ## ai-thumbnail: Thumbnail पे click नहीं आते? AI से 3 tips
@@ -60,7 +60,7 @@ Thumbnail पे click नहीं आते? 🖼️ AI से ये 3 tips �
 
 📌 Save करो! ऐसी ही AI tips के लिए follow करो 🔔
 
-#YouTubeThumbnail #AITips #YouTubeTips #ThumbnailDesign #ContentCreator #SocialPartnerDigital
+#YouTubeThumbnail #AITips #YouTubeTips #ThumbnailDesign #SocialPartnerDigital
 ```
 
 ## ai-hooks: पहले 3 सेकंड में पकड़ो
@@ -79,7 +79,7 @@ Reel के पहले 3 सेकंड सबसे ज़रूरी ⏱�
 🎯 Pro tip: hook सच्चा रखो, जो वादा करो वो reel में दिखाओ।
 ऐसी ही AI tips के लिए follow करो 🔔
 
-#ReelHooks #AITips #InstagramReels #ContentTips #ViralReels #SocialPartnerDigital
+#ReelHooks #AITips #InstagramReels #ContentTips #SocialPartnerDigital
 ```
 
 ## ai-mistakes: AI use करते वक्त 3 गलतियाँ
@@ -93,5 +93,5 @@ AI use करते वक्त ये 3 गलतियाँ मत करन
 याद रखो ✅ अपना अंदाज़ · 🔍 Facts check · 🔒 Private बातें private
 ऐसी ही AI tips के लिए follow करो 🔔
 
-#AITips #AISafety #ChatGPTTips #OnlineSafety #CreatorTips #SocialPartnerDigital
+#AITips #AISafety #ChatGPTTips #OnlineSafety #SocialPartnerDigital
 ```

@@ -12,7 +12,7 @@
 ⏰ Pro tip: गाने हमेशा एक ही दिन और समय पे डालो, ताकि fans को पता रहे।
 📌 Save करो! अगला lesson अगली reel में, follow करो 🔔
 
-#YouTubeCourse #SingerTips #MusicPromotion #SongRelease #PunjabiSinger #SocialPartnerDigital
+#YouTubeCourse #SingerTips #MusicPromotion #SongRelease #SocialPartnerDigital
 ```
 
 ## Lesson 2: Shorts से गाना चलाओ
@@ -26,7 +26,7 @@ Shorts से गाना कैसे चलाएँ? 📱
 
 📌 Save करो! अगला lesson अगली reel में, follow करो 🔔
 
-#YouTubeShorts #YouTubeCourse #SingerTips #MusicMarketing #NewSong #SocialPartnerDigital
+#YouTubeShorts #YouTubeCourse #SingerTips #MusicMarketing #SocialPartnerDigital
 ```
 
 ## Lesson 3: Title और thumbnail
@@ -41,7 +41,7 @@ Title का formula 👇
 😍 Thumbnail: चेहरा + एक feeling, और सारे गानों का style एक जैसा, ताकि लोग पहचान लें।
 📌 Save करो! अगला lesson अगली reel में, follow करो 🔔
 
-#YouTubeThumbnail #YouTubeCourse #SongTitle #SingerTips #MusicChannel #SocialPartnerDigital
+#YouTubeThumbnail #YouTubeCourse #SongTitle #SingerTips #SocialPartnerDigital
 ```
 
 ## Lesson 4: Collab और community
@@ -55,7 +55,7 @@ Views नहीं, fans बनाओ 🤝
 
 📌 Save करो! आखिरी lesson अगली reel में, follow करो 🔔
 
-#YouTubeCommunity #Collab #YouTubeCourse #SingerTips #FanBase #SocialPartnerDigital
+#YouTubeCommunity #Collab #YouTubeCourse #SingerTips #SocialPartnerDigital
 ```
 
 ## Lesson 5: Copyright से channel बचाओ
@@ -72,5 +72,5 @@ Copyright से channel बचाओ ©️
 
 🎉 Course पूरा! Save करो और उस singer दोस्त को share करो जिसे इसकी ज़रूरत है 🔁
 
-#YouTubeCopyright #ContentID #YouTubeCourse #SingerTips #MusicBusiness #SocialPartnerDigital
+#YouTubeCopyright #ContentID #YouTubeCourse #SingerTips #SocialPartnerDigital
 ```

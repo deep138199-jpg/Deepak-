@@ -19,7 +19,7 @@ Algorithm गाना पसंद नहीं करता, लोग कर�
 
 आज अपना पिछला thumbnail देखो: क्या आप खुद click करते? ईमानदारी से comment करो 👇
 
-#YouTubeAlgorithm #MusicMarketing #IndependentArtist #PunjabiSinger #YouTubeTips #SocialPartnerDigital
+#YouTubeAlgorithm #MusicMarketing #IndependentArtist #PunjabiSinger #SocialPartnerDigital
 ```
 
 ## s2-lesson-02: पहले 5 सेकंड
@@ -35,7 +35,7 @@ Test: 5 दोस्तों को गाना सुनाओ और पू�
 
 अपने गाने की hook line comment में लिखो 👇
 
-#SongHook #MusicTips #Songwriting #ReelsTips #PunjabiMusic #SocialPartnerDigital
+#SongHook #MusicTips #Songwriting #ReelsTips #SocialPartnerDigital
 ```
 
 ## s2-lesson-03: 1 दिन शूट, 7 दिन content
@@ -51,7 +51,7 @@ Season 2, Lesson 3/7:
 
 ये calendar save कर लो 🔖
 
-#ContentCalendar #ContentCreator #SingerLife #ReelsIdeas #IndieArtist #SocialPartnerDigital
+#ContentCalendar #ContentCreator #SingerLife #ReelsIdeas #SocialPartnerDigital
 ```
 
 ## s2-lesson-04: Analytics पढ़ना
@@ -66,7 +66,7 @@ Season 2, Lesson 4/7: ये 4 चीज़ें देखो
 
 आपके आख़िरी गाने का CTR कितना है? Comment करो 👇
 
-#YouTubeAnalytics #YouTubeStudio #CTR #MusicMarketing #YouTubeGrowth #SocialPartnerDigital
+#YouTubeAnalytics #YouTubeStudio #CTR #MusicMarketing #SocialPartnerDigital
 ```
 
 ## s2-lesson-05: Google Ads step by step
@@ -83,7 +83,7 @@ Season 2, Lesson 5/7:
 
 Save कर लो, ad चलाते वक़्त काम आएगा 🔖
 
-#GoogleAds #YouTubeAds #MusicPromotion #VideoAds #PunjabiSinger #SocialPartnerDigital
+#GoogleAds #YouTubeAds #MusicPromotion #VideoAds #SocialPartnerDigital
 ```
 
 ## s2-lesson-06: Live shows कैसे मिलें
@@ -100,7 +100,7 @@ Season 2, Lesson 6/7:
 
 आपका पहला show कहाँ था? Comment करो 👇
 
-#LiveShow #SingerLife #StageShow #PunjabiSinger #WeddingSinger #SocialPartnerDigital
+#LiveShow #SingerLife #StageShow #PunjabiSinger #SocialPartnerDigital
 ```
 
 ## s2-lesson-07: Listeners को fans बनाओ
@@ -119,5 +119,5 @@ Season 2, Lesson 7/7:
 
 Season 2 पूरा! अपने artist दोस्त को भेजो 🙌
 
-#FanBase #MusicCareer #IndependentArtist #ArtistGrowth #PunjabiMusicIndustry #SocialPartnerDigital
+#FanBase #MusicCareer #IndependentArtist #ArtistGrowth #SocialPartnerDigital
 ```

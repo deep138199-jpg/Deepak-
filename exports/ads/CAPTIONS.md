@@ -57,7 +57,7 @@ YouTube channel monetize करना है? 4000 घंटे watch time च�
 
 * Google Ads paid promotion. Monetization की गारंटी नहीं, फ़ैसला YouTube का होता है।
 
-#YouTubeMonetization #YouTubeGrowth #SmallYouTuber #GoogleAds #YouTubePromotion #SocialPartnerDigital
+#YouTubeMonetization #YouTubeGrowth #SmallYouTuber #GoogleAds #SocialPartnerDigital
 ```
 
 ## yt-new-video: नया video, पर views नहीं
@@ -73,7 +73,7 @@ Google Ads से आपका video YouTube पे ad बनकर चलता
 
 * Google Ads paid promotion. नतीजे content और settings पे depend करते हैं।
 
-#YouTuber #SmallYouTuber #YouTubeGrowth #VideoPromotion #GoogleAds #SocialPartnerDigital
+#YouTuber #SmallYouTuber #YouTubeGrowth #VideoPromotion #SocialPartnerDigital
 ```
 
 ## yt-vlogger-local: Punjab के vloggers के लिए
@@ -88,7 +88,7 @@ Village vlog 🚜 food vlog 🍲 travel ✈️ या comedy 😂
 💰 1 लाख views सिर्फ़ ₹4000
 📞 WhatsApp: 62393 89580
 
-#PunjabiVlogger #VillageVlog #FoodVlog #PunjabiYouTuber #YouTubeGrowth #SocialPartnerDigital
+#PunjabiVlogger #VillageVlog #FoodVlog #PunjabiYouTuber #SocialPartnerDigital
 ```
 
 ## yt-fake-subs: Fake subscribers का नुकसान
@@ -103,5 +103,5 @@ Village vlog 🚜 food vlog 🍲 travel ✈️ या comedy 😂
 💰 1 लाख views सिर्फ़ ₹4000
 📞 WhatsApp: 62393 89580
 
-#FakeSubscribers #YouTubeTips #YouTubeGrowth #RealSubscribers #GoogleAds #SocialPartnerDigital
+#FakeSubscribers #YouTubeTips #YouTubeGrowth #RealSubscribers #SocialPartnerDigital
 ```

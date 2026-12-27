@@ -15,7 +15,7 @@ Rozana ek lesson, 1 se 10 tak isi order mein post karo. Pehle comment mein "Cour
 आप क्या चुनोगे, Independent या Label? Comment करो 👇
 Lesson 2 के लिए follow करो।
 
-#MusicCareer #IndependentArtist #MusicLabel #PunjabiSinger #MusicBusiness #SocialPartnerDigital
+#MusicCareer #IndependentArtist #MusicLabel #PunjabiSinger #SocialPartnerDigital
 ```
 
 ## lesson-02: Artist brand
@@ -30,7 +30,7 @@ Lesson 2/10: Artist Brand
 
 अपना artist नाम comment में लिखो 👇
 
-#ArtistBranding #IndependentArtist #NewSinger #MusicMarketing #PunjabiMusic #SocialPartnerDigital
+#ArtistBranding #IndependentArtist #NewSinger #MusicMarketing #SocialPartnerDigital
 ```
 
 ## lesson-03: YouTube channel setup
@@ -47,7 +47,7 @@ Lesson 3/10 checklist:
 
 Save कर लो, setup करते वक़्त काम आएगा 🔖
 
-#YouTubeChannel #OfficialArtistChannel #YouTubeTips #SingerLife #MusicCareer #SocialPartnerDigital
+#YouTubeChannel #OfficialArtistChannel #YouTubeTips #SingerLife #SocialPartnerDigital
 ```
 
 ## lesson-04: गाना तैयार करो
@@ -62,7 +62,7 @@ Lesson 4/10: Release से पहले 4 चीज़ें
 
 उस दोस्त को tag करो जिसके साथ गाना बना रहे हो 👇
 
-#MusicProduction #MixingMastering #SplitSheet #SongRelease #IndieArtist #SocialPartnerDigital
+#MusicProduction #MixingMastering #SplitSheet #SongRelease #SocialPartnerDigital
 ```
 
 ## lesson-05: गाना हर app पे
@@ -75,7 +75,7 @@ Lesson 5/10: Distribution
 ⏰ गाना 3-4 हफ़्ते पहले दो
 🎧 Spotify editors को कम से कम 7 दिन पहले pitch करो (playlist की guarantee नहीं)
 
-#MusicDistribution #SpotifyForArtists #JioSaavn #IndependentMusic #SongRelease #SocialPartnerDigital
+#MusicDistribution #SpotifyForArtists #JioSaavn #IndependentMusic #SocialPartnerDigital
 ```
 
 ## lesson-06: 30 दिन का release plan
@@ -90,7 +90,7 @@ Lesson 6/10:
 
 आपका अगला गाना कब आ रहा है? Date comment करो 👇
 
-#ReleasePlan #NewSong #MusicMarketing #YouTubePremiere #PunjabiSong #SocialPartnerDigital
+#ReleasePlan #NewSong #MusicMarketing #YouTubePremiere #SocialPartnerDigital
 ```
 
 ## lesson-07: Free promotion
@@ -106,7 +106,7 @@ Lesson 7/10:
 
 Save करो और आज ही पहला Short बनाओ 🔖
 
-#FreePromotion #YouTubeShorts #ReelsTips #MusicPromotion #IndieArtist #SocialPartnerDigital
+#FreePromotion #YouTubeShorts #ReelsTips #MusicPromotion #SocialPartnerDigital
 ```
 
 ## lesson-08: Paid promotion
@@ -123,7 +123,7 @@ Lesson 8/10:
 
 सच: ads के views monetization के घंटों में नहीं गिने जाते। Ads पहुँच देते हैं, fans गाना बनाता है।
 
-#GoogleAds #MusicPromotion #YouTubeAds #FakeViews #PunjabiSinger #SocialPartnerDigital
+#GoogleAds #MusicPromotion #YouTubeAds #FakeViews #SocialPartnerDigital
 ```
 
 ## lesson-09: Music से कमाई
@@ -139,7 +139,7 @@ Lesson 9/10: कमाई के रास्ते
 
 अपने artist दोस्त को भेजो, ये नियम उसे भी पता होना चाहिए 👇
 
-#YouTubeMonetization #MusicRoyalties #IPRS #SpotifyRoyalties #MusicBusiness #SocialPartnerDigital
+#YouTubeMonetization #MusicRoyalties #IPRS #SpotifyRoyalties #SocialPartnerDigital
 ```
 
 ## lesson-10: अपना label शुरू करो
@@ -156,7 +156,7 @@ Lesson 10/10:
 
 Course पूरा! Save करो, और अपने artist दोस्त को भेजो 🙌
 
-#MusicLabel #StartALabel #MusicBusiness #IndependentArtist #PunjabiMusicIndustry #SocialPartnerDigital
+#MusicLabel #StartALabel #MusicBusiness #IndependentArtist #SocialPartnerDigital
 ```
 
 ## Sources (22 Dec 2026)

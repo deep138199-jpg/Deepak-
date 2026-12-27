@@ -68,7 +68,7 @@ State display ads से सीधा उसी state के लोगों त
 💰 1 लाख views सिर्फ़ ₹4000
 📞 WhatsApp: 62393 89580
 
-#SpotifyWrapped2026 #Bairan #HaryanviSong #PunjabiSong #SongPromotion #SocialPartnerDigital
+#SpotifyWrapped2026 #Bairan #HaryanviSong #PunjabiSong #SocialPartnerDigital
 ```
 
 ## 6. trend-lehanga: सबसे बड़ा Punjabi गाना भी zero से शुरू हुआ
@@ -81,7 +81,7 @@ YouTube का सबसे ज़्यादा देखा गया Punjabi
 💰 1 लाख views सिर्फ़ ₹4000
 📞 WhatsApp: 62393 89580
 
-#Lehanga #PunjabiSong #NewPunjabiSong #YouTubePromotion #MusicPromotion #SocialPartnerDigital
+#Lehanga #PunjabiSong #NewPunjabiSong #YouTubePromotion #SocialPartnerDigital
 ```
 
 ## 7. trend-lohri: लोहड़ी और शादी season में release
@@ -94,7 +94,7 @@ YouTube का सबसे ज़्यादा देखा गया Punjabi
 💰 1 लाख views सिर्फ़ ₹4000
 🔥 लोहड़ी से पहले campaign शुरू करो, WhatsApp: 62393 89580
 
-#Lohri2027 #LohriSong #PunjabiWedding #PunjabiSong #SongPromotion #SocialPartnerDigital
+#Lohri2027 #LohriSong #PunjabiWedding #PunjabiSong #SocialPartnerDigital
 ```
 
 ## 8. trend-aujla: लगातार 3 साल top
@@ -106,7 +106,7 @@ YouTube का सबसे ज़्यादा देखा गया Punjabi
 💰 1 लाख views सिर्फ़ ₹4000
 📞 WhatsApp: 62393 89580
 
-#KaranAujla #SpotifyWrapped2026 #PunjabiMusic #IndependentArtist #SongPromotion #SocialPartnerDigital
+#KaranAujla #SpotifyWrapped2026 #PunjabiMusic #IndependentArtist #SocialPartnerDigital
 ```
 
 ## Sources (18 Dec 2026 ko check kiye)

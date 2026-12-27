@@ -18,7 +18,7 @@ Season 4, Lesson 1/7: काम बाँट लो
 
 आप AI को दोस्त मानते हो या दुश्मन? Comment करो 👇
 
-#AIMusic #AITools #IndependentArtist #PunjabiSinger #MusicCareer #SocialPartnerDigital
+#AIMusic #AITools #IndependentArtist #PunjabiSinger #SocialPartnerDigital
 ```
 
 ## s4-lesson-02: AI से lyrics के ideas
@@ -36,7 +36,7 @@ Season 4, Lesson 2/7:
 
 Save कर लो, अगले गाने में काम आएगा 🔖
 
-#Songwriting #LyricsWriting #AIPrompt #PunjabiLyrics #SongwriterLife #SocialPartnerDigital
+#Songwriting #LyricsWriting #AIPrompt #PunjabiLyrics #SocialPartnerDigital
 ```
 
 ## s4-lesson-03: घर पर recording
@@ -54,7 +54,7 @@ Demo घर पर, final mixing अच्छे engineer से।
 
 आप कहाँ record करते हो? Comment करो 👇
 
-#HomeStudio #HomeRecording #VocalRecording #IndieArtist #SingerLife #SocialPartnerDigital
+#HomeStudio #HomeRecording #VocalRecording #IndieArtist #SocialPartnerDigital
 ```
 
 ## s4-lesson-04: Phone से music video
@@ -72,7 +72,7 @@ Season 4, Lesson 4/7:
 
 Phone से video बनाने वाले दोस्त को tag करो 👇
 
-#MusicVideo #PhoneVideography #MobileFilmmaking #PunjabiVideo #ReelsTips #SocialPartnerDigital
+#MusicVideo #PhoneVideography #MobileFilmmaking #PunjabiVideo #SocialPartnerDigital
 ```
 
 ## s4-lesson-05: Thumbnail और cover art
@@ -90,7 +90,7 @@ Season 4, Lesson 5/7: Thumbnail formula
 
 अपना पिछला thumbnail देखो: इसमें कितनी चीज़ें हैं? Comment करो 👇
 
-#ThumbnailDesign #CoverArt #YouTubeThumbnail #MusicMarketing #PunjabiMusic #SocialPartnerDigital
+#ThumbnailDesign #CoverArt #YouTubeThumbnail #MusicMarketing #SocialPartnerDigital
 ```
 
 ## s4-lesson-06: AI गाने के 3 नियम
@@ -106,7 +106,7 @@ AI से गाने बनाने वाले दोस्त को य�
 
 (नियम बदलते रहते हैं, upload से पहले official page देख लो)
 
-#AIMusic #SunoAI #YouTubePolicy #AIVoice #MusicCopyright #SocialPartnerDigital
+#AIMusic #SunoAI #YouTubePolicy #AIVoice #SocialPartnerDigital
 ```
 
 ## s4-lesson-07: 30 दिन का challenge
@@ -121,5 +121,5 @@ Season 4, Lesson 7/7: 30 दिन में 1 असली गाना
 
 Comment में "Day 1" लिखो और एक दोस्त को tag करो 👇 साथ में पूरा करेंगे।
 
-#30DayChallenge #MusicChallenge #NewSong #IndependentArtist #PunjabiSinger #SocialPartnerDigital
+#30DayChallenge #MusicChallenge #NewSong #IndependentArtist #SocialPartnerDigital
 ```

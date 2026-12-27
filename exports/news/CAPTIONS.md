@@ -13,7 +13,7 @@ Instagram पे नया rule! 🏷️
 Label लगाओ, reach बचाओ ✅
 ऐसी ही updates के लिए follow करो 🔔
 
-#InstagramUpdate #AILabel #InstagramReels #CreatorTips #SocialMediaNews #SocialPartnerDigital
+#InstagramUpdate #AILabel #InstagramReels #CreatorTips #SocialPartnerDigital
 ```
 
 ## news-yt-payout: YouTube payment सीमा $100 → $20 (test)
@@ -27,7 +27,7 @@ Test में: $20 पे ही payment ✅
 ध्यान रहे, ये अभी test है, सबके लिए नहीं। अपना YouTube Studio check करते रहो 👀
 ऐसी ही updates के लिए follow करो 🔔
 
-#YouTubeUpdate #YouTubeCreator #YouTubePayment #YouTubeIndia #CreatorNews #SocialPartnerDigital
+#YouTubeUpdate #YouTubeCreator #YouTubePayment #YouTubeIndia #SocialPartnerDigital
 ```
 
 ## news-yt-banner: Channel banner अब video में
@@ -42,7 +42,7 @@ YouTube के CEO Neal Mohan ने 15 दिसंबर को इसका �
 💡 Tip: अपने सबसे अच्छे moment की clip लगाओ, ताकि नया visitor पहली नज़र में समझ जाए कि channel किस बारे में है।
 ऐसी ही updates के लिए follow करो 🔔
 
-#YouTubeUpdate #ChannelBanner #YouTubeTips #YouTuber #CreatorNews #SocialPartnerDigital
+#YouTubeUpdate #ChannelBanner #YouTubeTips #YouTuber #SocialPartnerDigital
 ```
 
 ## Sources (19 Dec 2026 ko check kiye)
