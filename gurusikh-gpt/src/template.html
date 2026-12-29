@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GuruSikh GPT — Royal Gurbani, Nitnem &amp; Sikhi Companion</title>
+  <meta name="claude:search" content="A Sikh prayer and learning companion. Read the seven Nitnem banis and Sukhmani Sahib in Gurmukhi with vishraam colours, Roman and Devanagari transliteration and English meaning, track a daily streak, search Gurbani, ask questions, see Nanakshahi dates and Gurpurabs, read about the ten Gurus, and count Simran. Royal blue and gold app layout with sidebar, dark mode and elder large text. Also called a gutka or paath app." />
+  <style>/*__FONTS__*/</style>
+  <style>/*__TAILWIND__*/</style>
+  <style>
+    :root { --bg-warm: #F1F5FB; --side: linear-gradient(to bottom, #0f172a, #1e1b4b, #020617); --hero-a: #0b1437; --hero-b: #3b2a6b; --hero-c: #d98a3a; }
+    html[data-palette="kesari"] { --bg-warm: #FCF7F0; --side: linear-gradient(to bottom, #431407, #7c2d12, #1c0a04); --hero-a: #3b1206; --hero-b: #9a3412; --hero-c: #f3a83b; }
+    html[data-palette="sarovar"] { --bg-warm: #F0F9F7; --side: linear-gradient(to bottom, #042f2e, #134e4a, #021716); --hero-a: #032b33; --hero-b: #0f5e63; --hero-c: #e8b45a; }
+    html.dark { --bg-warm: #060B18; color-scheme: dark; }
+    body {
+      background-color: var(--bg-warm);
+      background-image: radial-gradient(circle at top right, rgba(30, 58, 138, 0.08), transparent 45%),
+                        radial-gradient(circle at bottom left, rgba(217, 119, 6, 0.06), transparent 45%);
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: clip;
+    }
+    html.dark body {
+      background-image: radial-gradient(circle at top right, rgba(59, 130, 246, 0.14), transparent 45%),
+                        radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.09), transparent 45%);
+    }
+    #brand-sidebar { background: var(--side); }
+    .font-gurmukhi { font-family: 'Noto Sans Gurmukhi', 'Inter', sans-serif; line-height: 1.85; }
+    html.elder-mode { font-size: 20px; }
+    .vishraam-pause { color: #B45309; font-weight: 700; }
+    .dark .vishraam-pause { color: #FBBF24; }
+    .vishraam-minor { color: #047857; font-weight: 600; }
+    .dark .vishraam-minor { color: #34D399; }
+    .bani-line { content-visibility: auto; contain-intrinsic-size: auto 110px; scroll-margin-top: 130px; }
+    .card { background: #fff; border: 1px solid rgba(199, 210, 254, .7); border-radius: 1rem; }
+    .dark .card { background: #0F172A; border-color: #1E293B; }
+    :focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+    #main-content:focus { outline: none; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes pulseSoft { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+    .pulse-soft { animation: pulseSoft 2.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body class="text-slate-800 dark:text-slate-100 transition-colors duration-200 min-h-screen">
+  <div id="app-shell" class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside id="brand-sidebar" class="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 text-slate-100 border-r border-white/10 z-30 shadow-xl">
+      <div class="p-5 border-b border-white/10 flex items-center gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 via-yellow-500 to-amber-600 flex items-center justify-center text-slate-950 font-gurmukhi text-xl font-extrabold shadow-lg shadow-amber-500/30 ring-2 ring-amber-300/40">ੴ</div>
+        <div>
+          <h1 class="font-extrabold text-base tracking-tight text-white leading-tight">GuruSikh GPT</h1>
+          <p class="text-[11px] text-amber-300 font-semibold whitespace-nowrap">Gurbani • Itihaas • Chardi Kala</p>
+        </div>
+      </div>
+      <nav id="desktop-nav" aria-label="Main" class="flex-1 overflow-y-auto p-3 space-y-1"></nav>
+      <div class="p-4 border-t border-white/10 bg-white/5">
+        <div class="flex items-center justify-between text-xs mb-1.5">
+          <span class="font-semibold text-indigo-100" data-i18n="streakLabel">Nitnem Streak</span>
+          <span id="sidebar-streak" class="font-bold text-amber-300"></span>
+        </div>
+        <div class="w-full bg-white/15 h-2 rounded-full overflow-hidden">
+          <div id="sidebar-nitnem-bar" class="bg-gradient-to-r from-amber-400 to-yellow-300 h-full rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <p id="sidebar-nitnem-text" class="text-[11px] text-indigo-100 mt-1.5"></p>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 lg:pl-64 flex flex-col min-h-screen pb-20 lg:pb-8">
+      <header class="sticky top-0 z-20 bg-white/85 dark:bg-slate-900/90 backdrop-blur-md border-b border-indigo-200/70 dark:border-slate-800">
+        <div class="max-w-5xl mx-auto px-3 sm:px-4 h-14 flex items-center justify-between gap-2">
+          <button data-go="home" type="button" class="flex items-center gap-2 lg:hidden" aria-label="GuruSikh GPT, home">
+            <span class="w-8 h-8 shrink-0 rounded-lg bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center text-white font-gurmukhi text-base font-bold">ੴ</span>
+            <span class="hidden min-[400px]:inline font-bold text-sm text-left leading-tight text-slate-900 dark:text-white">GuruSikh GPT</span>
+          </button>
+          <div class="hidden lg:flex items-center gap-2 text-xs font-medium text-indigo-900 dark:text-indigo-200 bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1.5 rounded-full border border-indigo-200/80 dark:border-indigo-800/60">
+            <span aria-hidden="true">📅</span><span id="header-date"></span>
+          </div>
+          <div class="flex items-center gap-1 sm:gap-2">
+            <button id="btn-palette-toggle" type="button" class="h-9 px-2 sm:px-2.5 rounded-lg text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-200 border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-100 dark:hover:bg-indigo-900 transition" title="Switch Color Theme">🎨<span id="palette-name" class="hidden sm:inline ml-1"></span></button>
+            <button id="btn-lang-toggle" type="button" class="h-9 px-2 sm:px-2.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition" title="Switch UI Language"></button>
+            <button id="btn-elder-toggle" type="button" class="h-9 px-2 sm:px-2.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 aria-pressed:bg-amber-500 aria-pressed:text-slate-950 transition" title="Large text" aria-label="Large text">A+</button>
+            <button id="btn-theme-toggle" type="button" class="h-9 px-2 sm:px-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition" title="Toggle Dark Mode" aria-label="Toggle Dark Mode"></button>
+            <button id="btn-mobile-menu" type="button" class="lg:hidden h-9 px-2 sm:px-2.5 rounded-lg bg-amber-500 text-slate-950 hover:bg-amber-400 transition" title="All Features" aria-label="All Features"><i data-icon="layout-grid"></i></button>
+          </div>
+        </div>
+      </header>
+      <main id="main-content" tabindex="-1" class="flex-1 max-w-5xl w-full mx-auto px-4 py-5"></main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav id="mobile-bottom-nav" aria-label="Main" class="lg:hidden fixed bottom-0 inset-x-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-indigo-200/70 dark:border-slate-800 z-30 flex items-center justify-around px-1 py-1.5"></nav>
+
+  <!-- Mobile All-Features Drawer Modal -->
+  <div id="mobile-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 w-full sm:max-w-md rounded-t-3xl sm:rounded-2xl p-5 border border-indigo-200/60 dark:border-slate-800 shadow-2xl max-h-[85vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h2 id="drawer-title" class="font-bold text-base text-slate-900 dark:text-white">All GuruSikh GPT Modules</h2>
+        <button data-close type="button" aria-label="Close" class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"><i data-icon="x"></i></button>
+      </div>
+      <div id="mobile-drawer-grid" class="grid grid-cols-2 gap-2.5"></div>
+    </div>
+  </div>
+
+  <!-- Share Card Modal -->
+  <div id="share-modal" role="dialog" aria-modal="true" aria-labelledby="share-title" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-lg rounded-2xl p-5 border border-amber-200 dark:border-slate-800 shadow-2xl max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <h3 id="share-title" class="font-bold text-base text-slate-900 dark:text-white">Gurbani Share Card Studio</h3>
+          <p id="share-sub" class="text-xs text-slate-600 dark:text-slate-400"></p>
+        </div>
+        <button data-close type="button" aria-label="Close" class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"><i data-icon="x"></i></button>
+      </div>
+      <div class="rounded-xl overflow-hidden border border-amber-200 dark:border-slate-700 bg-amber-50 dark:bg-slate-800 mb-4">
+        <canvas id="share-canvas" width="1080" height="810" class="w-full h-auto block" role="img"></canvas>
+      </div>
+      <div class="flex flex-wrap gap-2 justify-end">
+        <button id="btn-copy-card-text" type="button" class="px-4 py-3 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition flex items-center gap-1.5"><i data-icon="copy"></i> <span data-i18n="copyText">Copy Text</span></button>
+        <button id="btn-download-card" type="button" class="px-4 py-3 rounded-xl text-xs font-semibold bg-amber-500 text-slate-950 hover:bg-amber-400 transition shadow-md flex items-center gap-1.5"><i data-icon="download"></i> <span data-i18n="download">Download PNG Card</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" class="fixed bottom-24 lg:bottom-6 right-4 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200">
+    <div id="toast-inner" class="bg-slate-900 dark:bg-amber-500 text-white dark:text-slate-950 text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg"></div>
+  </div>
+
+  <script>/*__NANAKSHAHI__*/</script>
+  <script>const ICONS = /*__ICONS__*/0;
+const BANI = /*__BANI__*/0;</script>
+  <script>/*__CONTENT__*/</script>
+  <script>/*__APP__*/</script>
+</body>
+</html>
