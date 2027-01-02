@@ -1515,6 +1515,215 @@ const Path = ({ g, at }) => {
   );
 };
 
+// ── season 6 scenes ─────────────────────────────────────────────────
+const SProfile = ({ at }) => {
+  const t = useT();
+  const e = [at(0, 0.6), at(1, 0.15), at(1, 0.6), at(2, 0.3)].map((s) => ease(t, s, 0.7));
+  const ring = (p, n) => ({ outline: `${7 * p * (1 - n)}px solid ${RED}`, outlineOffset: -7 });
+  return (
+    <Phone x={170} w={740} t={t}>
+      <div style={{ position: 'relative', height: 420, background: '#CFCBC3', overflow: 'hidden', ...ring(e[1], e[2]) }}>
+        <div style={{ position: 'absolute', inset: 0, clipPath: `circle(${e[1] * 120}% at 50% 60%)` }}><Singer w={704} h={420} s={0.95} bg="#7E141C" shirt={INK} /></div>
+        <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 170, background: 'linear-gradient(transparent, rgba(0,0,0,0.75))' }} />
+        <T size={74} w={800} color="#fff" style={{ position: 'absolute', left: 36, bottom: 14 }}>आपका नाम</T>
+      </div>
+      <div style={{ padding: '30px 36px' }}>
+        <div style={{ position: 'relative', height: 104, background: '#ECE8E0', overflow: 'hidden' }}><div style={{ position: 'absolute', inset: 0, background: RED, transform: `scaleX(${e[0]})`, transformOrigin: 'left' }} /><div style={{ position: 'relative', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18 }}>{e[0] > 0.5 && <Icon C={Check} size={54} color="#fff" at={at(0, 0.65)} w={3.4} />}<T size={48} w={800} color={e[0] > 0.5 ? '#fff' : INK}>{e[0] > 0.5 ? 'Profile आपकी हुई' : 'Profile claim करो'}</T></div></div>
+        <div style={{ marginTop: 26, height: 236, background: PAPER, padding: '20px 26px', boxSizing: 'border-box', ...ring(e[3], 1 - e[3]) }}>
+          <T size={36} w={700} color={RED}>Artist की पसंद</T>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 26, marginTop: 8, opacity: e[3], transform: `translateY(${(1 - e[3]) * 90}px)` }}><div style={{ width: 126, height: 126, background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Music size={64} color="#fff" strokeWidth={2.4} /></div><div style={{ flex: 1 }}><T size={54} w={800} color={INK}>नया गाना</T><T size={38} w={550} color="#77757A">अभी सुनो</T></div><Pin size={56} color={RED} fill={RED} /></div>
+        </div>
+        <div style={{ marginTop: 24 }}><T size={38} w={700} color={INK}>मेरी कहानी</T>{[1, 0.72].map((w, i) => <div key={i} style={{ height: 24, marginTop: 14, background: '#ECE8E0' }}><div style={{ height: '100%', width: `${w * 100 * ease(t, at(1, 0.55) + i * 0.4, 0.7, IO)}%`, background: INK }} /></div>)}</div>
+      </div>
+    </Phone>
+  );
+};
+
+const PitchG = ({ g, at }) => {
+  const t = useT();
+  const S = [at(0, 0.3), at(0, 0.42), at(0, 0.55), at(0, 0.8), at(1, 0.35)];
+  const sent = ease(t, at(1, 0.78), 0.6);
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 275, height: 1090, background: '#fff', transform: `translateY(${(1 - ease(t, 0.05, 0.9)) * 1200}px)`, overflow: 'hidden' }}>
+      <div style={{ height: 130, background: INK, display: 'flex', alignItems: 'center', gap: 24, padding: '0 40px' }}><Icon C={Music} size={60} color="#FF4350" at={0.5} w={2.4} /><T size={54} w={800} color="#fff">गाने की pitch</T></div>
+      {g.rows.map(([a, b], i) => {
+        const on = t >= S[i] && (i === 4 || t < S[i + 1]);
+        const n = Math.round(b.length * Math.min(1, Math.max(0, (t - S[i]) / 0.7)));
+        return (
+          <div key={i} style={{ position: 'relative', height: 154, borderBottom: '3px solid #ECE8E0', padding: '20px 40px', boxSizing: 'border-box', background: on ? '#FCEBEC' : '#fff' }}>
+            <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 12, background: RED, transform: `scaleY(${on ? 1 : 0})` }} />
+            <T size={36} w={650} color={on ? RED : '#77757A'}>{a}</T>
+            <T size={54} w={800} color={INK}>{b.slice(0, n)}{on && <span style={{ color: RED }}>|</span>}</T>
+          </div>
+        );
+      })}
+      <div style={{ position: 'absolute', left: 40, right: 40, bottom: 32, height: 124, background: sent > 0.5 ? RED : '#CFCBC3', transform: `scale(${1 - 0.06 * Math.sin(Math.PI * sent)})`, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24 }}><T size={56} w={800} color="#fff">{sent > 0.5 ? 'भेज दिया' : 'भेजो'}</T><Icon C={Send} size={60} color="#fff" at={at(1, 0.78)} w={2.6} /></div>
+    </div>
+  );
+};
+
+const Doors = ({ g, at }) => {
+  const t = useT();
+  const S = [0, 1, 2].map((i) => at(i, 0.08));
+  const sub = [0.72, 0.62, 0.3].map((f, i) => at(i, f));
+  return g.rows.map(([ic, a, b], i) => {
+    const p = ease(t, S[i], 1, IO);
+    const on = p * (i < 2 ? 1 - ease(t, S[i + 1], 0.5) : 1);
+    const q = ease(t, sub[i], 0.6);
+    return (
+      <div key={i} style={{ position: 'absolute', left: 72, right: 72, top: 275 + i * 368, height: 348, background: INK, perspective: 1400, overflow: 'hidden' }}>
+        <div style={{ position: 'absolute', inset: 0, background: RED, opacity: on }} />
+        <div style={{ position: 'absolute', left: 350, top: 62, opacity: p }}><T size={88} w={800} color="#fff">{a}</T><div style={{ display: 'flex', alignItems: 'center', gap: 18, opacity: q, transform: `translateX(${(1 - q) * 80}px)` }}><T size={54} w={600} color="rgba(255,255,255,0.9)">{b}</T></div></div>
+        <div style={{ position: 'absolute', left: 44, top: 54, width: 240, height: 240, background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Icon name={ic} size={140} color={RED} at={S[i] + 0.3} w={1.9} /></div>
+        {[0, 1].map((k) => (
+          <div key={k} style={{ position: 'absolute', top: 0, bottom: 0, [k ? 'right' : 'left']: 0, width: '50%', background: '#fff', borderLeft: k ? `3px solid ${PAPER}` : 'none', transform: `translateX(${(k ? 1 : -1) * p * 101}%)`, display: 'flex', alignItems: 'center', justifyContent: k ? 'flex-start' : 'flex-end' }}><div style={{ width: 16, height: 110, margin: '0 26px', background: RED }} /><T size={150} w={800} color="#E4E0D8" style={{ position: 'absolute', [k ? 'right' : 'left']: 60 }}>{k ? '' : i + 1}</T></div>
+        ))}
+      </div>
+    );
+  });
+};
+
+const Crash = ({ at }) => {
+  const t = useT();
+  const up = ease(t, at(0, 0.1), Math.max(1, at(0, 0.95) - at(0, 0.1)), Easing.in(Easing.quad));
+  const hit = at(1, 0.3);
+  const dn = ease(t, at(1, 0.5), 0.9, Easing.in(Easing.cubic));
+  const v = Math.round((50000 * up * (1 - dn)) / 100) * 100;
+  const pts = Array.from({ length: 41 }).map((_, i) => {
+    const x = i / 40;
+    const y = x < 0.68 ? Math.pow(x / 0.68, 2.4) : x < 0.78 ? 1 : Math.max(0.02, 1 - Math.pow((x - 0.78) / 0.14, 1.6));
+    return [60 + x * 816, 640 - y * 520];
+  });
+  const prog = up * 0.7 + (dn > 0 ? 0.08 + dn * 0.22 : 0);
+  const shake = t > hit && t < hit + 0.5 ? Math.sin(t * 70) * 10 : 0;
+  const bad = t > hit;
+  const n = Math.max(2, Math.ceil(prog * 41));
+  const head = pts[Math.min(40, n - 1)];
+  return (
+    <div style={{ position: 'absolute', left: 72, right: 72, top: 275, transform: `translateX(${shake}px)` }}>
+      <div style={{ height: 320, background: bad ? RED : INK, padding: '36px 46px', boxSizing: 'border-box' }}><T size={46} w={650} color="rgba(255,255,255,0.8)">Streams</T><T size={170} w={800} color="#fff" style={{ lineHeight: 1.05, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('en-IN')}</T></div>
+      <div style={{ position: 'relative', height: 740, marginTop: 20, background: '#fff' }}>
+        <svg width="936" height="740">
+          {[0, 1, 2, 3, 4].map((i) => <line key={i} x1="60" x2="876" y1={120 + i * 130} y2={120 + i * 130} stroke="#ECE8E0" strokeWidth="3" />)}
+          <path d={`M60 640 ${pts.slice(0, n).map((q) => `L${q[0]} ${q[1]}`).join(' ')} L${head[0]} 640 Z`} fill={RED} opacity="0.14" />
+          <path d={`M${pts.slice(0, n).map((q) => q.join(' ')).join(' L')}`} fill="none" stroke={RED} strokeWidth="14" strokeLinejoin="round" />
+          <circle cx={head[0]} cy={head[1]} r="22" fill={INK} />
+        </svg>
+        {bad && <div style={{ position: 'absolute', left: 60, top: 190, background: INK, padding: '20px 32px 10px', display: 'flex', alignItems: 'center', gap: 22, transform: `scale(${ease(t, hit, 0.4, Easing.out(Easing.back(2)))}) rotate(-5deg)` }}><Icon C={ShieldAlert} size={80} color="#FF4350" at={hit} w={2.2} /><T size={64} w={800} color="#fff">पकड़ा गया</T></div>}
+        <T size={32} w={550} color="#77757A" style={{ position: 'absolute', right: 40, bottom: 20 }}>उदाहरण</T>
+      </div>
+    </div>
+  );
+};
+
+const Meter = ({ at }) => {
+  const t = useT();
+  const a = ease(t, at(0, 0.5), 1.2, IO);
+  const low = ease(t, at(1, 0.02), 0.6, IO);
+  const k = a * (1 - low * 0.62);
+  const ppl = ease(t, at(2, 0.05), 0.6);
+  const XT = at(2, 0.55);
+  const R = 360;
+  const L = Math.PI * R;
+  const ok = low < 0.3 && a > 0.95;
+  const v = Math.round(k * 1000);
+  return (
+    <>
+      <svg width="1080" height="640" style={{ position: 'absolute', left: 0, top: 270 }}>
+        <path d={`M${540 - R} 440 A${R} ${R} 0 0 1 ${540 + R} 440`} fill="none" stroke="#DAD5CB" strokeWidth="96" />
+        <path d={`M${540 - R} 440 A${R} ${R} 0 0 1 ${540 + R} 440`} fill="none" stroke={ok ? RED : low > 0.3 ? INK : RED} strokeWidth="96" strokeDasharray={`${L * k} ${L * 2}`} />
+      </svg>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 540, textAlign: 'center' }}><T size={170} w={800} color={INK} style={{ lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('en-IN')}</T><T size={48} w={650} color="#77757A">streams, 12 महीने में</T></div>
+      <div style={{ position: 'absolute', left: 72, right: 72, top: 800, height: 150, background: ok ? RED : low > 0.5 ? INK : '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 26, opacity: Math.max(ease(t, at(0, 0.5), 0.5), 0) }}><Icon name="IndianRupee" size={78} color={ok || low > 0.5 ? '#fff' : RED} at={at(0, 0.6)} w={2.6} /><T size={62} w={800} color={ok || low > 0.5 ? '#fff' : INK}>{low > 0.5 ? 'Recording का पैसा ₹0' : ok ? 'पैसा बनना शुरू' : '1,000 तक पहुँचो'}</T></div>
+      {[0, 1].map((c) => {
+        const q = ease(t, c ? XT : at(2, 0.1), 0.6);
+        return (
+          <div key={c} style={{ position: 'absolute', left: c ? 549 : 72, top: 975, width: 459, height: 390, background: '#fff', opacity: ppl, transform: `translateY(${(1 - ppl) * 200}px)`, overflow: 'hidden' }}>
+            <T size={42} w={750} color={INK} style={{ position: 'absolute', left: 28, top: 20 }}>{c ? '1 दोस्त बार बार' : 'अलग अलग लोग'}</T>
+            <svg width="459" height="300" style={{ position: 'absolute', left: 0, top: 90 }}>
+              {Array.from({ length: 8 }).map((_, i) => { const s = ease(q, i * 0.08, 0.4, Easing.linear); return <g key={i} transform={`translate(${72 + (i % 4) * 105} ${62 + Math.floor(i / 4) * 130}) scale(${s})`} opacity={c && i ? 0.28 : 1}><circle r="27" fill={c ? INK : i % 2 ? '#7E141C' : RED} /><path d="M-42 68 C-42 36 -24 32 0 32 C24 32 42 36 42 68 Z" fill={c ? INK : i % 2 ? '#7E141C' : RED} /></g>; })}
+            </svg>
+            <div style={{ position: 'absolute', right: 18, top: 14, width: 64, height: 64, borderRadius: '50%', background: c ? INK : RED, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${q})` }}>{c ? <X size={42} color="#fff" strokeWidth={4} /> : <Check size={42} color="#fff" strokeWidth={4} />}</div>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+const FocusG = ({ at }) => {
+  const t = useT();
+  const sw = ease(t, at(0, 0.52), 0.9, IO);
+  return (
+    <>
+      {Array.from({ length: 10 }).map((_, i) => {
+        const p = ease(t, 0.1 + i * 0.09, 0.5);
+        const hero = i === 0;
+        const x = 72 + (i % 5) * 190;
+        const y = 290 + Math.floor(i / 5) * 215;
+        const S = hero ? { left: x + (290 - x) * sw, top: y + (560 - y) * sw, width: 176 + 324 * sw, height: 176 + 324 * sw, background: RED, zIndex: 2, boxShadow: sw > 0.1 ? '0 40px 90px rgba(20,20,22,0.35)' : 'none' } : { left: x, top: y + sw * 120 * (1 + rand(i)), width: 176, height: 176, background: '#CFCBC3', opacity: 1 - sw };
+        return <div key={i} style={{ position: 'absolute', transform: `scale(${p}) rotate(${hero ? 0 : sw * (rand(i) - 0.5) * 60}deg)`, display: 'flex', alignItems: 'center', justifyContent: 'center', ...S }}><Music size={hero ? 80 + 170 * sw : 80} color="#fff" strokeWidth={2.2} /></div>;
+      })}
+      <T size={60} w={750} color={INK} style={{ position: 'absolute', left: 0, right: 0, top: 740, textAlign: 'center', opacity: 1 - sw }}>10 गाने, 0 मेहनत</T>
+      <svg width="1080" height="1400" style={{ position: 'absolute', left: 0, top: 110, opacity: sw }}>{Array.from({ length: 24 }).map((_, i) => { const a = (i / 24) * Math.PI * 2; const r = 400 + 26 * Math.sin(t * 5 + i * 1.3); return <line key={i} x1={540 + Math.cos(a) * 385} y1={700 + Math.sin(a) * 385} x2={540 + Math.cos(a) * (r + 30)} y2={700 + Math.sin(a) * (r + 30)} stroke={i % 2 ? INK : RED} strokeWidth="12" />; })}</svg>
+      <T size={84} w={800} color={RED} style={{ position: 'absolute', left: 0, right: 0, top: 1282, textAlign: 'center', opacity: sw }}>1 गाना, पूरी मेहनत</T>
+    </>
+  );
+};
+
+const CanvasG = ({ at }) => {
+  const t = useT();
+  const sec = (t * 1) % 6;
+  const lip = ease(t, at(1, 0.02), 0.5);
+  const show = ease(t, at(0, 0.2), 0.8);
+  const road = (t * 420) % 200;
+  return (
+    <Phone x={210} w={660} t={t} bg={INK}>
+      <div style={{ position: 'absolute', inset: 0, clipPath: `inset(${(1 - show) * 50}% 0 ${(1 - show) * 50}% 0)` }}>
+        <svg width="624" height="1064" viewBox="0 0 624 1064">
+          <defs><linearGradient id="cvs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2A0A0E" /><stop offset="0.5" stopColor="#B3202B" /><stop offset="0.52" stopColor="#1A1A1D" /></linearGradient></defs>
+          <rect width="624" height="1064" fill="url(#cvs)" />
+          <circle cx="312" cy="450" r="110" fill="#FFD9B8" />
+          <path d="M0 545 L120 440 L230 520 L380 400 L500 500 L624 430 L624 560 L0 560 Z" fill="#4A0E14" />
+          <rect y="545" width="624" height="519" fill="#1A1A1D" />
+          <path d="M292 548 L332 548 L600 1064 L24 1064 Z" fill="#3A3A40" />
+          {[0, 1, 2, 3].map((i) => { const q = Math.pow(((i * 200 + road) % 800) / 800, 2.2); return <rect key={i} x={312 - 2 - 12 * q} y={548 + q * 516} width={4 + 24 * q} height={8 + 90 * q} fill="#fff" />; })}
+          {Array.from({ length: 26 }).map((_, i) => { const y = (rand(i) * 1064 + t * (700 + rand(i + 9) * 400)) % 1064; return <line key={i} x1={rand(i + 40) * 624} x2={rand(i + 40) * 624 - 8} y1={y} y2={y + 44} stroke="#fff" strokeWidth="3" opacity="0.35" />; })}
+        </svg>
+      </div>
+      <div style={{ position: 'absolute', inset: 0, opacity: lip }}><Singer w={624} h={1064} s={1.15} /><svg width="624" height="1064" style={{ position: 'absolute', inset: 0 }}><ellipse cx="312" cy="530" rx="24" ry={6 + 15 * Math.abs(Math.sin(t * 9))} fill="#5A1218" /></svg></div>
+      <div style={{ position: 'absolute', left: 32, top: 34, background: RED, padding: '12px 24px 4px' }}><T size={44} w={800} color="#fff">{lip > 0.5 ? 'गाते हुए मत दिखो' : 'Canvas: 3 से 8 second'}</T></div>
+      {lip > 0.5 && <div style={{ position: 'absolute', left: 212, top: 600, width: 200, height: 200, borderRadius: '50%', background: INK, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${ease(t, at(1, 0.3), 0.5, Easing.out(Easing.back(2)))})` }}><X size={130} color="#fff" strokeWidth={3} /></div>}
+      <div style={{ position: 'absolute', left: 36, right: 36, bottom: 40 }}>
+        <T size={58} w={800} color="#fff">नया गाना</T><T size={38} w={550} color="rgba(255,255,255,0.8)">आपका नाम</T>
+        <div style={{ height: 12, marginTop: 14, background: 'rgba(255,255,255,0.3)' }}><div style={{ width: `${(sec / 6) * 100}%`, height: '100%', background: '#fff' }} /></div>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 70, marginTop: 26 }}><Repeat size={56} color="#FF4350" strokeWidth={2.6} /><div style={{ width: 118, height: 118, borderRadius: '50%', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Play size={58} color={INK} fill={INK} /></div><Heart size={56} color="#fff" strokeWidth={2.4} /></div>
+      </div>
+    </Phone>
+  );
+};
+
+const Saves = ({ at }) => {
+  const t = useT();
+  const fade = ease(t, at(0, 0.5), 1, IO);
+  const sv = ease(t, at(1, 0.12), 0.5, Easing.out(Easing.back(2)));
+  const side = (k) => {
+    const on = k ? 1 : 1 - fade * 0.75;
+    const bars = Array.from({ length: 8 }).map((_, i) => (k ? ease(t, at(1, 0.5) + i * 0.14, 0.5) : ease(t, 0.4 + i * 0.05, 0.4) * (i === 0 ? 1 : 0)));
+    return (
+      <div key={k} style={{ position: 'absolute', left: k ? 549 : 72, top: 275, width: 459, height: 1090, background: k ? INK : '#fff', overflow: 'hidden', transform: `translateY(${(1 - ease(t, k ? at(1, 0) - 0.25 : 0.05, 0.9)) * 1200}px)` }}>
+        <T size={54} w={800} color={k ? '#fff' : INK} style={{ position: 'absolute', left: 34, top: 28 }}>{k ? 'Save किया' : 'बस सुना'}</T>
+        <div style={{ position: 'absolute', left: 80, top: 140, width: 300, height: 300, background: k ? RED : '#CFCBC3', opacity: on, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Music size={150} color="#fff" strokeWidth={2.2} /></div>
+        <div style={{ position: 'absolute', left: 150, top: 480, width: 160, height: 160, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${k ? 0.8 + 0.35 * sv + 0.05 * Math.sin(t * 6) : 0.8})`, opacity: k ? 1 : on }}><Heart size={140} color={k ? '#FF4350' : '#9A968E'} fill={k && sv > 0.5 ? '#FF4350' : 'none'} strokeWidth={2} /></div>
+        <T size={40} w={650} color={k ? 'rgba(255,255,255,0.8)' : '#77757A'} style={{ position: 'absolute', left: 34, top: 690 }}>कितनी बार सुना</T>
+        <div style={{ position: 'absolute', left: 34, right: 34, bottom: 40, height: 290, display: 'flex', alignItems: 'flex-end', gap: 12 }}>{bars.map((p, i) => <div key={i} style={{ flex: 1, height: '100%', background: k ? 'rgba(255,255,255,0.1)' : PAPER, display: 'flex', alignItems: 'flex-end' }}><div style={{ width: '100%', height: `${p * (k ? 62 + 30 * rand(i + 3) : 45)}%`, background: k ? '#FF4350' : '#9A968E' }} /></div>)}</div>
+        {!k && <T size={76} w={800} color={RED} style={{ position: 'absolute', left: 0, right: 0, top: 240, textAlign: 'center', opacity: fade, transform: 'rotate(-7deg)' }}>भूल गया</T>}
+      </div>
+    );
+  };
+  return <>{side(0)}{side(1)}</>;
+};
+
 const Logo = ({ size, tone }) => (
   <span style={{ fontFamily: F.sans, fontWeight: 800, fontSize: size, letterSpacing: 0, color: tone.fg, whiteSpace: 'nowrap' }}>
     SOCIAL<span style={{ color: tone.acc }}>PARTNER</span> <span style={{ fontWeight: 500, fontSize: size * 0.72, letterSpacing: 2, opacity: 0.75 }}>DIGITAL</span>
@@ -1534,7 +1743,7 @@ const Outro = ({ g, tone, ad }) => {
   );
 };
 
-const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, funnel: Funnel, retention: Retention, week: Week, adplayer: AdPlayer, stage: Stage, chat: Chat, layers: Layers, claim: ClaimG, blank: Blank, donut: Donut, ledger: Ledger, prompt: Prompt, room: Room, shoot: Shoot, thumb: Thumb, toggle: Toggle, days: Days, reel: ReelG, profile: ProfileG, spread: Spread, trial: Trial, merge: Merge, tags: Tags, path: Path, outro: Outro };
+const KINDS = { title: Title, big: Big, compare: Compare, doc: Doc, search: SearchG, steps: Steps, channel: ChannelG, badge: Badge, daw: Daw, network: Network, countdown: Countdown, timeline: Timeline, short: ShortG, ads: Ads, streams: Streams, growth: Growth, funnel: Funnel, retention: Retention, week: Week, adplayer: AdPlayer, stage: Stage, chat: Chat, layers: Layers, claim: ClaimG, blank: Blank, donut: Donut, ledger: Ledger, prompt: Prompt, room: Room, shoot: Shoot, thumb: Thumb, toggle: Toggle, days: Days, reel: ReelG, profile: ProfileG, spread: Spread, trial: Trial, merge: Merge, tags: Tags, path: Path, sprofile: SProfile, pitch: PitchG, doors: Doors, crash: Crash, meter: Meter, focus: FocusG, canvas: CanvasG, saves: Saves, outro: Outro };
 
 // ── frame ───────────────────────────────────────────────────────────
 const WIPE = 0.5;
