@@ -1693,11 +1693,11 @@ const CanvasG = ({ at }) => {
       </div>
       <div style={{ position: 'absolute', inset: 0, opacity: lip }}><Singer w={624} h={1064} s={1.15} /><svg width="624" height="1064" style={{ position: 'absolute', inset: 0 }}><ellipse cx="312" cy="530" rx="24" ry={6 + 15 * Math.abs(Math.sin(t * 9))} fill="#5A1218" /></svg></div>
       <div style={{ position: 'absolute', left: 32, top: 34, background: RED, padding: '12px 24px 4px' }}><T size={44} w={800} color="#fff">{lip > 0.5 ? 'गाते हुए मत दिखो' : 'Canvas: 3 से 8 second'}</T></div>
-      {lip > 0.5 && <div style={{ position: 'absolute', left: 212, top: 600, width: 200, height: 200, borderRadius: '50%', background: INK, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${ease(t, at(1, 0.3), 0.5, Easing.out(Easing.back(2)))})` }}><X size={130} color="#fff" strokeWidth={3} /></div>}
+      {lip > 0.5 && <div style={{ position: 'absolute', left: 396, top: 300, width: 180, height: 180, borderRadius: '50%', background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${ease(t, at(1, 0.3), 0.5, Easing.out(Easing.back(2)))})` }}><X size={130} color="#fff" strokeWidth={3} /></div>}
       <div style={{ position: 'absolute', left: 36, right: 36, bottom: 40 }}>
         <T size={58} w={800} color="#fff">नया गाना</T><T size={38} w={550} color="rgba(255,255,255,0.8)">आपका नाम</T>
         <div style={{ height: 12, marginTop: 14, background: 'rgba(255,255,255,0.3)' }}><div style={{ width: `${(sec / 6) * 100}%`, height: '100%', background: '#fff' }} /></div>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 70, marginTop: 26 }}><Repeat size={56} color="#FF4350" strokeWidth={2.6} /><div style={{ width: 118, height: 118, borderRadius: '50%', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Play size={58} color={INK} fill={INK} /></div><Heart size={56} color="#fff" strokeWidth={2.4} /></div>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 70, marginTop: 26 }}><Repeat size={56} color="#fff" strokeWidth={2.6} /><div style={{ width: 118, height: 118, borderRadius: '50%', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Play size={58} color={INK} fill={INK} /></div><Heart size={56} color="#fff" strokeWidth={2.4} /></div>
       </div>
     </Phone>
   );
